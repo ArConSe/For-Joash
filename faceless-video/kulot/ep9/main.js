@@ -46,7 +46,7 @@ function listPaper(q, x, y, s) {
   for (let i = 0; i < 5; i++) q.line([[-45, -70 + i * 35], [45, -70 + i * 35]], [120, 120, 130], 4);
   q.text([0, 90], 'P427', F(30), RED, { anchor: 'mm' }); q.c.restore();
 }
-function shotBg(k) { return ['navy', 'hall', 'warm', 'paper', 'warm', 'red', 'navy', 'navy', 'green'][k]; }
+function shotBg(k) { return ['navy', 'hall', 'warm', 'paper', 'warm', 'red', 'navy', 'green'][k]; }
 
 function frame(d, t) {
   const [k, u] = scene(t), D = TL.DUR[k];
@@ -97,9 +97,6 @@ function frame(d, t) {
     sh = shake(u, D * .35 + .1, .3, 12); zoom = 1 + .05 * ease(u / D); fy = 850;
   } else if (k === 6) {                            // ALAM MO BA? living wage in the Constitution
     lawCard(d, u, D * .7, ['1987 Konstitusyon, Art. XIII, Sek. 3:', '- May karapatan ang manggagawa', '  sa sahod na makabuhay (living wage).', '- Ang minimum na sahod ay itinatakda', '  ng Regional Wage Board (RA 6727).', '- Ang P427 ay halimbawa lang,', '  hindi itinakdang budget.'], '1987 Constitution, Art. XIII, Sec. 3; RA 6727');
-  } else if (k === 7) {                            // the question
-    text_c(d, [540, 520], 'MAGKANO ANG\nNOCHE BUENA NINYO?', F(Math.floor(80 * pop(u / .4))), YEL, 10, 16);
-    parol(d, 540, 1000, 1.1, t);
   } else {                                         // end card: the real facts, both sides
     factCard(d, u - .2, 'ANG TOTOONG BALITA', ['2 Dis 2026: halimbawang P427 na', 'Noche Buena ng Palasyo, mula sa DTI', 'price guide. Hindi raw ito sapilitan.', 'Isang grupo ng BPO workers ang', 'pumuna at humiling ng living wage.', 'Ang P22.9B sa ASEAN: pang-buong', 'taon at bukas sa audit (Palasyo).'], 'Viral na post: FB at Threads, Dis 2026; Tribune, MB, GMA', 380);
     d.text([540, 1420], 'Magkano ang sa inyo? Isulat sa komento!', F(48), WHITE, { anchor: 'mm', stroke: 8 });
