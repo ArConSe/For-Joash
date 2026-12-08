@@ -64,7 +64,7 @@ function frame(d, t) {
     const L = [['SPAGHETTI', 'P116', [240, 160, 60]], ['PANDESAL', 'P27', [225, 185, 120]], ['DE-LATA', 'P40', [200, 70, 50]], ['TINAPAY', 'P44', [235, 210, 160]], ['TUBIG', '', [120, 190, 255]]];
     L.forEach(([n, p, c], i) => item(d, i % 2 ? 870 : 650, 430 + Math.floor(i / 2) * 210, n, p || 'OK', c, u - D * (.05 + i * .1)));
     if (u > D * .58) chip(d, 'KASYA! MAY PAMASAHE PA', 720, 960, u - D * .58, YEL, DARK, 42);
-    if (u < 2.2) chip(d, 'TAGAPAGSALITA TIPID (kathang-isip)', 540, 300, u, WHITE, DARK, 36);
+    if (u < 2.2) chip(d, 'TAGAPAGSALITA TIPID (kathang-isip)', 540, 1680, u, WHITE, DARK, 36);
     if (u > D * .78) chip(d, 'HINDI SAPILITAN', 760, 1070, u - D * .78, GREEN, WHITE, 44);
     fy = 900;
   } else if (k === 2) {                            // Juan: "kasya ba ang sahod?"
@@ -93,7 +93,7 @@ function frame(d, t) {
     fy = 1000;
   } else if (k === 5) {                            // punchline: "diskarte ulit!"
     closeUp(d, 'tipid', t, 2.3, { expr: 'smug', arms: [150 + 12 * Math.sin(u * 6), 8, -10, 12], seed: 3 });
-    if (u > D * .35) stamp(d, 'DISKARTE ULIT!', 540, 390, u - D * .35, -6, RED, 84);
+    if (u > D * .35) stamp(d, 'DISKARTE ULIT!', 540, 1570, u - D * .35, -6, RED, 90);
     sh = shake(u, D * .35 + .1, .3, 12); zoom = 1 + .05 * ease(u / D); fy = 850;
   } else if (k === 6) {                            // ALAM MO BA? living wage in the Constitution
     lawCard(d, u, D * .7, ['1987 Konstitusyon, Art. XIII, Sek. 3:', '- May karapatan ang manggagawa', '  sa sahod na makabuhay (living wage).', '- Ang minimum na sahod ay itinatakda', '  ng Regional Wage Board (RA 6727).', '- Ang P427 ay halimbawa lang,', '  hindi itinakdang budget.'], '1987 Constitution, Art. XIII, Sec. 3; RA 6727');
