@@ -93,7 +93,7 @@ function frame(d, t) {
     fy = 1000;
   } else if (k === 5) {                            // punchline: "diskarte ulit!"
     closeUp(d, 'tipid', t, 2.3, { expr: 'smug', arms: [150 + 12 * Math.sin(u * 6), 8, -10, 12], seed: 3 });
-    if (u > D * .35) stamp(d, 'DISKARTE ULIT!', 540, 480, u - D * .35, -8, RED, 96);
+    if (u > D * .35) stamp(d, 'DISKARTE ULIT!', 540, 390, u - D * .35, -6, RED, 84);
     sh = shake(u, D * .35 + .1, .3, 12); zoom = 1 + .05 * ease(u / D); fy = 850;
   } else if (k === 6) {                            // ALAM MO BA? living wage in the Constitution
     lawCard(d, u, D * .7, ['1987 Konstitusyon, Art. XIII, Sek. 3:', '- May karapatan ang manggagawa', '  sa sahod na makabuhay (living wage).', '- Ang minimum na sahod ay itinatakda', '  ng Regional Wage Board (RA 6727).', '- Ang P427 ay halimbawa lang,', '  hindi itinakdang budget.'], '1987 Constitution, Art. XIII, Sec. 3; RA 6727');
