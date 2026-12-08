@@ -34,10 +34,10 @@ function item(d, x, y, name, price, colr, u) {
 }
 // podium, no seal or logo
 function podium(d, x) {
-  d.polygon([[x - 170, 1180], [x + 170, 1180], [x + 140, FEET], [x - 140, FEET]], [120, 75, 45], OUT, 6);
-  d.rounded_rectangle([x - 110, 1250, x + 110, 1330], 12, [235, 225, 200], OUT, 4);
-  d.text([x, 1290], 'BRIEFING', F(34, FX), DARK, { anchor: 'mm' });
-  d.line([[x + 40, 1180], [x + 90, 1060]], OUT, 6); d.ellipse([x + 75, 1030, x + 110, 1075], DARK, OUT, 4);
+  d.polygon([[x - 150, 1330], [x + 150, 1330], [x + 125, FEET], [x - 125, FEET]], [120, 75, 45], OUT, 6);
+  d.rounded_rectangle([x - 105, 1400, x + 105, 1470], 12, [235, 225, 200], OUT, 4);
+  d.text([x, 1435], 'BRIEFING', F(32, FX), DARK, { anchor: 'mm' });
+  d.line([[x + 60, 1330], [x + 110, 1180]], OUT, 6); d.ellipse([x + 95, 1150, x + 130, 1195], DARK, OUT, 4);
 }
 // list paper with checkmarks
 function listPaper(q, x, y, s) {
@@ -63,9 +63,9 @@ function frame(d, t) {
     podium(d, 300);
     const L = [['SPAGHETTI', 'P116', [240, 160, 60]], ['PANDESAL', 'P27', [225, 185, 120]], ['DE-LATA', 'P40', [200, 70, 50]], ['TINAPAY', 'P44', [235, 210, 160]], ['TUBIG', '', [120, 190, 255]]];
     L.forEach(([n, p, c], i) => item(d, i % 2 ? 870 : 650, 430 + Math.floor(i / 2) * 210, n, p || 'OK', c, u - D * (.05 + i * .1)));
-    if (u > D * .58) chip(d, 'KASYA! MAY PAMASAHE PA', 540, 1110, u - D * .58, YEL, DARK, 48);
+    if (u > D * .58) chip(d, 'KASYA! MAY PAMASAHE PA', 720, 960, u - D * .58, YEL, DARK, 42);
     if (u < 2.2) chip(d, 'TAGAPAGSALITA TIPID (kathang-isip)', 540, 300, u, WHITE, DARK, 36);
-    if (u > D * .78) chip(d, 'HINDI SAPILITAN', 300, 1000, u - D * .78, GREEN, WHITE, 44);
+    if (u > D * .78) chip(d, 'HINDI SAPILITAN', 760, 1070, u - D * .78, GREEN, WHITE, 44);
     fy = 900;
   } else if (k === 2) {                            // Juan: "kasya ba ang sahod?"
     closeUp(d, 'juan', t, 2.2, { expr: u > D * .6 ? 'shock' : 'neutral', look: [-.4, 0], arms: [8, 125, 12, -10], seed: 0 });
