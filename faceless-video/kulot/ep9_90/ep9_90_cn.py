@@ -18,7 +18,7 @@ LINES = [  # (key, who, lead, tail, line, min_dur)
     ('l3', 'narr', 0.1, 0.5, 'At kung kulang ang ibinabayad sa iyo, puwede kang tumawag sa DOLE Hotline isa, tatlo, apat, siyam.', 4),
     ('j9', 'juan', 0.2, 0.3, 'Kaya ngayong Pasko, sige po, diskarte kami. Pero sana, sahod na makabuhay din po.', 4),
     ('t9', 'tipid', 0.1, 0.5, 'Sige, iho... isusulat ko sa listahan!', 2.5),
-    ('q9', 'narr', 0.3, 1.6, 'Magkano ang Noche Buena ninyo? Isulat sa komento!', 5.5)]
+    ('q9', 'narr', 0.3, 1.6, 'Magkano ang Noche Buena ninyo? Isulat sa komento!', 6.2)]
 E = Ep(V, [(k + '_vc.wav', w, a, b, s, m) for k, w, a, b, s, m in LINES])
 START, DUR, TOTAL, HAS_VO = E.START, E.DUR, E.TOTAL, E.HAS_VO
 

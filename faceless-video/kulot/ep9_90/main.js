@@ -126,7 +126,7 @@ function frame(d, t) {
     if (u > D * .35) stamp(d, 'DISKARTE ULIT!', 540, 1570, u - D * .35, -6, RED, 90);
     sh = shake(u, D * .35 + .1, .3, 12); zoom = 1 + .05 * ease(u / D); fy = 850;
   } else if (k <= 12) {                            // ALAM MO BA? one card across the 3 narrator lines
-    const uu = t - S[10], span = (S[12] + D[12] * .35) - S[10];
+    const uu = t - S[10], span = (S[12] + TL.DUR[12] * .35) - S[10];
     lawCard(d, uu, span, LAW, '1987 Const. Art. XIII Sec. 3; RA 6727; DOLE Hotline 1349', 500);
   } else if (k === 13) {                           // NEW callback: Juan's Christmas wish
     parol(d, 540, 520, .9, t);
