@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="tl" data-resolution="portrait">
+<head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#000;font-family:'Montserrat',sans-serif}
+#root{position:relative;width:1080px;height:1920px}
+.clip{position:absolute;inset:0} video{width:1080px;height:1920px;object-fit:cover}
+#band{position:absolute;left:0;top:1090px;width:1080px;height:520px;background:rgba(0,0,0,.72)}
+#l1{position:absolute;top:1130px;left:40px;width:1000px;text-align:center;color:#FFC21A;font-weight:900;font-size:84px;white-space:nowrap;-webkit-text-stroke:10px #000;paint-order:stroke fill}
+#l2{position:absolute;top:1260px;left:40px;width:1000px;text-align:center;color:#fff;font-weight:900;font-size:96px;white-space:nowrap;-webkit-text-stroke:12px #000;paint-order:stroke fill}
+#l2 .kw{background:#FFC21A;color:#0E0E0C;-webkit-text-stroke:0;padding:0 14px;border-radius:12px}
+#chip{position:absolute;top:1450px;left:50%;transform:translateX(-50%);padding:12px 28px;background:#E0303A;color:#fff;font-weight:900;font-size:44px;border-radius:10px;white-space:nowrap}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="1" data-width="1080" data-height="1920">
+  <video class="clip" data-start="0" data-duration="1" data-media-start="%AT%" src="ep.mp4"></video>
+  <div id="band" class="clip" data-start="0" data-duration="1"></div>
+  <div class="clip" data-start="0" data-duration="1">
+    <div id="l1">NOCHE BUENA SA P427?</div>
+    <div id="l2">KASYA BA ANG <span class="kw">SAHOD</span>?</div>
+    <div id="chip">BALITANG KULOT #9 · SATIRE</div>
+  </div>
+</div>
+</body></html>
