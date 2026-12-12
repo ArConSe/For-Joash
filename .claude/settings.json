@@ -58,5 +58,19 @@
     "blender-skills@blender-skills": true,
     "earshot@earshot": true,
     "rea-video@rea-video": true
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "timeout": 180,
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/test-guard.mjs\""
+          }
+        ]
+      }
+    ]
   }
 }

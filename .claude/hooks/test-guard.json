@@ -1,0 +1,6 @@
+{
+  "watch": ["nursecalc/src/lib/", "nursecalc/src/data/", "nursecalc/src/catalog.js"],
+  "cwd": "nursecalc",
+  "command": "npx vitest run",
+  "needs": "node_modules"
+}
