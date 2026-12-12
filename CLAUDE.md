@@ -43,3 +43,18 @@ Every coding task: apply the `ponytail` skill at `full` level, always on.
   "smallest change" never means skipping these checks.
 - Cross-check formulas against `nursecalc/NurseCalc_Formula_and_Drug_Reference.md`.
 - UI/copy-only edits: no test needed.
+- After a dose/formula change, the `formula-checker` subagent gives a second check
+  against the reference. It does not replace the tests.
+
+## Harness (how this setup improves)
+
+Map and rules: `.claude/HARNESS.md`. Keep this file short: new procedures go in skills.
+
+- **Memory:** before non-trivial work, check `.claude/LESSONS.md` "Facts" for the area.
+  When something goes wrong or Joash corrects you, add one line under "Lessons" with the evidence.
+- **Subagent:** for a question over many files with a short answer, use the `scout` subagent.
+- **Hook:** `.claude/hooks/test-guard.mjs` runs the NurseCalc tests after edits to
+  `nursecalc/src/lib`, `src/data` or `catalog.js` (config: `.claude/hooks/test-guard.json`).
+  A failure comes back to you: fix it first.
+- **Improve:** weekly or when lessons pile up, Joash runs `/harness-improve`.
+  Check with `python3 scripts/check-harness.py` after changing any of these parts.
