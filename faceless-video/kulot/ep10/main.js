@@ -128,7 +128,7 @@ function frame(d, t) {
     fy = 1000;
   } else if (k === 9) {                            // punchline
     closeUp(d, 'antok', t, 2.3, { expr: 'smug', arms: [150 + 12 * Math.sin(u * 6), 8, -10, 12], seed: 3 });
-    if (u > D * .35) stamp(d, 'HUWAG AKONG KALIMUTAN!', 540, 1570, u - D * .35, -6, RED, 72);
+    if (u > D * .35) stamp(d, 'HUWAG AKONG KALIMUTAN!', 540, 1570, u - D * .35, -6, YEL, 68);
     sh = shake(u, D * .35 + .1, .3, 12); zoom = 1 + .05 * ease(u / D); fy = 850;
   } else if (k <= 12) {                            // ALAM MO BA? one card across the 3 narrator lines
     const uu = t - S[10], span = (S[12] + TL.DUR[12] * .35) - S[10];
