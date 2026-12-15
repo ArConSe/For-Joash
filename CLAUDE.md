@@ -35,11 +35,6 @@ Every coding task: apply the `ponytail` skill at `full` level, always on.
 - **Outside Claude (laptop):** `snip` filters shell output, always on. Compression
   of everything else: use **one** of `headroom` or `token-optimizer`, never both.
 
-## NurseCalc (medication calculator): accuracy is non-negotiable
+## NurseCalc
 
-- Any change to dose, unit, rate or formula logic (`nursecalc/src/lib`,
-  `nursecalc/src/data`, `catalog.js`) needs a test in `nursecalc/tests/` and a
-  passing `cd nursecalc && npx vitest run` before it is called done. Ponytail's
-  "smallest change" never means skipping these checks.
-- Cross-check formulas against `nursecalc/NurseCalc_Formula_and_Drug_Reference.md`.
-- UI/copy-only edits: no test needed.
+NurseCalc moved to its own repo, ArConSe/NurseCalc. Its accuracy rules are in that repo's CLAUDE.md.
