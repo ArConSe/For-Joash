@@ -23,7 +23,10 @@ tc.load_ckpt(C + "/checkpoint.pth")
 def se(path: str, cache: str):
     if os.path.exists(cache):
         return torch.load(cache)
-    s, _ = se_extractor.get_se(path, tc, vad=False)
+    try:
+        s, _ = se_extractor.get_se(path, tc, vad=False)
+    except NotImplementedError:  # whisper split found no 1.5-20 s segment: use the whole clip
+        s = tc.extract_se([path])
     torch.save(s, cache)
     return s
 
