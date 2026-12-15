@@ -1,14 +1,13 @@
 name: Deploy NurseCalc to GitHub Pages
 
 # Builds the Vite app in nursecalc/ and publishes it to GitHub Pages on
-# every push to the development branch. The site is served from a repo
+# every push to main. The site is served from a repo
 # subpath, so we build with a relative base (--base=./) which works under
 # any path (and on a custom domain later) with no extra config.
 
 on:
   push:
     branches:
-      - claude/modest-brahmagupta-hp9hko
       - main
   workflow_dispatch:
 
