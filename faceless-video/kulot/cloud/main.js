@@ -69,7 +69,7 @@ function bars(d, u, D) {
     if (p > .8) text_c(d, [330 + w > 760 ? 330 + w - 100 : 330 + w + 100, y + 55], 'P' + v + 'B', F(40), WHITE, 5);
   });
   if (u > D * .7) chip(d, 'HALOS DOBLE NG SA SENADO!', 540, 1150, u - D * .7, YEL, DARK, 46);
-  if (u > .5) { const f = F(26, FX), s = 'Ayon sa paunang ulat; hindi pa ratipikado', w = d.textlength(s, f) + 30; d.rounded_rectangle([110, 505, 110 + w, 547], 8, IVORY); d.text([125, 526], s, f, INK, { anchor: 'lm' }); }
+  if (u > .5) { const f = F(26, FX), s = 'Ayon sa paunang ulat, 15 Dis 2026', w = d.textlength(s, f) + 30; d.rounded_rectangle([110, 505, 110 + w, 547], 8, IVORY); d.text([125, 526], s, f, INK, { anchor: 'lm' }); }
 }
 const LAW = ['RA 11223 (Universal Health Care Act), Sek. 5:', '- Bawat Pilipino ay awtomatikong', '  kasapi ng PhilHealth.', '1987 Konstitusyon, Art. II, Sek. 15:', '- Karapatan ng tao ang kalusugan.', 'Sa ospital ng DOH: social worker', '  ang sumusuri, hindi pulitiko.'];
 
@@ -143,7 +143,7 @@ function frame(d, t) {
     closeUp(d, 'antok', t, 1.9, { expr: 'shock', arms: [150, 150, -10, -10], seed: 3, head_y: 1050 });
     fy = 900;
   } else {                                         // end card: the real facts + question
-    factCard(d, u - .2, 'ANG TOTOONG BALITA', ['Bicam 2027: MAP/MAIFIP P40.37B', '(paunang ulat). Senado: P21.57B,', 'House: P48.2B. P11.44B inilipat', 'sa Zero Balance Billing.', 'PhilHealth: P77B sa bicam.', 'Ratipikasyon: target 23 Dis.'], 'Viral na isyu: bicam 2027; GMA, Inquirer, Abante', 380);
+    factCard(d, u - .2, 'ANG TOTOONG BALITA', ['Bicam 2027: MAP/MAIFIP P40.37B', '(paunang ulat, 15 Dis 2026).', 'Senado: P21.57B. House: P48.2B.', 'P11.44B inilipat sa', 'Zero Balance Billing.'], 'Viral na isyu: bicam 2027; GMA, Inquirer, Abante', 380);
     if (u > D * .6) d.text([540, 1420], 'Tulong ba o karapatan? Isulat sa komento!', F(46), WHITE, { anchor: 'mm', stroke: 8 });
     d.text([540, 1660], 'SATIRE. Fictional characters. Inspired by viral\nposts. Walang tinutukoy na tao.', F(34, FX), IVORY, { anchor: 'mm', align: 'center' });
   }

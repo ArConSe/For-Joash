@@ -11,7 +11,7 @@ LINES = [  # (key, who, lead, tail, line, min_dur)
     ('r1', 'narr', 0.15, 0.3, 'Pero teka... bakit kailangan pang pumila?', 2.5),
     ('n2', 'narr', 0.2, 0.5, 'Pumuna ang isang senador: hindi nililimos ang ayuda. Karapatan ang kalusugan, hindi pabor ng pulitiko.', 6),
     ('n3', 'narr', 0.1, 0.4, 'Sabi naman ng iba, kailangan pa ito habang kulang pa ang Universal Health Care.', 5),
-    ('e5', 'juan', 0.15, 0.3, 'Salamat po. Pero sa susunod na sakit, pipila ulit po ba kami?', 4),
+    ('e5', 'juan', 0.15, 0.3, 'Salamat po. Pero sa susunod na sakit, pipila ulit po ba ako?', 4),
     ('e6', 'antok', 0.1, 1.1, 'Oo naman, iho! Para hindi mo ako makalimutan!', 2.5),
     ('e7', 'narr', 0.3, 0.2, 'Pero alam mo ba? Sa Universal Health Care Act, bawat Pilipino ay awtomatikong kasapi ng PhilHealth.', 4),
     ('l2', 'narr', 0.1, 0.2, 'Sa Saligang Batas, tungkulin ng Estado na protektahan ang karapatan sa kalusugan.', 3),

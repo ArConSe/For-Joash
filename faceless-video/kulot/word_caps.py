@@ -10,7 +10,7 @@ _placed = {}   # round(start, 3) -> (path, tempo)
 
 def _norm(w): return re.sub(r"[^a-z0-9]", '', w.lower())
 
-def _words(path, tempo):
+def _words(path, tempo, text=None):
     global _model
     if _model is None:
         from faster_whisper import WhisperModel
@@ -19,12 +19,12 @@ def _words(path, tempo):
     if tempo > 1.0001: af += ',atempo=%.3f' % tempo
     with tempfile.NamedTemporaryFile(suffix='.wav') as tmp:
         subprocess.check_call(['ffmpeg', '-v', 'error', '-y', '-i', path, '-af', af, '-ac', '1', '-ar', '16000', tmp.name])
-        segs, _ = _model.transcribe(tmp.name, language='tl', word_timestamps=True, beam_size=5)
+        segs, _ = _model.transcribe(tmp.name, language='tl', word_timestamps=True, beam_size=5, initial_prompt=text)
         return [(w.word.strip(), w.start, w.end) for s in segs for w in s.words]
 
 def align(text, start, dur, path, tempo):
     """Script words -> (t0, t1) each, from whisper words (matched by spelling, gaps interpolated)."""
-    sw = text.split(); hw = _words(path, tempo)
+    sw = text.split(); hw = _words(path, tempo, text)
     a, b = [_norm(w) for w in sw], [_norm(w[0]) for w in hw]
     tt = [None] * len(sw)
     for blk in difflib.SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks():
