@@ -124,6 +124,8 @@ export const CAST = {
   usok: { skin: [195, 140, 100], hair: 'cap', shirt: [215, 225, 235], pants: [50, 55, 65], shoes: [25, 25, 30], build: 1.15, extra: 'vest', mustache: true },
   // Tagapagsalita Tipid (ep 9): generic fictional press spokesman, blue suit, gold tie. Parody stand-in, no likeness.
   tipid: { skin: [210, 160, 115], hair: 'slick', shirt: [60, 115, 180], pants: [35, 45, 70], shoes: [30, 25, 20], build: 1.1, extra: 'tie' },
+  // Senador Biro (ep 17-18, Dec 2026): generic fictional senator, purple suit, gold SENADOR sash, no glasses/mustache. No likeness.
+  biro: { skin: [215, 165, 120], hair: 'slick', shirt: [110, 55, 125], pants: [45, 30, 60], shoes: [25, 20, 25], build: 1.15, extra: 'senador' },
   ambag: { skin: [230, 180, 140], hair: 'bald3', shirt: [25, 40, 90], pants: [20, 30, 70], shoes: [20, 20, 25], build: 1.3, extra: 'senador', mustache: 'walrus', brow: [240, 240, 240] },
 };
 export function stage(d) { d.c.fillStyle = col(BG); d.c.fillRect(0, 0, W, H); }
