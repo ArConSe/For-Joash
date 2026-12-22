@@ -439,9 +439,12 @@ export function hook(d, t, kicker, big, kw, t0 = 0, dur = 1.8) {
   const a = t - t0; if (a < 0 || a > dur) return;
   const out = a > dur - .15 ? 1 - (a - (dur - .15)) / .15 : 1, c = d.c;
   c.save(); c.globalAlpha = out;
-  c.fillStyle = 'rgba(0,0,0,0.45)'; c.fillRect(0, 0, W, H);
+  // no dark scrim (watch-time rules 23 Dec): the scene stays bright behind the headline
   if (kicker) d.text([W / 2, 560], kicker, F(52, FX), HONEY, { anchor: 'mm', stroke: 5 });
-  const f = F(118), lines = wrap(d, big, f, 920), sc = 1.35 - .35 * back(a / .15);
+  // full size and fully on screen from frame 1 (TikTok uses frame 1 as the cover): shrink the font until every line fits 920 px
+  let sz = 118, f = F(sz), lines = wrap(d, big, f, 920);
+  while (sz > 60 && Math.max(...lines.map(l => d.textlength(l, f))) > 920) { sz -= 6; f = F(sz); lines = wrap(d, big, f, 920); }
+  const sc = 1 + .04 * Math.sin(Math.min(a / .3, 1) * Math.PI);
   c.translate(W / 2, 760); c.scale(sc, sc);
   lines.forEach((ln, i) => slamLine(d, ln, kw, 0, i * f.size * 1.15, f, 1, (a - .15) / .15));
   c.restore();
