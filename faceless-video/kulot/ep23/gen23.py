@@ -17,6 +17,7 @@ for n,(cl,kick,big,kw,q,note) in CUTS.items():
     bl=' '.join(f'<span class="kw">{w}</span>' if re.sub(r'\W','',w)==kw else w for w in big.split())
     h=T
     for a,b in {'%VIDS%':'\n'.join(v),'%D%':str(round(t+SL,2)),'%SEG%':str(round(t,2)),'%SL%':str(SL),'%KICK%':kick,'%BIG%':bl,'%Q%':q,'%NOTE%':note}.items(): h=h.replace(a,b)
+    h=h.replace('</style>','#dim,#hook{display:none!important}</style>')  # the episode text already works as the hook
     d=f'{H}/hf/{n}'; os.makedirs(d,exist_ok=True)
     open(d+'/index.html','w').write(h); json.dump({'name':'kulot-'+n},open(d+'/hyperframes.json','w'))
     for src,dst in ((H+'/ep22/page/out/ep23_pasko_sa_sala.mp4','ep.mp4'),(H+'/hf/node_modules/gsap/dist/gsap.min.js','gsap.min.js')):
