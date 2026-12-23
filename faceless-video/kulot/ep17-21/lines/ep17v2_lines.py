@@ -1,12 +1,12 @@
 SLUG='ep17_bise_sa_pasko'; TITLE='Bise sa Pasko'
 # n2 depends on the 23 Dec vote: N2_TARGET before the result, N2_DONE if confirmed
 N2_TARGET="Ika-dalawampu't tatlo ang target na botohan sa Kongreso, kasabay ng ratipikasyon ng budget."
-N2_DONE="Noong ika-dalawampu't tatlo, kinumpirma siya ng Kongreso, kasabay ng ratipikasyon ng budget."
+N2_DONE="Noong ika-dalawampu't tatlo, kinumpirma na siya ng Kongreso."
 LINES = [
 ('o1','juan',0.1,0.2,'Kongresista, sino po ang bagong Bise?',2.0),
 ('o2','antok',0.1,0.4,'Pamaskong bundle, iho! Isang budget, isang Bise!',2.5),
 ('n1','narr',0.15,0.3,"Noong ika-dalawampu't isa ng Disyembre, nagnomina ang Pangulo ng isang beteranong senador bilang bagong Bise.",4),
-('n2','narr',0.1,0.3,N2_TARGET,3.5),
+('n2','narr',0.1,0.3,N2_DONE,3.5),
 ('j1','juan',0.1,0.3,'Teka po, isang araw lang? Sabay na?',2),
 ('b1','biro',0.1,0.4,'Magandang tanghali, bayan! Ay... umaga pa pala!',3),
 ('r1','narr',0.15,0.3,'Mabilis ba o tama lang? Isulat sa komento. Pero teka... paano ba pinipili ang bagong Bise?',3.5),

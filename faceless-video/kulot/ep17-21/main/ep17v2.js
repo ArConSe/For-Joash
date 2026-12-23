@@ -1,7 +1,7 @@
 // Balitang Kulot #17 v2 (watch-time rework) "Bise sa Pasko" (90 s, 23 Dec 2026). Fictional cast: Senador Biro (nominee stand-in, no likeness),
 // Kongresista Antok, Juan. Joke on the process (fast holiday confirmation next to the budget), never on anyone's honesty.
 import { run, rehook, law, endCard, sign, src, YEL, GREEN, BLUE, charW, closeUp, chip, stamp, shadow, text_c, factCard, shake, ease, F, FX, WHITE, RED, DARK, OUT, HONEY, IVORY, FEET, clamp, lerp, ease_out } from './epkit.js';
-const VOTE = false;   // set true once Congress confirms on 23 Dec (also swap n2 voice and end card)
+const VOTE = true;    // set true once Congress confirms on 23 Dec (also swap n2 voice and end card)
 const KEYS = ['o1','o2','n1','n2','j1','b1','r1','n3','j2','a2','l1','l2','l3','j3','q9'];
 function chair(d, x, y, s, label = 'BISE') {     // big empty office chair with a name plate
   d.rounded_rectangle([x - 120 * s, y - 330 * s, x + 120 * s, y - 60 * s], 30 * s, [120, 30, 40], OUT, 6);
@@ -33,5 +33,5 @@ run({ KEYS, topic: 'BISE SA PASKO', hookTxt: ['', 'ISANG BUDGET, ISANG BISE', 'B
     a2: (d, t, u, D) => { closeUp(d, 'antok', t, 2.3, { expr: 'smug', arms: [150 + 12 * Math.sin(u * 6), 8, -10, 12], seed: 3 }); if (u > D * .3) stamp(d, 'SA KOMENTO, IHO!', 540, 470, u - D * .3, -6, YEL, 80); return { sh: shake(u, D * .3 + .1, .3, 12), zoom: 1 + .05 * ease(u / D), fy: 850 }; },
     _law: law(['1987 Konstitusyon, Art. VII, Sek. 9:', '- Bakanteng Bise: magnonomina ang', '  Pangulo mula sa Senado o Kamara.', '- Kumpirmasyon: mayorya ng LAHAT', '  ng kasapi, magkahiwalay na boto.', '- Tatapusin lang ang natitirang', '  termino (hanggang 30 Hunyo 2028).'], '1987 Const. Art. VII Sek. 9; termino: GMA, MB (21 Dis)'),
     j3: (d, t, u, D) => { shadow(d, 400, FEET + 6, 120); charW(d, 'juan', 400, .8, t, { expr: 'happy', look: [1, 0], arms: [150, 8, 12, 12], seed: 0 }); if (u > D * .4) chip(d, 'KONGRESO ANG BOTANTE', 560, 620, u - D * .4, YEL, DARK, 50); return { fy: 1000 }; },
-    q9: endCard('ANG TOTOONG BALITA', ['Nominasyon: 21 Dis 2026; tinanggap.', 'Botohan sa Kongreso: target 23 Dis,', 'kasabay ng ratipikasyon ng budget.', 'Minorya sa Senado: mag-a-abstain.', 'Termino: hanggang 30 Hunyo 2028.'], 'GMA, Manila Bulletin, PNA, Tribune (21-22 Dis)', 'Mabilis ba o tama lang? Isulat sa komento!'),
+    q9: endCard('ANG TOTOONG BALITA', ['Nominasyon: 21 Dis 2026.', 'Kinumpirma ng Kongreso: 23 Dis 2026.', 'Termino: hanggang 30 Hunyo 2028.'], 'GMA, PNA (21 Dis); AP, Manila Times (23 Dis)', 'Mabilis ba o tama lang? Isulat sa komento!'),
   } });
