@@ -15,8 +15,7 @@
   },
   "env": {
     "DISABLE_NON_ESSENTIAL_MODEL_CALLS": "1",
-    "CLAUDE_CODE_SUBAGENT_MODEL": "haiku",
-    "CLAUDE_CODE_SUBAGENT_MODEL_FORCE": "1"
+    "CLAUDE_CODE_SUBAGENT_MODEL": "sonnet"
   },
   "model": "sonnet",
   "advisorModel": "opus",
