@@ -1,0 +1,20 @@
+SLUG='ep25_2026_sa_90_segundo'; TITLE='2026 sa 90 Segundo'
+LINES = [
+('o1','kulot',0.05,0.12,'Buong taon, siyamnapung segundo lang? Ang bilis! Ang pila nga, hindi pa umuusad!',2.5),
+('o2','juan',0.08,0.25,'Kap, nakapila pa po ako mula Enero!',2),
+('n1','narr',0.1,0.15,'Enero. Itinigil ang pagkumpiska ng lisensya, matapos umangal ang mga motorista.',3),
+('j1','juan',0.08,0.25,'Salamat po! Eh ang pasensya ko, kailan po ibabalik?',2),
+('n2','narr',0.1,0.15,'Bawal na rin ang mukha ng opisyal sa mga proyekto ng gobyerno.',3),
+('k2','kulot',0.08,0.3,'Tinanggal ko na! Heto ang bagong tarpulin: tinanggal ni Kap!',2),
+('n3','narr',0.1,0.15,'Marso. Apat na araw na lang ang pasok sa ilang tanggapan, para makatipid.',3),
+('j3','juan',0.08,0.25,'Apat na araw ang pasok. Ang pila ko, limang araw pa rin!',2),
+('n5','narr',0.1,0.4,'Mayo. May senador na matagal na wala. Pagbalik... takbo agad sa hagdan!',3),
+('n6','narr',0.1,0.15,'Hunyo. Dalawang senador ang nagsabing sila ang pangulo ng Senado.',3),
+('j6','juan',0.08,0.25,'Dalawang pangulo, isang upuan? Trip to Jerusalem!',2),
+('n8','narr',0.1,0.15,'Hulyo. Hiniling ng Pangulo na alisin sa bayarin ang kuryenteng nawala.',3),
+('j8','juan',0.08,0.3,'Nawala na, ako pa ang nagbayad? Parang dating kasintahan!',2),
+('n9','narr',0.1,0.15,'Setyembre. Inusog nang dalawang taon ang halalan sa barangay.',3),
+('k9','kulot',0.08,0.25,'Hindi sayang ang poster ko! Palitan lang ang taon!',2),
+('j12','juan',0.08,0.35,'At ako po... nakapila pa rin.',2),
+('l1','narr',0.2,0.15,'Alam mo ba? Ayon sa batas, kapag sumulat ka sa tanggapan ng gobyerno, dapat kang sagutin sa loob ng labinlimang araw ng trabaho.',5),
+('q9','narr',0.2,2.0,'Natawa ka ba sa taong ito, o naiyak? Isulat sa komento!',4)]
