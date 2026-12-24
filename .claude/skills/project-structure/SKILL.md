@@ -46,6 +46,8 @@ Used once or twice? No shape: a prompt is enough. Add stages only after the step
 
 Copy `assets/templates/stage-CONTEXT.md` from icm-architect. It names the exact input files, the steps, the output file, and **one check** that must pass before the next stage. A person's check stays a person's: anything sent, published, paid or signed waits for the owner.
 
+When the same pipeline runs many times and each result is kept (episodes, proposals), the contracts stay in `stages/` and each run gets its own folder, named for what it is: `episodes/ep24/01_research/`. A run folder holds only that run's files, never a contract or a script.
+
 Shared parts (scripts, templates, styles) live once in `context/` or `_templates/`, not copied into each run. If a run needs a change, change the shared part, or pass it as a setting.
 
 ## Rules
