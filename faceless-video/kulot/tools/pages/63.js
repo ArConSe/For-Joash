@@ -1,0 +1,21 @@
+const lawFn = law(["Magbigay-daan sa ambulansiya", "at trak ng bumbero kapag", "may sirena."], "RA 4136, Sek. 49 (Land Transportation Code)");
+const S = {
+  o1: (d, t) => { d.rectangle([520, 700, 1040, 1200], [30, 30, 40], OUT, 10); d.rectangle([550, 730, 1010, 1170], [235, 240, 250]); text_c(d, [780, 830], 'EDSA', F(110), RED, 6); for (let i = 0; i < 4; i++) kotse(d, 610 + i * 115, 1140, .3, C5[i], t); text_c(d, [780, 950], '1 TAON', F(70), DARK, 0); head(d, '23 KILOMETRO, 1 TAON!', 'EDSA, ANG PELIKULA!'); wd(d, 'tipid', 270, .8, t, { expr: 'happy', look: [.8, 0], arms: [150 + 8 * Math.sin(t * 8), 80, 12, 8], seed: 3 }); return { fy: 1000 }; },
+  o2: say('juan', 'tired', [['PELIKULA BA IYAN', 'd', .1], ['O BYAHE KO PAUWI?', 'r', .5]], 'open'),
+  o3: say('tipid', 'smug', [['PAREHO, IHO!', 'y'], ['WALANG MAIKLI!', 'r', .45]], 'both'),
+  n1: info((d, t, u, D) => { calPage(d, 250, 640, 'ENE', '2026', YEL); text_c(d, [690, 600], 'EKSENA 1', F(84), WHITE, 8); card(d, 420, 830, 440, 250, [235, 245, 255]); d.rectangle([424, 860, 856, 920], BLUE); text_c(d, [640, 891], 'LISENSYA', F(48), WHITE, 0); d.ellipse([460, 940, 560, 1040], [215, 165, 120], OUT, 5); for (let i = 0; i < 3; i++) d.rectangle([600, 950 + i * 38, 820 - i * 30, 966 + i * 38], [170, 170, 180]); if (u > D * .5) stamp(d, 'BAWAL KUMPISKAHIN', 540, 960, u - D * .5, -8, RED, 72); }, 'Philstar, GMA (Ene 2026)', 1130),
+  u1: say('usok', 'tired', [['NANGANGATI ANG KAMAY!', 'r', .1]], 'both'),
+  n2: info((d, t, u, D) => { calPage(d, 250, 640, 'BUONG', '2026', YEL); text_c(d, [690, 600], 'EKSENA 2', F(84), WHITE, 8); hole(d, 420, 1030, 1); cone(d, 200, 1090, 1); backhoe(d, 780, 1090, .95, t); if (u > D * .5) chip(d, u > D * .8 ? 'TARGET: ' + 'PASKO?' : 'TARGET: MAYO', 690, 710, u - D * .5, WHITE, RED, 58); }, 'Tribune (2025), GMA (Dis 2026)', 1130),
+  j1: say('juan', 'shock', [['MAY KASUNOD PO?', 'd'], ['SANA HUWAG NA!', 'r', .45]], 'clasp'),
+  n3: info((d, t, u, D) => { calPage(d, 250, 640, 'AGO', '2026', YEL); text_c(d, [690, 600], 'EKSENA 3', F(84), WHITE, 8); pc(d, 330, 1100, .95, 'LUMA', [215, 200, 160], 1, t); pc(d, 750, 1100, .95, 'BAGO', [235, 238, 245], 0, t); }, 'Rappler, Philstar (Ago 2026)', 1130),
+  u2: say('usok', 'shock', [['NAKA-SAKSAK PA!', 'r', .3]], 'point'),
+  n4: info((d, t, u, D) => { calPage(d, 250, 640, 'NOB', '2026', YEL); text_c(d, [690, 600], 'EKSENA 4', F(84), WHITE, 8); for (let r = 0; r < 2; r++) for (let i = 0; i < 4; i++) kotse(d, 190 + i * 235, 960 + r * 130, .55, C5[(i + r * 2) % 5], t); if (u > D * .6) chip(d, 'PATI SENADOR!', 690, 720, u - D * .6, WHITE, RED, 60); }, 'GMA (Nob 2026)', 1130),
+  j2: say('juan', 'smug', [['MGA ESPESYAL NA PANAUHIN!', 'y', .1]], 'point'),
+  n5: info((d, t, u, D) => { calPage(d, 250, 640, 'DIS', '2026', YEL); text_c(d, [690, 600], 'EKSENA 5', F(84), WHITE, 8); booth(d, 830, 1100, u < D * .5 ? 1 : 0); }, 'Philstar, Tribune (Dis 2026)', 1130),
+  u3: say('usok', 'happy', [['NAWALA ANG HARANG!', 'g'], ['NAIWAN ANG TRAPIK!', 'r', .5]], 'both'),
+  j3: say('juan', 'happy', [['PAANO NAGTAPOS?', 'd', .1]], 'think'),
+  p1: act('tipid', 260, .76, 'smug', 'point', (d, t) => { road(d); for (let r = 0; r < 2; r++) for (let i = 0; i < 3; i++) kotse(d, 520 + i * 220, 1470 + r * 160, .52, C5[(i + r) % 5], t); sign(d, 790, 900, ['GUADALUPE'], .75); d.line([[790, 998], [790, 1330]], OUT, 14); }, [['HINDI PA, IHO!', 'y', .05]]),
+  _law: lawShot(lawFn),
+  q9: endCard('ANG TOTOONG BALITA', ["2026 sa kalsada: tigil-kumpiska ng", "lisensya (Ene), kumpuni ng EDSA (buong", "taon), dalawang sistema ng LTO (Ago),", "trapik ng ASEAN (Nob) at tol na walang", "harang (Dis)."], "Philstar, GMA, Tribune, Rappler", "Ilang oras ka naipit? Isulat sa komento!") };
+run({ KEYS, topic: "EDSA, ANG PELIKULA", hookTxt: ['', '', ''], KW: ["EDSA!", "PELIKULA", "MAIKLI!", "LISENSYA.", "NANGANGATI", "PASKO.", "HUWAG", "SINUSPINDE.", "NAKA-SAKSAK", "SENADOR.", "PANAUHIN!", "HARANG", "TRAPIK!", "NAGTAPOS", "GUADALUPE", "KOMENTO!"],
+  bgs: {"o1": "sky", "o2": "warm", "o3": "green", "n1": "navy", "u1": "green", "n2": "navy", "j1": "warm", "n3": "navy", "u2": "green", "n4": "navy", "j2": "warm", "n5": "navy", "u3": "green", "l1": "navy", "j3": "warm", "p1": "sky", "q9": "green"}, flashes: ["o2", "o3", "n1", "n2", "n3", "n4", "n5", "l1", "q9"], shots: S });

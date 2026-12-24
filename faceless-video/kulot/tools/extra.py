@@ -19,6 +19,10 @@ X={
 53:[('j3','x1','antok','Bumili ka! Pero tatlong pirma rin ang resibo!',.35)],
 54:[('n3','x1','juan','Parang ako po, kapag tinawag sa pisara!',.35)],
 56:[('k3','x1','juan','May unan na po ang upuan ninyo!'),('x1','x2','kulot','Regalo iyan, iho! Mula sa akin, para sa akin!',.4)],
+59:[('n1','x1','juan','Kaya po pala ayaw akong papasukin! Mali ang kulay ko!',.35)],
+66:[('a1','x1','juan','May pisara po ba roon?'),('x1','x2','antok','Ang katawan ng puno, iho! Huwag mong burahin ang puso!',.45)],
+68:[('n2','x1','itay','Dalawang libo? Mas mahal pa sa damit ko!',.35),('t1','x2','usok','Sa balikat? Doon ba ang tiyan mo?',.35)],
+69:[('n1','x1','juan','Tatlong taon pa po! Panis na ang pulutan!',.4),('d2','x2','juan','Pati po kape? Ano pa ang libre?')],
 }
 def merge(n,L):
     for a,*l in X.get(n,[]): L.insert([x[0] for x in L].index(a)+1,l)

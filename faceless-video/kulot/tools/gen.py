@@ -31,7 +31,31 @@ CFG={ # punch segs, batas segs, teaser segs, punch question, cover L1 (<=22), L2
  53:([('j4', 'j5')],[('l1','l1')],[('o1','o3'),('j1', 'a1')],'Natawa ka ba o nagutom?','ISANG LATA NG KARNE','TATLONG PIRMA MUNA',1.0),
  54:([('j2', 'k3')],[('l1','l1')],[('o1','o3'),('j1', 'k1')],'Natawa ka ba o natakot?','MAY NANININGIL, KAP!','PATAYIN ANG ILAW!',1.0),
  55:([('j2', 'k4')],[('l1','l1')],[('o1','o3'),('j5', 'k5')],'Natawa ka ba o nainis?','WALA NANG MUKHA','MAY PAUNAWA NAMAN',1.0),
- 56:([('j5', 'k5')],[('l1','l1')],[('o1','o3'),('j3', 'k3')],'Natawa ka ba o pumalakpak?','PARANGAL PARA KAY KAP','SIYA RIN ANG HURADO',1.0)}
+ 56:([('j5', 'k5')],[('l1','l1')],[('o1','o3'),('j3', 'k3')],'Natawa ka ba o pumalakpak?','PARANGAL PARA KAY KAP','SIYA RIN ANG HURADO',1.0),
+ 58:([('j2','p2')],[('l1','l1')],[('o1','o3'),('j1','p1')],'Natawa ka ba o napa-load?','NAUBUSAN NG LOAD','UMIIKOT LANG PO',1.0),
+ 59:([('j2','j3')],[('l1','l1')],[('o1','o3'),('j1','p1')],'Natawa ka ba o nagulat?','ASUL NA PASAPORTE','KANINONG BANSA?',1.0),
+ 60:([('j2','j3')],[('l1','l1')],[('o1','o3'),('j1','a1')],'Natawa ka ba o nainis?','DALAWA ANG SISTEMA','LUMA ANG GAMIT',1.0),
+ 61:([('j1','u1')],[('l1','l1')],[('o1','o3'),('j4','u4')],'Natawa ka ba o naipit?','WALA NANG HARANG','WALA NA RING LOAD',1.0),
+ 62:([('u1','p2')],[('l1','l1')],[('o1','o3'),('j1','p1')],'Natawa ka ba o nainis?','NASAAN ANG BAYAD?','NASA TRAPIK PA',1.0),
+ 63:([('j3','p1')],[('l1','l1')],[('o1','o3'),('n5','u3')],'Natawa ka ba o naipit?','EDSA ANG PELIKULA','WALANG MAIKLI',1.0),
+ 65:([('j2','d2')],[('l1','l1')],[('o1','o3'),('j1','d1')],'Natawa ka ba o nainis?','BAWAL ANG DINASTIYA','PABOR ANG PAMILYA',1.0),
+ 66:([('j3','a3')],[('l1','l1')],[('o1','o3'),('j1','a1')],'Natawa ka ba o naalala mo ang klase mo?','NASAAN ANG SILID?','LIBAN SIYA, IHO!',1.0),
+ 67:([('t3','j3')],[('l1','l1')],[('o1','o3'),('j1','p1')],'Natawa ka ba o nanabik?','OSPITAL NI LOLO','5 HANGGANG 7 TAON PA',1.0),
+ 68:([('t2','u2')],[('l1','l1')],[('o1','o3'),('j1','t1')],'Natawa ka ba o nagdamit?','MULTA SA TIYAN','MAINIT LANG!',1.0),
+ 69:([('j2','u2')],[('l1','l1')],[('o1','o3'),('d1','j3')],'Natawa ka ba o nauhaw?','PUWEDENG BUMOTO','BAWAL TUMAGAY',1.0),
+ 71:([('j1','t1')],[('l1','l1')],[('o1','o3'),('j2','t2')],'Natawa ka ba o nakuryente?','NAWALA ANG KURYENTE','TAYO ANG NAGBAYAD',1.0),
+ 72:([('j3','a3')],[('l1','l1')],[('o1','o3'),('j1','a1')],'Natawa ka ba o nagbilang?','NASAAN ANG IKAAPAT?','TAGABILANG PA NAMAN',1.0),
+ 73:([('j3','j4')],[('l1','l1')],[('o1','o3'),('j1','p1')],'Natawa ka ba o bumulong?','SHH! LIHIM IYAN!','NATUTULOG ANG BILYON',1.0),
+ 74:([('j4','j5')],[('l1','l1')],[('o1','o3'),('j1','u1')],'Natawa ka ba o nagutom?','TAWAGIN ANG SAKSI','SITSIRYA PO IYAN',1.0),
+ 75:([('j1','p2')],[('l1','l1')],[('o1','o3'),('j3','p3')],'Natawa ka ba o nagulat?','NASAAN ANG SINUNDO?','MAY PASALUBONG NAMAN',1.0),
+ 76:([('j2','a5')],[('l1','l1')],[('o1','o3'),('j1','a1')],'Natawa ka ba o nagtabo?','NASAAN ANG BOMBA?','ESTASYON LANG MUNA',1.0),
+ 77:([('j6','u4')],[('l1','l1')],[('o1','o3'),('n2','u1')],'Natawa ka ba o may hinahanap?','LIMA ANG NAWAWALA','PATI ANG NAGHAHANAP',1.0),
+ 79:([('j3','u3')],[('l1','l1')],[('o1','o3'),('j1','u1')],'Natawa ka ba o nagutom?','UMORDER SI RIZAL','SINO ANG MAGBABAYAD?',1.0),
+ 80:([('j5','d5')],[('l1','l1')],[('o1','o3'),('j1','d1')],'Natawa ka ba o nagutom?','BAGONG SAKO','LUMANG BIGAS',1.0),
+ 81:([('j3','p3')],[('l1','l1')],[('o1','o3'),('j2','p2')],'Natawa ka ba o natakot?','KALAHATING ARAW','KALAHATI ANG GABAY',1.0),
+ 82:([('j2','b2')],[('l1','l1')],[('o1','o3'),('j1','b1')],'Natawa ka ba o nainis?','LILIPAT NA KAMI!','NOONG ISANG TAON PA',1.0),
+ 83:([('j1','t1')],[('l1','l1')],[('o1','o3'),('j2','t2')],'Natawa ka ba o may kilala kang ganito?','MALING KORTE','SAANG BARANGAY IYAN?',1.0),
+ 84:([('j3','a3')],[('l1','l1')],[('o1','o3'),('j2','a2')],'Natawa ka ba o naalala mo ang guro mo?','BAON NG GURO?','LIBAN PO!',1.0)}
 pu,ba,te,pq,L1,L2,off=CFG[n0]
 name='Balitang-Kulot-'+ep.TITLE.replace(',','').replace(' ','-'); mp4=f'{H}/ep{n0}/page/out/{name}.mp4'
 K=[l[0] for l in ep.LINES]; tl=json.load(open(f'{H}/ep{n0}/page/timeline.json')); S,D=tl['START'],tl['DUR']; SL=2.2
