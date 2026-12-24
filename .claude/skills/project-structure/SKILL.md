@@ -51,7 +51,7 @@ Shared parts (scripts, templates, styles) live once in `context/` or `_templates
 ## Rules
 
 1. **One home per fact.** Prices, terms, contact details and rules are written once and linked. A second copy needs a reason, and says where the master is.
-2. **Route with links.** In `CLAUDE.md`, `HANDOFF.md` and READMEs write `[prices](context/prices.md)`, not only the name in backticks, so the checker can prove it opens.
+2. **Route with links.** In `CLAUDE.md`, `HANDOFF.md` and READMEs make the file name a markdown link, not only a name in backticks, so the checker can prove it opens.
 3. **Load only what the task needs.** Entry file, one contract and its inputs stay under about 8,000 tokens. Search long reference files instead of reading them whole.
 4. **State is in files,** never only in a chat. End real work by replacing `HANDOFF.md`.
 5. **Private stays private.** Client files, leads, payroll, contracts and supplier costs never go to a public repository. Check visibility before the first push.
