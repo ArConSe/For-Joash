@@ -1,0 +1,21 @@
+SLUG='ep26_isang_taon_na_ang_hukay'; TITLE='Isang Taon na ang Hukay'
+LINES = [
+('o1','usok',0.05,0.12,'Maligayang kaarawan! Isang taon ka na!',2.2),
+('o2','juan',0.08,0.15,'Kaninong anak po iyan?',1.5),
+('o3','usok',0.08,0.35,'Anak? Hukay iyan, iho!',2),
+('n1','narr',0.1,0.2,'Isang taon na ang pagkukumpuni sa EDSA. Nagsimula ito noong bisperas ng Pasko, taong nakaraan.',4),
+('j1','juan',0.08,0.3,'Kaya pala isang taon na rin akong naiipit!',2),
+('n2','narr',0.1,0.2,'Ang unang plano: matatapos sa Mayo.',2.5),
+('u2','usok',0.08,0.5,'Natapos naman ang Mayo, iho! Ang EDSA, hindi pa!',2.5),
+('n3','narr',0.1,0.2,'Para patas: ayon sa mga ulat, natapos noong Hulyo ang unang bahagi.',3),
+('j5','juan',0.08,0.3,'Salamat po! Umandar na ako... hanggang sa ikalawang bahagi!',2.5),
+('n4','narr',0.1,0.25,'Ang ikalawang bahagi, hanggang Monumento, ginagawa pa. Posibleng sa susunod na taon pa matapos.',4),
+('j2','juan',0.08,0.2,'May regalo po ako sa may kaarawan... semento!',2.5),
+('u3','usok',0.08,0.5,'Salamat, iho! Bubuksan namin... sa susunod na kaarawan!',2.5),
+('j6','juan',0.08,0.15,'Ilan na po ang kandila noon?',1.5),
+('u6','usok',0.08,0.4,'Dalawa, iho! Para maliwanag ang hukay sa gabi!',2),
+('l1','narr',0.2,0.15,'Alam mo ba? Ayon sa Saligang Batas, may karapatan ang bayan na malaman ang mga bagay na mahalaga sa publiko.',4),
+('l3','narr',0.1,0.3,'Kaya puwede kang humingi ng kopya ng kontrata ng proyekto.',3),
+('u4','usok',0.1,0.15,'Hipan mo na ang kandila! Humiling ka, iho!',2.2),
+('j4','juan',0.08,0.5,'Sana po... makauwi ako bago ang ikalawang kaarawan!',2.5),
+('q9','narr',0.2,2.2,'Aabot ba sa ikalawang kaarawan ang hukay? Oo o hindi? Isulat sa komento!',5)]
