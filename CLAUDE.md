@@ -35,6 +35,12 @@ Every coding task: apply the `ponytail` skill at `full` level, always on.
 - **Outside Claude (laptop):** `snip` filters shell output, always on. Compression
   of everything else: use **one** of `headroom` or `token-optimizer`, never both.
 
+## Where to go
+
+- What is in this repo: [README.md](README.md). Video rules: [faceless-video/CLAUDE.md](faceless-video/CLAUDE.md).
+- Where a file goes, or a process that repeats: the `project-structure` skill, then `icm-architect`.
+- This repo is public: no client files, prices, voice samples or private notes.
+
 ## NurseCalc
 
 NurseCalc moved to its own repo, ArConSe/NurseCalc. Its accuracy rules are in that repo's CLAUDE.md.
