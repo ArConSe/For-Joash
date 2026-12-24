@@ -1,0 +1,21 @@
+SLUG='ep27_dagdag_basta_walang_palya'; TITLE='Dagdag 20, Basta Walang Palya'
+LINES = [
+('o1','antok',0.05,0.12,'Maligayang Bagong Taon! May dagdag kang dalawampung porsiyento!',2.5),
+('o2','juan',0.08,0.15,'Dagdag po sa sahod?',1.5),
+('o3','antok',0.08,0.3,'Dagdag sa benepisyo sa ospital, iho!',2),
+('j1','juan',0.08,0.3,'Ah... ang regalong ayaw kong buksan!',2),
+('n1','narr',0.1,0.2,'Simula Enero uno, may dagdag na dalawampung porsiyento ang PhilHealth para sa mga regular na naghuhulog.',4),
+('a1','antok',0.08,0.2,'Basta nakahulog ka ng labinlimang buwan... sa huling labingwalo!',3),
+('j2','juan',0.08,0.3,'Sandali po... kulang ang daliri ko sa pagbilang!',2),
+('a2','antok',0.08,0.4,'Hiramin mo ang akin, iho!',1.6),
+('n2','narr',0.1,0.2,'Paalala: ang dagdag ay batay sa halagang itinakda ng PhilHealth, hindi sa buong singil ng ospital.',4),
+('j4','juan',0.08,0.15,'Kaya po pala ang liit ng letra!',1.8),
+('a3','antok',0.08,0.35,'Nasa likod pa ang iba, iho!',1.8),
+('n3','narr',0.1,0.2,'Hindi sakop ang ilang espesyal na pakete. Susuriin din ito pagkaraan ng isang taon.',3.5),
+('a4','antok',0.08,0.2,'Kaya huwag kang papalya, iho! Kahit sa panaginip!',2.2),
+('j5','juan',0.08,0.4,'Nanaginip nga po ako... naghuhulog pa rin!',2.2),
+('l1','narr',0.2,0.15,'Alam mo ba? Ayon sa batas, hindi hadlang ang kulang na hulog para makakuha ng benepisyo.',4),
+('l3','narr',0.1,0.25,'Pero ang dagdag na ito, para lang sa mga regular na naghuhulog.',3),
+('j6','juan',0.08,0.15,'Kumpleto po ang hulog ko! Nasaan ang premyo?',2.2),
+('a5','antok',0.08,0.5,'Manatili kang malusog, iho! Iyan ang premyo!',2.2),
+('q9','narr',0.2,2.2,'Sapat ba ang dagdag? Oo o hindi? Isulat sa komento!',4.5)]

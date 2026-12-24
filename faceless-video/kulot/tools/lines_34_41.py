@@ -1,0 +1,75 @@
+from mkl import build
+J,N='juan','narr'
+def L(*a): return list(a)
+K='kulot';U='usok';A='antok';B='biro';M='ambag';T='tatay'
+build({
+34:('tulay_papuntang_bundok','Tulay Papuntang Bundok',L(
+('o1',K,'Tapos na ang tulay, iho! Tumawid ka na!'),('o2',J,'Kapitan, bundok na po ang kasunod!'),('o3',K,'Umakyat ka! Kasama iyan sa tanawin!',.35),
+('n1',N,'Isang tulay sa Bukidnon ang nag-viral. Sa bidyo, nagtatapos ito sa gilid ng burol.'),('j1',J,'Baka po nahihiya pang dumiretso!'),('k1',K,'Nagpapahinga lang, iho! Tatlong taon na!',.35),
+('n2',N,'Tatlong taon itong walang pondo sa budget, kaya nahinto ang gawa.'),('n3',N,'Paliwanag ng DPWH: ikakabit pa ito sa daan sa kabila ng burol.'),
+('j2',J,'Kalahating tulay po muna?'),('k2',K,'Hulugan, iho! Gaya ng telepono mo!',.3),('j3',J,'Hulugan po? Baka mahulog ako!',.5),
+('n4',N,'May hiling na mga limampung milyong piso para maituloy ito ngayong taon.'),
+('l1',N,'Alam mo ba? Ayon sa batas, bago pumasok sa kontrata ang gobyerno, dapat may sapat na pondo.'),
+('k4',K,'Nakikita mo ba ang dulo, iho?'),('j4',J,'Opo, Kapitan! Kambing po ang unang tumawid!',.35),('k5',K,'Magaling! May gumagamit na!',.5),
+('q9',N,'Ikaw, tatawid ka ba o maghihintay? Isulat sa komento!'))),
+35:('lisensya_balik_muna','Lisensya Balik Muna',L(
+('o1',U,'Akin na ang lisensya mo, iho!'),('o2',J,'Sir, bawal na po kumpiskahin!'),('o3',U,'Ha? Kakakabisado ko pa lang ng linya!',.35),
+('n1',N,'Isang taon na ngayon mula nang ipahinto ng kagawaran ang pagkumpiska ng lisensya, matapos umalma ang publiko.'),('j1',J,'Ang bilis po pala kapag nag-viral!'),('u1',U,'Kaya ngumiti ka, iho! Baka may kumukuha ng bidyo!',.35),
+('n2',N,'Pero hindi ka pa ligtas. May labinlimang araw ng trabaho para ayusin ang paglabag.'),('j2',J,'Labinlimang araw po? Kasama ang pila?'),('u2',U,'Hindi, iho! Ang pila, may sariling kalendaryo!',.4),
+('n3',N,'Kapag hindi naayos, puwedeng masuspinde ang lisensya.'),('u3',U,'Larawan na lang ang kukunin ko!'),('j3',J,'Ng lisensya po?'),('u4',U,'Ng sarili ko, iho! Baka mag-viral!',.4),
+('l1',N,'Alam mo ba? Kinikilala rin ng kagawaran ang elektronikong lisensya. Puwede mo itong ipakita sa telepono.'),
+('j4',J,'Heto po ang telepono ko!'),('u5',U,'Salamat, iho! Akin na!'),('j5',J,'Sir... ipapakita lang po! Hindi ipapakumpiska!',.3),('u6',U,'Nasanay lang ang kamay ko, iho!',.5),
+('q9',N,'Ikaw, alin ang gamit mo? Plastik o nasa telepono? Isulat sa komento!'))),
+36:('opisina_laban_sa_opisina','Opisina Laban sa Opisina',L(
+('o1',A,'Ginugulo ka ng opisina? May opisina kami para riyan!'),('o2',J,'Opisina po laban sa opisina?'),('o3',A,'Oo, iho! Kumuha ka ng numero!',.35),
+('n1',N,'Sa budget na inaprubahan ng Kongreso, may dalawampu\'t limang milyong piso para sa isang mesang tutulong sa maliliit na negosyo.'),('j1',J,'Isang mesa po? Ang mahal ng mesa!'),('a1',A,'May upuan pa iyan, iho!',.35),
+('n2',N,'Layunin nitong tulungan ang mga negosyong ginigipit, lalo na ng ilang tanggapan ng gobyerno.'),('j2',J,'Paano po magreklamo?'),('a2',A,'Tatlong kopya, dalawang larawan, isang permit!'),('j3',J,'Permit po para magreklamo sa permit?'),('a3',A,'Mabilis kang matuto, iho!',.4),
+('n3',N,'Para patas: pagsubok pa lang ito, at hindi pa bukas ang mesa.'),('j4',J,'Kung ang mesa po ang manggulo?'),('a4',A,'May isa pang mesa, iho! Sa kabilang palapag!',.4),
+('l1',N,'Alam mo ba? Ayon sa batas, tatlong araw ng trabaho lang ang dapat abutin ng simpleng transaksiyon sa gobyerno.'),
+('j5',J,'Tatlong araw po? Nasa pila pa ako!'),('a5',A,'Kaya nga simula bukas ang bilang, iho!',.5),
+('q9',N,'Nahirapan ka na ba sa pagkuha ng permit? Oo o hindi? Isulat sa komento!'))),
+37:('absent_tapos_takbo','Absent Tapos Takbo',L(
+('o1',B,'Tabi! Huli na ako sa sesyon!'),('o2',J,'Ilang buwan na po kayong huli, Senador!'),('o3',B,'Kaya nga tumatakbo ako, iho!',.35),
+('n1',N,'Mayo ng nakaraang taon, isang senador ang bumalik sa Senado matapos ang ilang buwang pagliban.'),('n2',N,'May hinaharap siyang warrant. Nag-viral ang pagtakbo niya sa hagdan, at ginawa pang laro sa internet.'),
+('j1',J,'Ang lolo ko po, hingal na sa ikatlong baitang!'),('b1',B,'Ensayo lang iyan! Ilang buwan akong nagpahinga!',.35),
+('j2',J,'Kapag ang manggagawa po ang lumiban ng ilang buwan?'),('b2',B,'Ay, bawal iyan! Kaltas sa sahod!',.3),('j3',J,'E kayo po?',.4),('b3',B,'Sandali... tatakbo muna ako!',.45),
+('l1',N,'Alam mo ba? Ayon sa Saligang Batas, hindi maaaring arestuhin ang mambabatas habang may sesyon, kung ang parusa ay hindi lalampas sa anim na taon.'),('l3',N,'Kapag mas mabigat ang kaso, hindi na ito sakop.',.3),
+('j4',J,'Tatakbo po saan? Sa hagdan... o sa halalan?'),('b4',B,'Alin ang mas malapit, iho?',.5),
+('q9',N,'Dapat bang may kaltas ang mambabatas na lumiliban? Oo o hindi? Isulat sa komento!'))),
+38:('dalawang_pangulo_isang_upuan','Dalawang Pangulo Isang Upuan',L(
+('o1',M,'Ako ang pangulo ng Senado!'),('o2',B,'Hindi! Ako ang pangulo ng Senado!'),('o3',J,'Isa lang po ang upuan!',.35),
+('n1',N,'Hunyo ng nakaraang taon. Sa loob ng dalawang linggo, dalawang senador ang nagsabing sila ang pinuno ng Senado.'),('j1',J,'Sino po ang unang umupo?'),('m1',M,'Ako ang unang umupo!'),('b1',B,'Ako ang huling tumayo!',.35),
+('j2',J,'Magpapatugtog po ako! Kapag huminto, umupo na!'),('m2',M,'Walang tugtog, iho! May abogado kami!',.4),
+('n2',N,'May nagmungkahi ng hatian sa puwesto. Tinanggihan ito ng kabilang panig.'),('n3',N,'Natapos ang gulo nang umatras ang isa, at nahalal ang bagong pinuno.'),
+('j3',J,'Sino na po ang magliligpit ng mga upuan?'),('b2',B,'Hindi ko trabaho iyan!',.35),
+('l1',N,'Alam mo ba? Ayon sa Saligang Batas, ang pangulo ng Senado ay inihahalal ng mayorya ng lahat ng senador.'),
+('j4',J,'Sa bahay po namin, isa lang ang pangulo... si Nanay!'),('m3',M,'Walang kumokontra?'),('j5',J,'Subukan po ninyo!',.5),
+('q9',N,'Sino ang pangulo sa bahay ninyo? Si Nanay o si Tatay? Isulat sa komento!'))),
+39:('noche_buena_sa_enero','Noche Buena sa Enero',L(
+('o1',T,'Handa na ang Noche Buena, iho!'),('o2',J,'Tatay, Enero na po!'),('o3',T,'Kaya nga! Wala nang kapila!',.35),
+('n1',N,'Sa isang lungsod, ngayong ikalabintatlo ng Enero ang huling araw ng pagkuha ng pamaskong handog.'),('n2',N,'Mahigit siyamnapu\'t limang libong pamilya ang nasa listahan.'),
+('t1',T,'Ang Pasko natin, may palugit!'),('j1',J,'Sana po pati ang upa natin!',.4),
+('j2',J,'Tatay, may mga puso na po sa tindahan!'),('t2',T,'Tiklupin mo ang parol, iho! Gawin mong puso!',.4),
+('j3',J,'Mangangaroling pa po ba tayo?'),('t3',T,'Oo! Bakit walang nagbubukas ng pinto?'),('j4',J,'May pasok na po sila!',.4),
+('n3',N,'Para patas: kapag mahaba ang palugit, maikli ang pila.'),
+('l1',N,'Alam mo ba? Ang ikalabintatlong sahod, walang ganiyang palugit. Dapat itong ibigay hanggang ikadalawampu\'t apat ng Disyembre.'),
+('j5',J,'Ang hamon po, Tatay... may palugit pa ba?'),('t4',T,'Amuyin mo muna, iho!',.5),
+('q9',N,'Kailan ninyo tinatanggal ang parol? Enero o Hunyo? Isulat sa komento!'))),
+40:('labing_anim_naging_labing_apat','Labing-anim Naging Labing-apat',L(
+('o1',A,'Dalawang-katlo ng dalawampu\'t apat... labing-apat!'),('o2',J,'Sir, labing-anim po ang sagot ko!'),('o3',A,'Depende kung sino ang pumasok, iho!',.35),
+('n1',N,'Noong Setyembre, binago ng hukuman ng impeachment sa Senado ang pagbilang ng boto.'),('n2',N,'Mula labing-anim, naging labing-apat ang kailangan, dahil dalawampung senador lang ang ibinilang.'),
+('j1',J,'Kapag lumiban po ang kaklase ko, tataas ang marka ko?'),('a1',A,'Kung lumiban silang lahat, ikaw ang una sa klase!'),('j2',J,'Ako rin po ang huli!',.4),
+('j3',J,'Kapag ako lang po ang kumain, akin ang buong kanin?'),('a2',A,'Dalawang-katlo lang, iho! Ang tira, sa guro!',.4),
+('n3',N,'Umabot ito sa Korte Suprema. Ipinaubaya nito sa Senado ang pagbilang.'),('j4',J,'Kaya po pala ang hirap ng matematika!'),('a3',A,'Madali lang, iho! Gumagalaw lang ang sagot!',.4),
+('l1',N,'Alam mo ba? Ayon sa Saligang Batas, kailangan ang boto ng dalawang-katlo ng lahat ng miyembro ng Senado para mahatulan ang opisyal.'),
+('j5',J,'Sir, itama na po ninyo ang pagsusulit ko!'),('a4',A,'Tama na iyan ngayon! Bukas, titingnan natin!',.5),
+('q9',N,'Ano ang sagot mo? Labing-anim o labing-apat? Isulat sa komento!'))),
+41:('taga_lagay_ng_pangalan','Taga-lagay ng Pangalan',L(
+('o1',B,'Tatlumpu\'t dalawang komite, iho! May pangalan na lahat!'),('o2',J,'Nasaan po ang mga miyembro?'),('o3',B,'Iyan ang kulang!',.35),
+('n1',N,'Noong Agosto, sinabi ng pinuno ng Senado na tatlumpu\'t dalawang komite ang hindi pa kumpleto ang miyembro.'),('j1',J,'Parang pangkatang gawain po namin!'),('b1',B,'Sino ang gumagawa sa inyo?'),('j2',J,'Ako po! Ang iba, taga-lagay lang ng pangalan!',.35),('b2',B,'Magaling sila! Pang-Senado!',.4),
+('n2',N,'Nagkasagutan pa ang dalawang senador kung sino ang dahilan ng pagkaantala.'),('j3',J,'Sa amin po, nagsusumbong sa guro!'),('b3',B,'Sa amin, sa kamera!',.4),
+('j4',J,'Kailan po makukumpleto?'),('b4',B,'Bumuo tayo ng komite para diyan!',.5),
+('l1',N,'Alam mo ba? Ang bawat panukalang batas ay dumaraan sa tatlong pagbasa, sa magkakaibang araw. Sinusuri ito ng komite.'),
+('j5',J,'Ako na lang po ba ang gagawa ng lahat?'),('b5',B,'Salamat, iho! Ilagay mo ang pangalan ko!',.5),
+('q9',N,'Sino ka sa pangkat? Taga-gawa o taga-lagay ng pangalan? Isulat sa komento!'))),
+})

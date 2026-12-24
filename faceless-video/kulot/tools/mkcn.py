@@ -2,7 +2,9 @@
 import sys,re
 n=sys.argv[1]; body=sys.argv[2]
 s=open('/root/ep26/py/ep26_cn.py').read().replace('ep26',f'ep{n}').replace('#26',f'#{n}')
-a=s.index('def horn'); s=s[:a]+'''def audio():
+a=s.index('def horn'); s=s[:a]+'''KS = [l[0] for l in LINES]
+
+def audio():
     a = Audio(TOTAL); S, D = START, DUR; m = .5; s = lambda k: S[I[k]]; at = lambda k, f: s(k) + D[I[k]] * f
 '''+body+'''
     a.ding(s('l1') + .1, .12); a.ding(s('q9') + .1, .14)

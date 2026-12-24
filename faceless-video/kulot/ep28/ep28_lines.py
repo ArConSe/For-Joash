@@ -1,0 +1,21 @@
+SLUG='ep28_bagong_taon_bagong_toll'; TITLE='Bagong Taon Bagong Toll'
+LINES = [
+('o1','tipid',0.05,0.12,'Tatlo, dalawa, isa... Bagong Taon! Bagong bayad!',2.5),
+('o2','juan',0.08,0.15,'Hindi pa po ako nakakalabas ng bahay!',1.8),
+('o3','tipid',0.08,0.3,'Mauna na ang bayad, iho!',1.6),
+('n1','narr',0.1,0.2,'Simula Enero uno, tumaas ang bayad sa tulay ng Cebu at Cordova. Sampung piso ang dagdag sa kotse.',4),
+('j1','juan',0.08,0.15,'Sampung piso? Akala ko po, sampung paputok!',2.2),
+('a1','tipid',0.08,0.4,'Mas malakas ito, iho! Sa bulsa ang putok!',2.2),
+('n2','narr',0.1,0.2,'Limang piso naman ang dagdag sa ilang motorsiklo.',2.5),
+('n3','narr',0.1,0.2,'May balik-bayad para sa mga kuwalipikadong motorsiklo at pampublikong sasakyan.',3.5),
+('j2','juan',0.08,0.15,'Salamat po! Hanggang kailan?',1.6),
+('a2','tipid',0.08,0.3,'Hanggang katapusan ng Pebrero, iho!',2),
+('j3','juan',0.08,0.15,'Balik-bayad po ba iyan... o gatas na may petsa ng pagkapanis?',2.8),
+('a3','tipid',0.08,0.4,'Ubusin mo na, iho! Sayang!',1.8),
+('j4','juan',0.08,0.15,'Paano po kung mamangka na lang ako?',2),
+('a4','tipid',0.08,0.45,'Sandali... magkano kaya ang bayad sa bangka?',2.2),
+('l1','narr',0.2,0.15,'Alam mo ba? Sa mga pambansang expressway, ang Toll Regulatory Board ang nagpapasya sa bayad.',4),
+('l3','narr',0.1,0.25,'Sa tulay na ito, isang lokal na konseho ang nag-apruba.',3),
+('j5','juan',0.08,0.15,'Ang tumingin po sa dagat... libre pa ba?',2),
+('a5','tipid',0.08,0.5,'Sa ngayon, iho! Sa ngayon!',2),
+('q9','narr',0.2,2.2,'Ikaw, alin ang pipiliin mo? Tulay o bangka? Isulat sa komento!',4.5)]

@@ -9,7 +9,29 @@ CFG={ # punch segs, batas segs, teaser segs, punch question, cover L1 (<=22), L2
  30:([('j2','j4')],[('l1','l3')],[('o1','o3'),('j5','j5')],'Natawa ka ba o nagutom?','NAKAABANG LANG','PARANG PANGAKO',1.0),
  31:([('j3','a3')],[('l1','l1')],[('o1','o3'),('j2','a2')],'Natawa ka ba o nagulat?','HUWAG MONG UPUAN','MULTO SA LISTAHAN',1.0),
  32:([('k1','k2')],[('l1','l3')],[('o1','o3'),('j3','k4')],'Natawa ka ba o nainis?','NASAAN ANG PERA?','SULAT LANG, IHO!',1.0),
- 33:([('j5','t6')],[('l1','l3')],[('o1','o3'),('j3','t3')],'Natawa ka ba o napagod?','HAGDAN O ESCALATOR?','IKAW ANG GAGALAW!',1.0)}
+ 33:([('j5','t6')],[('l1','l3')],[('o1','o3'),('j3','t3')],'Natawa ka ba o napagod?','HAGDAN O ESCALATOR?','IKAW ANG GAGALAW!',1.0),
+ 34:([('k2','j3')],[('l1','l1')],[('o1','o3'),('j4','k5')],'Natawa ka ba o nahulog?','KAMBING ANG NAUNA','KALAHATING TULAY',1.0),
+ 35:([('j4','u6')],[('l1','l1')],[('o1','o3'),('u3','u4')],'Natawa ka ba o nainis?','AKIN NA ANG TELEPONO','NASANAY ANG KAMAY',1.0),
+ 36:([('j2','a3')],[('l1','l1')],[('o1','o3'),('j4','a4')],'Natawa ka ba o napagod?','P25 MILYONG MESA','REKLAMO SA PERMIT',1.0),
+ 37:([('j2','b3')],[('l1','l3')],[('o1','o3'),('j4','b4')],'Natawa ka ba o nainis?','KALTAS SA SAHOD?','SANDALI... TAKBO!',1.0),
+ 38:([('j4','j5')],[('l1','l1')],[('o1','o3'),('j1','b1')],'Natawa ka ba o natakot kay Nanay?','AKO! HINDI, AKO!','SINO ANG UUPO?',1.0),
+ 39:([('j3','j4')],[('l1','l1')],[('o1','o3'),('j2','t2')],'Natawa ka ba o nagutom?','PASKONG MAY PALUGIT','AMUYIN MO MUNA!',1.0),
+ 40:([('j1','j2')],[('l1','l1')],[('o1','o3'),('j3','a2')],'Natawa ka ba o nalito?','DEPENDE ANG SAGOT','GUMAGALAW NA BILANG',1.0),
+ 41:([('j1','b2')],[('l1','l1')],[('o1','o3'),('j4','b4')],'Natawa ka ba o natamaan?','32 KOMITE, KULANG','PANGKATANG GAWAIN',1.0),
+ 42:([('j3', 't4')],[('l1','l1')],[('o1','o3'),('t3', 't3')],'Natawa ka ba o nahilo?','SENADO NA TELESERYE','MAY KONTRABIDA NA!',1.0),
+ 43:([('j2', 'p2')],[('l1','l1')],[('o1','o3'),('j4', 'j5')],'Natawa ka ba o nainggit?','4 NA ARAW ANG PASOK','LIMANG ARAW ANG PILA',1.0),
+ 44:([('p1', 'p2')],[('l1','l1')],[('o1','o3'),('j1', 'u1')],'Natawa ka ba o nagtipid?','EMERHENSIYA!','ENERO PA AKO GANIYAN',1.0),
+ 45:([('j2', 'u2')],[('l1','l1')],[('o1','o3'),('j1', 'u1')],'Natawa ka ba o naubusan?','P10 NA BAWAS SA KRUDO','HANGGANG KANTO LANG',1.0),
+ 46:([('j3', 'p2')],[('l1','l1')],[('o1','o3'),('j1', 'p1')],'Natawa ka ba o nainis?','NASAAN ANG UMENTO?','NASA KORTE, IHO!',1.0),
+ 47:([('t1', 't2')],[('l1','l1')],[('o1','o3'),('j1', 'u1')],'Natawa ka ba o napagod?','P14 NA ANG PASAHE','NASAAN ANG DYIP?',1.0),
+ 48:([('j1', 'p1')],[('l1','l1')],[('o1','o3'),('j4', 'j5')],'Natawa ka ba o nanghina?','BAGONG REKORD NG PISO','PABABA NGA LANG',1.0),
+ 49:([('j2', 'u2')],[('l1','l1')],[('o1','o3'),('j3', 'u3')],'Natawa ka ba o naubos?','TAON NG GASOLINA','UMAANDAR ANG METRO',1.0),
+ 51:([('j2', 'j3')],[('l1','l1')],[('o1','o3'),('j1', 'k1')],'Natawa ka ba o nainis?','WALANG HALALAN?','KAP HANGGANG 2028',1.0),
+ 52:([('j2', 'j3')],[('l1','l1')],[('o1','o3'),('j1', 'd1')],'Natawa ka ba o nabingi?','KANINO ANG ISPIKER?','MAY PANGALAN KO!',1.0),
+ 53:([('j4', 'j5')],[('l1','l1')],[('o1','o3'),('j1', 'a1')],'Natawa ka ba o nagutom?','ISANG LATA NG KARNE','TATLONG PIRMA MUNA',1.0),
+ 54:([('j2', 'k3')],[('l1','l1')],[('o1','o3'),('j1', 'k1')],'Natawa ka ba o natakot?','MAY NANININGIL, KAP!','PATAYIN ANG ILAW!',1.0),
+ 55:([('j2', 'k4')],[('l1','l1')],[('o1','o3'),('j5', 'k5')],'Natawa ka ba o nainis?','WALA NANG MUKHA','MAY PAUNAWA NAMAN',1.0),
+ 56:([('j5', 'k5')],[('l1','l1')],[('o1','o3'),('j3', 'k3')],'Natawa ka ba o pumalakpak?','PARANGAL PARA KAY KAP','SIYA RIN ANG HURADO',1.0)}
 pu,ba,te,pq,L1,L2,off=CFG[n0]
 name='Balitang-Kulot-'+ep.TITLE.replace(',','').replace(' ','-'); mp4=f'{H}/ep{n0}/page/out/{name}.mp4'
 K=[l[0] for l in ep.LINES]; tl=json.load(open(f'{H}/ep{n0}/page/timeline.json')); S,D=tl['START'],tl['DUR']; SL=2.2

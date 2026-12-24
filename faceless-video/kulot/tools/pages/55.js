@@ -1,0 +1,27 @@
+const lawFn = law(['Bawal ikabit ang pangalan o', 'larawan ng opisyal sa', 'proyektong pera ng bayan', 'ang gamit.'], 'General Appropriations Act 2026 (DILG)');
+const post = (d, x, y) => { d.line([[x, y], [x, 1562]], OUT, 16); };
+const ISYU = [['KURYENTE', 'K', 'poste'], ['KALINISAN', 'K', 'basura'], ['KAMBING', 'K', 'kambing']];
+const S = {
+  o1: (d, t) => { post(d, 620, 1100); post(d, 970, 1100); tarp(d, 795, 690, 450, 430, ['PAUNAWA', 'TINANGGAL NA', 'NI KAP ANG', 'MUKHA NI KAP'], [250, 235, 170], { f: 60 }); head(d, 'WALA NANG MUKHA!', 'MAY PAUNAWA NAMAN!'); wd(d, 'kulot', 280, .82, t, { expr: 'happy', look: [.8, 0], arms: [150 + 8 * Math.sin(t * 8), 80, 12, 8], seed: 3 }); return { fy: 1000 }; },
+  o2: say('juan', 'shock', [['ANO PO ITONG BAGO?', 'd', .3]], 'point'),
+  o3: say('kulot', 'smug', [['PAUNAWA!', 'y'], ['TINANGGAL NI KAP', 'd', .25], ['ANG MUKHA NI KAP!', 'r', .65]], 'both'),
+  n1: (d, t, u, D) => { calPage(d, 250, 660, 'ENE 29', '2026', YEL); tarp(d, 720, 520, 540, 330, ['PROYEKTO', 'NG BAYAN'], WHITE, { f: 84 }); ['PANGALAN', 'MUKHA', 'TATAK'].forEach((s, i) => { if (u > D * (.3 + i * .14)) { card(d, 95 + i * 300, 900, 285, 110); text_c(d, [237 + i * 300, 956], s, F(48), DARK, 0); d.line([[110 + i * 300, 990], [365 + i * 300, 920]], RED, 12); } }); src(d, 'DILG MC 2026-006. Philstar, GMA', 1070); return { fy: 1000 }; },
+  j1: say('juan', 'shock', [['PATI ANG KULAY?', 'd', .1]], 'open'),
+  k1: say('kulot', 'tired', [['PATI KULAY!', 'r'], ['ITIM AT PUTI NA LANG AKO!', 'd', .45]], 'calm'),
+  n2: (d, t, u, D) => { lines(d, u, D, 'SAKOP NG UTOS', ['TARPULIN AT KARATULA', 'SASAKYAN', 'INISYAL AT ISLOGAN', 'KULAY NG POLITIKO'], 470); src(d, 'DILG MC 2026-006. Philstar, GMA', 1090); return { fy: 1000 }; },
+  j2: scene((d) => { post(d, 800, 560); card(d, 700, 760, 200, 200, YEL); text_c(d, [800, 866], 'K', F(150), RED, 0); }, 'juan', 'smug', [['E ANG K PO SA POSTE?', 'd', .1]], 'point'),
+  k2: say('kulot', 'smug', [['K... KURYENTE!', 'y', .1]], 'point'),
+  j3: scene((d) => { d.polygon([[660, 1180], [940, 1180], [900, 1562], [700, 1562]], [70, 150, 90], OUT, 7); d.rounded_rectangle([640, 1130, 960, 1190], 14, [90, 175, 110], OUT, 6); d.line([[800, 1000], [800, 1130]], OUT, 14); card(d, 700, 820, 200, 200, YEL); text_c(d, [800, 926], 'K', F(150), RED, 0); }, 'juan', 'smug', [['SA BASURAHAN PO?', 'd', .1]], 'point'),
+  k3: say('kulot', 'happy', [['K... KALINISAN!', 'g', .05]], 'up'),
+  j4: scene((d, t) => { const b = Math.sin(t * 3) * 8 - 300; d.rectangle([620, 1262, 1000, 1562], [140, 140, 150], OUT, 7); for (const k of [-90, -40, 60, 110]) d.line([[800 + k, 1130], [800 + k, 1262]], OUT, 16); d.ellipse([650, 990 + b * .02, 950, 1180 + b * .02], WHITE, OUT, 7); d.ellipse([590, 1180 + b, 730, 1330 + b], WHITE, OUT, 7); d.line([[640, 1190 + b], [610, 1110 + b]], OUT, 12); d.line([[690, 1185 + b], [710, 1105 + b]], OUT, 12); d.ellipse([632, 1232 + b, 652, 1252 + b], DARK); d.polygon([[640, 1322 + b], [680, 1322 + b], [655, 1385 + b]], [220, 220, 220], OUT, 4); text_c(d, [805, 1090], 'K', F(130), RED, 0); }, 'juan', 'shock', [['SA KAMBING PO?', 'd', .1]], 'point'),
+  k4: say('kulot', ['shock', 'happy'], [['K...', 'd'], ['K... KAMBING!', 'r', .5]], 'think'),
+  n3: (d, t, u, D) => { d.rounded_rectangle([330, 460, 750, 1060], 40, [30, 34, 46], OUT, 8); d.rectangle([355, 520, 725, 1000], IVORY2); text_c(d, [540, 590], 'SUMBONG', F(66), RED, 0); for (let i = 0; i < 4; i++) if (u > D * (.2 + i * .15)) { d.rounded_rectangle([380, 650 + i * 82, 700, 718 + i * 82], 10, i % 2 ? YEL : WHITE, OUT, 4); text_c(d, [540, 686 + i * 82], ['MAY MUKHA', 'MAY INISYAL', 'MAY KULAY', 'MAY KAMBING'][i], F(38), DARK, 0); } src(d, 'DILG, GMA (Ene hanggang Peb 2026)', 1100); return { fy: 1000 }; },
+  j5: say('juan', 'smug', [['ISUSUMBONG KO KAYO!', 'r', .3]], 'point'),
+  k5: say('kulot', 'happy', [['TAMANG BAYBAY HA!', 'd'], ['MALAKI ANG TITIK!', 'y', .6]], 'both'),
+  _law: lawShot(lawFn),
+  j6: say('juan', 'happy', [['SAAN PO NAPUNTA', 'd'], ['ANG LUMANG TARPULIN?', 'd', .5]], 'think'),
+  k6: (d, t, u, D) => { d.rectangle([590, 1060, 1000, 1562], [215, 180, 130], OUT, 7); d.rectangle([740, 1260, 850, 1562], [130, 85, 50], OUT, 6); d.polygon([[540, 1080], [650, 800], [940, 800], [1050, 1080]], [250, 235, 170], OUT, 8); text_c(d, [795, 910], 'SI KAP', F(66), RED, 0); text_c(d, [795, 1000], 'NAKABANTAY', F(52), DARK, 0); wd(d, 'kulot', 280, .8, t, { expr: 'happy', look: [.8, 0], arms: [30, 90, 12, 8], seed: 3 }); chip(d, 'BUBONG NG NANAY MO!', 540, 560, u - .1, YEL, DARK, 72); return { fy: 1000 }; },
+  q9: endCard('ANG TOTOONG BALITA', ['Enero 29, 2026: iniutos ng DILG na', 'alisin ang pangalan, larawan, tatak at', 'kulay ng mga opisyal sa mga proyekto ng', 'gobyerno. Puwedeng magsumbong ang', 'publiko.'], 'DILG, Philstar, GMA, Manila Bulletin (2026)', 'May mukha pa ba? Isulat sa komento!') };
+const IVORY2 = [245, 240, 225];
+run({ KEYS, topic: 'TARPULIN NI KAP', hookTxt: ['', '', ''], KW: ['MUKHA', 'BAGONG', 'PAUNAWA!', 'ALISIN', 'KULAY,', 'ITIM', 'INISYAL,', 'POSTE?', 'KURYENTE', 'BASURAHAN', 'KALINISAN!', 'KAMBING', 'KAMBING!', 'ISUMBONG', 'TITIK!', 'BUBONG', 'KOMENTO!'],
+  bgs: { o1: 'sky', o2: 'warm', o3: 'green', n1: 'navy', j1: 'warm', k1: 'green', n2: 'navy', j2: 'sky', k2: 'green', j3: 'sky', k3: 'green', j4: 'sky', k4: 'red', n3: 'navy', j5: 'warm', k5: 'green', l1: 'navy', j6: 'warm', k6: 'sky', q9: 'green' }, flashes: ['o2', 'o3', 'n1', 'n2', 'j2', 'k4', 'n3', 'l1', 'k6', 'q9'], shots: S });
