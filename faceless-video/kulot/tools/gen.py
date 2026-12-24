@@ -71,5 +71,5 @@ for n,(cl,q,note) in C.items():
     for a,r in {'%VIDS%':'\n'.join(v),'%D%':round(t+SL,2),'%SEG%':round(t,2),'%SL%':SL,'%KICK%':'','%BIG%':'','%Q%':q,'%NOTE%':note}.items(): h=h.replace(a,str(r))
     out(f'{H}/cuts/{n}',h,n); print(n,round(t+SL,1))
 h=open(H+'/cuts/cover_tpl.html').read()
-for a,r in {'%AT%':round(S[0]+off,2),'%L1%':L1,'%L2%':L2,'%N%':n0}.items(): h=h.replace(a,str(r))
+for a,r in {'%AT%':round(S[0]+off,2),'%L1%':L1,'%L2%':L2,'#%N% ':'' if n0==83 else f'#{n0} '}.items(): h=h.replace(a,str(r))
 out(H+'/cuts/cover',h,'cover')

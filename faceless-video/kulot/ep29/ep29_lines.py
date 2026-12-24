@@ -1,0 +1,20 @@
+SLUG='ep29_pasko_ng_backhoe'; TITLE='Pasko ng Backhoe'
+LINES = [
+('o1','tatay',0.05,0.12,'Maligayang Pasko! Pakipasa ang hamon... at ang pala!',2.5),
+('o2','juan',0.08,0.15,'Dito po kayo nagpasko? Sa gitna ng EDSA?',2),
+('o3','tatay',0.08,0.3,'Oo, iho! Malamig, maluwag, at walang bisita!',2.2),
+('n1','narr',0.1,0.2,'Ngayong Pasko ang nakatakdang balik ng pagkukumpuni ng EDSA. Ang dahilan: maluwag ang kalsada.',4),
+('j1','juan',0.08,0.15,'Umuwi na po ang lahat!',1.6),
+('t1','tatay',0.08,0.4,'Naiwan ang backhoe, iho! Wala siyang probinsiya!',2.2),
+('j2','juan',0.08,0.15,'Ano po ang regalo ninyo sa kaniya?',1.8),
+('t2','tatay',0.08,0.4,'Krudo, iho! Paborito niya!',1.8),
+('n2','narr',0.1,0.2,'Para patas: mas madaling gumawa kapag kaunti ang sasakyan. Salamat sa mga nagtrabaho.',4),
+('j3','juan',0.08,0.15,'Marunong po ba siyang mangaroling?',1.8),
+('t3','tatay',0.08,1.1,'Oo! Isa lang ang kanta niya... kapag umaatras!',2.2),
+('l1','narr',0.2,0.15,'Alam mo ba? Ayon sa batas, doble ang bayad sa nagtrabaho sa regular na pista opisyal, gaya ng Pasko.',4),
+('l3','narr',0.1,0.25,'Para iyan sa unang walong oras, sa pribadong sektor. May ilang hindi sakop.',3),
+('t4','tatay',0.08,0.3,'Doble ang bayad, iho! Doble rin ang lamig!',2),
+('j4','juan',0.08,0.15,'At ang trapiko po?',1.4),
+('t5','tatay',0.08,0.4,'Hintayin mo ang pasukan, iho! Doble rin!',2.2),
+('j5','juan',0.08,0.4,'Dito na lang po ako... pakipasa ang hamon!',2.2),
+('q9','narr',0.2,2.2,'May pasok ka ba ngayong Pasko? Oo o hindi? Isulat sa komento!',4.5)]
