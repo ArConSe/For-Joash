@@ -1,0 +1,22 @@
+SLUG='ep48_piso_naka_diyeta'; TITLE='Piso, Naka-diyeta'
+LINES = [
+('o1', 'tipid', 0.05, 0.15, 'Bagong rekord na naman tayo!', 1.4),
+('o2', 'juan', 0.08, 0.15, 'Sa palakasan po?', 1.4),
+('o3', 'tipid', 0.08, 0.4, 'Sa pababaan, iho! Ang piso!', 1.4),
+('n1', 'narr', 0.1, 0.2, "Disyembre ng nakaraang taon, umabot sa mahigit animnapu't apat na piso ang isang dolyar. Pinakamahina sa kasaysayan.", 5.5),
+('x1', 'juan', 0.08, 0.15, "Isang dolyar, animnapu't apat? Ang piso ko po, isang kendi!", 2.5),
+('x2', 'tipid', 0.08, 0.4, 'Kalahati, iho! Tumaas din ang kendi!', 1.7),
+('n2', 'narr', 0.1, 0.2, "Ika-tatlumpu't limang rekord na iyon sa loob ng isang taon.", 2.5),
+('j1', 'juan', 0.08, 0.15, 'Kung sa paaralan po iyan, may medalya na!', 1.9),
+('p1', 'tipid', 0.08, 0.45, 'Meron! Pero inangkat, kaya mahal!', 1.5),
+('j2', 'juan', 0.08, 0.15, 'Masaya po ang tita ko sa ibang bansa!', 1.7),
+('t1', 'tatay', 0.08, 0.15, 'Oo! Mas malaki ang padala niya!', 1.6),
+('j3', 'juan', 0.08, 0.15, 'E ang presyo ng bilihin?', 1.4),
+('t2', 'tatay', 0.08, 0.45, 'Mas malaki rin! Tabla!', 1.4),
+('n3', 'narr', 0.1, 0.2, 'Para patas: malakas ang dolyar, kaya maraming pera sa mundo ang humina rin.', 3.3),
+('x3', 'juan', 0.08, 0.3, 'Sabay-sabay pala silang humina! Kaibigan po ba iyan?', 2.5),
+('l1', 'narr', 0.2, 0.2, 'Alam mo ba? Ayon sa batas, bawal punitin, sulatan o sirain ang pera ng Pilipinas. May multa at kulong.', 4.5),
+('j4', 'juan', 0.08, 0.15, 'Hindi ko po sinisira! Kusa siyang nanliliit!', 2.1),
+('p2', 'tipid', 0.08, 0.15, 'Naka-diyeta lang iyan, iho!', 1.4),
+('j5', 'juan', 0.08, 0.5, 'Ako rin po... dahil sa kaniya!', 1.4),
+('q9', 'narr', 0.2, 2.2, 'Ano ang nabibili ng piso mo ngayon? May kendi pa ba o wala na? Isulat sa komento!', 3.7)]

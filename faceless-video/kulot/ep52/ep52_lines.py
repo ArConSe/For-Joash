@@ -1,0 +1,20 @@
+SLUG='ep52_ispiker_na_may_pangalan'; TITLE='Ispiker na May Pangalan'
+LINES = [
+('o1', 'don', 0.05, 0.15, 'Mikropono, subok! Isa, dalawa, ako!', 1.7),
+('o2', 'juan', 0.08, 0.15, 'Gobernador, pangalan po ninyo ang nasa ispiker!', 2.1),
+('o3', 'don', 0.08, 0.35, 'Para marinig pati ang pangalan ko!', 1.6),
+('n1', 'narr', 0.1, 0.2, 'Sa isang lalawigan, nakita ng mga tagasuri ang mahigit limampung milyong pisong gamit na may pangalan, inisyal o tatak ng mga opisyal.', 5.7),
+('n2', 'narr', 0.1, 0.2, 'Kasama rito ang halos isang libong ispiker. Mahigit dalawampung milyong piso ang halaga.', 4.4),
+('j1', 'juan', 0.08, 0.15, 'Kapag pinatay ko po ang tunog?', 1.4),
+('d1', 'don', 0.08, 0.35, 'Pangalan ko pa rin ang makikita!', 1.5),
+('j2', 'juan', 0.08, 0.15, 'Pati po ang tabla ng basketbol, may pangalan!', 1.7),
+('d2', 'don', 0.08, 0.15, 'Siyempre! Bawat tira, para sa akin!', 1.6),
+('j3', 'juan', 0.08, 0.5, 'Kaya po pala laging sablay!', 1.4),
+('n3', 'narr', 0.1, 0.2, 'Paliwanag ng lalawigan: ang nagbenta ang naglagay ng tatak, at wala itong dagdag na bayad.', 3.7),
+('j4', 'juan', 0.08, 0.15, 'Kusa po? Ang bait ng tindero!', 1.4),
+('d3', 'don', 0.08, 0.45, 'Mahiyain nga ako, iho! Ayaw ko sana!', 1.9),
+('l1', 'narr', 0.2, 0.2, 'Alam mo ba? Ayon sa Commission on Audit, hindi dapat ilagay ang pangalan o larawan ng opisyal sa mga proyekto ng gobyerno.', 5.5),
+('j5', 'juan', 0.08, 0.15, 'Pera po ng bayan, dapat pangalan ng bayan!', 1.6),
+('d4', 'don', 0.08, 0.15, 'Kasya ba ang pangalan ninyong lahat?', 1.5),
+('j6', 'juan', 0.08, 0.5, 'Subukan po natin sa resibo!', 1.4),
+('q9', 'narr', 0.2, 2.2, 'Kaninong pangalan ang dapat nasa proyekto? Opisyal o bayan? Isulat sa komento!', 3.6)]

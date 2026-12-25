@@ -1,0 +1,21 @@
+SLUG='ep54_may_cctv_ang_utang'; TITLE='May CCTV ang Utang'
+LINES = [
+('o1', 'kulot', 0.05, 0.15, 'Ligtas tayo, iho! May bagong CCTV!', 1.4),
+('o2', 'juan', 0.08, 0.15, 'Kapitan, may naniningil po sa labas!', 1.6),
+('o3', 'kulot', 0.08, 0.35, 'Patayin mo ang ilaw! Yuko!', 1.4),
+('n1', 'narr', 0.1, 0.2, 'Disyembre. Kumalat ang bidyo ng isang alkalde na nagtatanong sa konseho ng barangay: bakit may utang?', 4.1),
+('n2', 'narr', 0.1, 0.2, 'Kasama sa tinanong ang mga CCTV at motorsiklo, na inabot ng buwan o taon bago naayos ang mga papeles.', 4.4),
+('j1', 'juan', 0.08, 0.15, 'Kapitan, kita po kayo sa CCTV! Nagtatago!', 1.7),
+('k1', 'kulot', 0.08, 0.45, 'Magaling! Gumagana pala! Sulit ang utang!', 1.9),
+('j2', 'juan', 0.08, 0.15, 'Ang motorsiklo po, nasaan?', 1.4),
+('k2', 'kulot', 0.08, 0.15, 'Nagpapatrolya!', 1.4),
+('j3', 'juan', 0.08, 0.15, 'Sino po ang sakay?', 1.4),
+('k3', 'kulot', 0.08, 0.5, 'Ang naniningil!', 1.4),
+('n3', 'narr', 0.1, 0.2, 'Ayon sa mga ulat, wala roon ang kapitan noon, at hindi malinaw ang naging sagot ng mga opisyal.', 4.1),
+('x1', 'juan', 0.08, 0.35, 'Parang ako po, kapag tinawag sa pisara!', 1.9),
+('j4', 'juan', 0.08, 0.15, 'Kapag ako po ang may utang, may listahan sa tindahan!', 2.3),
+('k4', 'kulot', 0.08, 0.45, 'Kami rin! Mas malaki lang ang tindahan!', 1.6),
+('l1', 'narr', 0.2, 0.2, 'Alam mo ba? Ayon sa batas, dalawang beses sa isang taon dapat ang pulong ng buong barangay. Doon iniuulat ang pondo at gastos.', 5.6),
+('j5', 'juan', 0.08, 0.15, 'Kailan po ang pulong natin?', 1.4),
+('k5', 'kulot', 0.08, 0.5, 'Kahapon, iho! Ang ganda ng dalo! Ako lang!', 1.7),
+('q9', 'narr', 0.2, 2.2, 'Nakadalo ka na ba sa pulong ng barangay? Oo o hindi? Isulat sa komento!', 3.3)]

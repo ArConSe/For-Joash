@@ -15,7 +15,7 @@ build({
 52:('ispiker_na_may_pangalan','Ispiker na May Pangalan',L(
 ('o1',D,'Mikropono, subok! Isa, dalawa, ako!'),('o2',J,'Gobernador, pangalan po ninyo ang nasa ispiker!'),('o3',D,'Para marinig pati ang pangalan ko!',.35),
 ('n1',N,'Sa isang lalawigan, nakita ng mga tagasuri ang mahigit limampung milyong pisong gamit na may pangalan, inisyal o tatak ng mga opisyal.'),
-('n2',N,'Kasama rito ang siyam na raan at pitumpung ispiker. Mahigit dalawampung milyong piso ang halaga.'),
+('n2',N,'Kasama rito ang halos isang libong ispiker. Mahigit dalawampung milyong piso ang halaga.'),
 ('j1',J,'Kapag pinatay ko po ang tunog?'),('d1',D,'Pangalan ko pa rin ang makikita!',.35),
 ('j2',J,'Pati po ang tabla ng basketbol, may pangalan!'),('d2',D,'Siyempre! Bawat tira, para sa akin!'),('j3',J,'Kaya po pala laging sablay!',.5),
 ('n3',N,'Paliwanag ng lalawigan: ang nagbenta ang naglagay ng tatak, at wala itong dagdag na bayad.'),

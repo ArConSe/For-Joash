@@ -49,7 +49,7 @@ build({
 ('j4',J,'Doble po? Kulangan na ninyo ako!'),('p3',P,'Matagal na, iho!',.5),
 ('q9',N,'Sapat ba ang sahod mo? Oo o hindi? Isulat sa komento!'))),
 47:('tumaas_ang_pamasahe','Tumaas ang Pamasahe',L(
-('o1',U,'Kinse na! Este, katorse na ang pamasahe!'),('o2',J,'Sige po! Nasaan ang dyip?'),('o3',U,'Nakawelga sila, iho!',.4),
+('o1',U,'Kinse na! Este, katorse na ang pamasahe!'),('o2',J,'Sige po! Nasaan ang dyip?'),('o3',U,'Nagwelga sila, iho!',.4),
 ('n1',N,'Setyembre ng nakaraang taon. Tumaas ng piso ang minimum na pasahe sa dyip, naging katorse. Dalawang piso sa makabago.'),('n2',N,'Sa araw ding iyon, nagwelga ang ilang tsuper. Kulang daw ang dagdag.'),
 ('j1',J,'Mahal ang wala, mas mahal ang meron!'),('u1',U,'Malalim iyan, iho! Bayad muna!',.4),
 ('j2',J,'Lalakad na lang po ako!'),('p1',P,'Magaling! Walang dagdag ang paa!',.35),

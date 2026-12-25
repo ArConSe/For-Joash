@@ -2,7 +2,7 @@ SLUG='ep47_tumaas_ang_pamasahe'; TITLE='Tumaas ang Pamasahe'
 LINES = [
 ('o1', 'usok', 0.05, 0.15, 'Kinse na! Este, katorse na ang pamasahe!', 1.9),
 ('o2', 'juan', 0.08, 0.15, 'Sige po! Nasaan ang dyip?', 1.4),
-('o3', 'usok', 0.08, 0.4, 'Nakawelga sila, iho!', 1.4),
+('o3', 'usok', 0.08, 0.4, 'Nagwelga sila, iho!', 1.4),
 ('n1', 'narr', 0.1, 0.2, 'Setyembre ng nakaraang taon. Tumaas ng piso ang minimum na pasahe sa dyip, naging katorse. Dalawang piso sa makabago.', 5.2),
 ('x1', 'juan', 0.08, 0.15, 'Piso lang po? E bakit parang sampu ang nawala sa akin?', 2.4),
 ('x2', 'usok', 0.08, 0.35, 'Dalawang sakay ka, iho! Pauwi pa lang iyan!', 2.0),

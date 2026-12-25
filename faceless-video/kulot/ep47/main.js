@@ -6,7 +6,7 @@ const lawFn = law(['20% bawas sa pamasahe ng', 'estudyante, kahit Sabado,', 'Lin
 const S = {
   o1: (d, t) => { road(d); jeepney(d, 730, 1575, .95, t); head(d, 'P14 NA ANG PASAHE!', 'NASAAN ANG DYIP?'); wd(d, 'tsuper', 230, .74, t, { expr: 'happy', look: [.8, 0], arms: [150 + 8 * Math.sin(t * 8), 80, 12, 8], seed: 3 }); return { fy: 1000 }; },
   o2: (d, t, u, D) => { road(d); sign(d, 830, 1000, ['SAKAYAN'], .75); d.line([[830, 1098], [830, 1562]], OUT, 16); wd(d, 'juan', 310, .8, t, { expr: 'shock', look: [.8, 0], arms: [30, 100, 12, 8], seed: 0 }); chip(d, 'NASAAN ANG DYIP?', 540, 540, u - D * .35, WHITE, RED, 72); return { fy: 1000 }; },
-  o3: say('tsuper', 'smug', [['NAKAWELGA!', 'r']], 'both'),
+  o3: say('tsuper', 'smug', [['NAGWELGA!', 'r']], 'both'),
   n1: (d, t, u, D) => { calPage(d, 260, 640, 'SET 28', '2026', YEL); if (u > D * .35) { card(d, 450, 520, 550, 130); text_c(d, [725, 588], 'DYIP: P13 → P14', F(60), RED, 0); } if (u > D * .7) { card(d, 450, 680, 550, 130); text_c(d, [725, 748], 'MODERNO: P15 → P17', F(48), RED, 0); } jeepney(d, 540, 1575, .95, t); src(d, 'Minimum na pasahe. GMA, SunStar, Manila Bulletin', 900); return { fy: 1000 }; },
   x1: say('juan', 'shock', [['PISO LANG PO?', 'd'], ['PARANG P10!', 'r', .5]], 'open'),
   x2: say('tsuper', 'smug', [['2 SAKAY KA!', 'y'], ['PAUWI PA LANG IYAN!', 'r', .5]], 'point'),
@@ -26,5 +26,5 @@ const S = {
   t2: say('itay', 'smug', [['NG BUHAY!', 'r']], 'both'),
   q9: endCard('ANG TOTOONG BALITA', ['Setyembre 28, 2026: tumaas ng P1 ang', 'minimum sa tradisyonal na dyip (P14) at', 'P2 sa makabago (P17). May welga at', 'protesta mula araw ding iyon. Marso pa', 'inaprubahan ang dagdag.'], 'GMA, SunStar, Manila Bulletin (2026)', 'Maghintay o maglakad? Isulat sa komento!') };
 for (const k of KEYS.slice(0, KEYS.indexOf('n1'))) { const f = S[k]; S[k] = (d, ...a) => { const r = f(d, ...a); const s = 'NOONG SETYEMBRE 2026', w = d.textlength(s, F(46)) / 2 + 24; d.rounded_rectangle([540 - w, 354, 540 + w, 416], 12, RED, OUT, 5); text_c(d, [540, 385], s, F(46), WHITE, 0); return r; }; }
-run({ KEYS, topic: 'TUMAAS ANG PAMASAHE', hookTxt: ['', '', ''], KW: ['KATORSE', 'DYIP?', 'NAKAWELGA!', 'PISO', 'SAMPU', 'PAUWI', 'NAGWELGA', 'ISASAKAY', 'KINSE', 'MERON!', 'BAYAD', 'LALAKAD', 'PAA!', 'NAANTALA,', 'TIYAN', 'DALAWAMPUNG', 'ESTUDYANTE', 'BUHAY!', 'KOMENTO!'],
+run({ KEYS, topic: 'TUMAAS ANG PAMASAHE', hookTxt: ['', '', ''], KW: ['KATORSE', 'DYIP?', 'PISO', 'SAMPU', 'PAUWI', 'NAGWELGA', 'ISASAKAY', 'KINSE', 'MERON!', 'BAYAD', 'LALAKAD', 'PAA!', 'NAANTALA,', 'TIYAN', 'DALAWAMPUNG', 'ESTUDYANTE', 'BUHAY!', 'KOMENTO!'],
   bgs: { o1: 'sky', o2: 'warm', o3: 'green', n1: 'navy', x1: 'warm', x2: 'green', n2: 'sky', x3: 'warm', x4: 'green', j1: 'warm', u1: 'green', j2: 'sky', p1: 'sky', n3: 'navy', u2: 'green', j3: 'warm', l1: 'navy', t1: 'sky', u3: 'green', t2: 'red', q9: 'green' }, flashes: ['o2', 'o3', 'n1', 'n2', 'x3', 'j2', 'n3', 'l1', 't2', 'q9'], shots: S });

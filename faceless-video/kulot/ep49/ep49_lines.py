@@ -1,0 +1,21 @@
+SLUG='ep49_taon_ng_gasolina'; TITLE='Taon ng Gasolina'
+LINES = [
+('o1', 'usok', 0.05, 0.15, 'Balik-tanaw sa taon ng gasolina!', 1.5),
+('o2', 'juan', 0.08, 0.15, 'Pakibilisan po! Umaandar ang metro!', 1.7),
+('o3', 'usok', 0.08, 0.35, 'Ang bawat salita, may bayad!', 1.4),
+('n1', 'narr', 0.1, 0.2, 'Marso. Apat na araw na pasok, para makatipid sa gasolina.', 2.8),
+('j1', 'juan', 0.08, 0.3, 'Ako po, pitong araw nagtitipid!', 1.5),
+('n2', 'narr', 0.1, 0.2, 'Marso pa rin. Emerhensiya sa enerhiya.', 1.9),
+('u1', 'usok', 0.08, 0.35, 'Pati pawis ko, isinalin ko na sa tangke!', 1.9),
+('n3', 'narr', 0.1, 0.2, 'Abril. Sampung pisong bawas sa diesel, at walang buwis muna ang gasul at gaas.', 3.3),
+('j2', 'juan', 0.08, 0.15, 'E ang gasolina po?', 1.4),
+('u2', 'usok', 0.08, 0.4, 'May buwis pa rin! Kaya lampara na ang dyip ko!', 1.9),
+('n4', 'narr', 0.1, 0.2, 'Setyembre. Tumaas ang pamasahe, at may welga sa parehong araw.', 2.8),
+('x1', 'juan', 0.08, 0.35, 'Tumaas na nga, wala pang masakyan! Dalawa sa isa!', 2.3),
+('n5', 'narr', 0.1, 0.2, 'Disyembre. Pinakamahinang piso. Pero bago mag-Pasko, bumaba ang diesel.', 3.3),
+('j3', 'juan', 0.08, 0.15, 'May himala po!', 1.4),
+('u3', 'usok', 0.08, 0.45, 'Huwag kang maingay! Baka marinig!', 1.5),
+('l1', 'narr', 0.2, 0.2, 'Alam mo ba? Karaniwan, ang mga kompanya ang nagtatakda ng presyo ng langis, hindi ang gobyerno.', 3.7),
+('j4', 'juan', 0.08, 0.15, 'Kaya po pala walang mapagsumbungan!', 1.6),
+('u4', 'usok', 0.08, 0.45, 'Ako ang sumbungan, iho! Mag-iwan ng barya!', 1.7),
+('q9', 'narr', 0.2, 2.2, 'Alin ang pinakamasakit sa bulsa mo? Gasolina o pamasahe? Isulat sa komento!', 3.9)]

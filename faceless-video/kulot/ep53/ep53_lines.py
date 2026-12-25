@@ -1,0 +1,20 @@
+SLUG='ep53_isang_lata_tatlong_pirma'; TITLE='Isang Lata, Tatlong Pirma'
+LINES = [
+('o1', 'antok', 0.05, 0.15, 'Isang lata ng karne! Tatlong pirma muna!', 1.6),
+('o2', 'juan', 0.08, 0.15, 'Utang po ba iyan o Pasko?', 1.4),
+('o3', 'antok', 0.08, 0.35, 'Pasko, iho! May kontrata lang!', 1.4),
+('n1', 'narr', 0.1, 0.2, 'Disyembre. Sa isang lalawigan, isang lata ng karne ang pamasko. Pero kailangan ng ID, kopya ng harap at likod, tatlong pirma, at patunay na botante.', 6.1),
+('j1', 'juan', 0.08, 0.15, 'Mas marami pa po ang papel kaysa sa karne!', 1.9),
+('a1', 'antok', 0.08, 0.4, 'Kaya nga masustansiya, iho! Sa tala!', 1.7),
+('j2', 'juan', 0.08, 0.15, 'Magkano po ang pakopya?', 1.4),
+('a2', 'antok', 0.08, 0.15, 'Limang piso ang isa!', 1.4),
+('j3', 'juan', 0.08, 0.45, 'Malapit na po akong bumili ng sarili kong lata!', 2.1),
+('x1', 'antok', 0.08, 0.35, 'Bumili ka! Pero tatlong pirma rin ang resibo!', 2.0),
+('n2', 'narr', 0.1, 0.2, 'Umalma ang mga tao sa internet. May nagtanong: bakit kailangang botante para sa isang lata?', 4.1),
+('j4', 'juan', 0.08, 0.15, 'Ang pusa ko po, hindi botante. Gutom din!', 1.7),
+('a3', 'antok', 0.08, 0.15, 'May ID ba ang pusa?', 1.4),
+('j5', 'juan', 0.08, 0.5, 'Wala po. Pero may tatlong kalmot!', 1.4),
+('l1', 'narr', 0.2, 0.2, 'Alam mo ba? Ayon sa batas sa pribadong datos, ang kukunin lang na impormasyon ay iyong talagang kailangan.', 4.7),
+('j6', 'juan', 0.08, 0.15, 'Kailangan po ba ang tatlong pirma?', 1.5),
+('a4', 'antok', 0.08, 0.5, 'Oo! Isa sa lata, isa sa takip, isa sa susi!', 2.3),
+('q9', 'narr', 0.2, 2.2, 'Pipila ka ba para sa isang lata? Oo o hindi? Isulat sa komento!', 3.2)]
