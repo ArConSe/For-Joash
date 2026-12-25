@@ -17,8 +17,8 @@ const S = {
   p3: say('tipid', 'smug', [['ITAAS, SA ITAAS!', 'd'], ['IBABA, SA IBABA!', 'd', .3], ['2 KUWARTO ANG SINGIL!', 'r', .65]], 'point'),
   n3: info((d, t, u, D) => { lines(d, u, D, 'KUWENTONG-BAYAN LANG', ['WALANG MANANANGGAL', 'KAHIT SAANG LALAWIGAN'], 500); }, 'Alamat ng mga Pilipino', 960),
   j4: act('juan', 270, .76, 'smug', 'point', (d, t) => { d.rounded_rectangle([650, 1240, 950, 1562], 24, [200, 70, 60], OUT, 9); d.arc([730, 1190, 870, 1300], 180, 360, OUT, 12); d.rectangle([735, 1000, 785, 1190], [60, 110, 160], OUT, 7); d.rectangle([815, 1000, 865, 1190], [60, 110, 160], OUT, 7); d.rounded_rectangle([725, 910, 875, 1040], 20, [60, 110, 160], OUT, 7); for (const x of [750, 850]) d.ellipse([x - 45, 1175, x + 45, 1232], [200, 60, 60], OUT, 6); }, [['SINO ANG NAGBABANTAY?', 'd', .1]]),
-  p4: say('tipid', 'shock', [['BAGAHENG', 'd'], ['WALANG BANTAY!', 'r', .5]], 'both'),
+  p4: say('tipid', 'shock', [['WALANG BANTAY', 'd'], ['ANG BAGAHE!', 'r', .5]], 'both'),
   _law: lawShot(lawFn),
   q9: endCard('ANG TOTOONG BALITA', ["Disyembre 2026: hiniling ng isang lalawigan", "ang imbestigasyon at paghingi ng tawad", "dahil sa isang bidyong nag-ugnay dito sa", "manananggal. Binura na ang bidyo."], "PhilNews (Dis 10, 2026), Manila Times", "Dagat o bundok? Isulat sa komento!") };
-run({ KEYS, topic: "KALAHATING ARAW NA PASYAL", hookTxt: ['', '', ''], KW: ["KALAHATING", "KALAHATI", "GABAY", "MANANANGGAL.", "NAKATATAKOT", "PAMASAHE!", "DAGAT,", "GABAY?", "LIPAD!", "NATUTULOG?", "KUWARTO", "KUWENTONG-BAYAN", "KULTURA", "KALAHATI?", "BAGAHENG", "KOMENTO!"],
+run({ KEYS, topic: "KALAHATING ARAW NA PASYAL", hookTxt: ['', '', ''], KW: ["KALAHATING", "KALAHATI", "GABAY", "MANANANGGAL.", "NAKATATAKOT", "PAMASAHE!", "DAGAT,", "GABAY?", "LIPAD!", "NATUTULOG?", "KUWARTO", "KUWENTONG-BAYAN", "KULTURA", "KALAHATI?", "BAGAHE!", "KOMENTO!"],
   bgs: {"o1": "sky", "o2": "warm", "o3": "green", "n1": "navy", "j1": "warm", "p1": "green", "n2": "navy", "j2": "warm", "p2": "sky", "j3": "warm", "p3": "green", "n3": "navy", "l1": "navy", "j4": "sky", "p4": "green", "q9": "green"}, flashes: ["o2", "o3", "n1", "n2", "n3", "l1", "q9"], shots: S });

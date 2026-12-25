@@ -9,7 +9,7 @@ LINES = [
 ('j2', 'juan', 0.08, 0.15, 'Kayo po, magkano?', 1.4),
 ('d2', 'don', 0.08, 0.45, 'Mas mahal! Inangkat ang kurbata ko!', 1.5),
 ('j5', 'juan', 0.08, 0.15, 'Paano po kung walang sako?', 1.4),
-('d5', 'don', 0.08, 0.45, 'Aba, hubad iyan! May multa!', 1.4),
+('d5', 'don', 0.08, 0.45, 'Walang damit? May multa iyan!', 1.4),
 ('n2', 'narr', 0.1, 0.2, 'Nagbabala ang lungsod sa mga nagtitinda: may kaso ang manlilinlang sa mamimili.', 3.5),
 ('j3', 'juan', 0.08, 0.15, 'Luma po ang damit ko. May bawas ba?', 1.5),
 ('d3', 'don', 0.08, 0.45, 'Kalahati! May libre pang bukbok!', 1.4),

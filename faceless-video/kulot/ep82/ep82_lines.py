@@ -1,6 +1,6 @@
 SLUG='ep82_lipat_bahay_ng_senado'; TITLE='Lipat-bahay ng Senado'
 LINES = [
-('o1', 'biro', 0.05, 0.15, 'Lilipat na kami! Nakaimpake na ang lahat!', 2.0),
+('o1', 'biro', 0.05, 0.15, 'Iho, lilipat na kami! Nakaimpake na ang lahat!', 2.0),
 ('o2', 'juan', 0.08, 0.15, 'Kailan po?', 1.4),
 ('o3', 'biro', 0.08, 0.4, 'Malapit na! Noong isang taon pa!', 1.5),
 ('n1', 'narr', 0.1, 0.2, 'Ayon sa Senado, sa kalagitnaan ng taong ito ang target na lipat sa bagong gusali. Ilang beses nang naurong ang petsa.', 5.2),

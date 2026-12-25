@@ -9,7 +9,7 @@ const S = {
   j2: say('juan', 'smug', [['KAYO PO, MAGKANO?', 'd', .1]], 'think'),
   d2: say('don', 'happy', [['MAS MAHAL!', 'g'], ['INANGKAT ANG KURBATA!', 'y', .45]], 'up'),
   j5: say('juan', 'happy', [['KUNG WALANG SAKO?', 'd', .1]], 'open'),
-  d5: say('don', 'shock', [['HUBAD IYAN!', 'd'], ['MAY MULTA!', 'r', .55]], 'both'),
+  d5: say('don', 'shock', [['WALANG DAMIT?', 'd'], ['MAY MULTA!', 'r', .55]], 'both'),
   n2: info((d, t, u, D) => { lines(d, u, D, 'BABALA NG LUNGSOD', ['BAWAL ANG MANLINLANG', 'MAY KASO ANG LALABAG'], 500); }, 'Manila Bulletin (Dis 22, 2026)', 960),
   j3: say('juan', 'tired', [['LUMA ANG DAMIT KO!', 'd'], ['MAY BAWAS BA?', 'y', .55]], 'open'),
   d3: say('don', 'happy', [['KALAHATI!', 'g'], ['MAY LIBRENG BUKBOK!', 'r', .4]], 'up'),
@@ -18,5 +18,5 @@ const S = {
   d4: say('don', 'happy', [['NEGOSYANTE KA NA!', 'g', .1]], 'both'),
   _law: lawShot(lawFn),
   q9: endCard('ANG TOTOONG BALITA', ["Disyembre 22, 2026: ipinasara ang isang", "puwesto sa palengke sa Maynila matapos", "mahuling inililipat ang bigas sa sakong", "may mas mahal na tatak."], "Manila Bulletin, GMA (Dis 22, 2026)", "Amoy o presyo? Isulat sa komento!") };
-run({ KEYS, topic: "BAGONG SAKO, LUMANG BIGAS", hookTxt: ['', '', ''], KW: ["PRESYO!", "BIGAS", "KARANASAN", "SAKONG", "SAKO?", "AMERIKANA,", "MAGKANO?", "KURBATA", "SAKO?", "HUBAD", "KASO", "BAWAS", "BUKBOK!", "TAPAT.", "TATAK.", "TUTONG", "NEGOSYANTE", "KOMENTO!"],
+run({ KEYS, topic: "BAGONG SAKO, LUMANG BIGAS", hookTxt: ['', '', ''], KW: ["PRESYO!", "BIGAS", "KARANASAN", "SAKONG", "SAKO?", "AMERIKANA,", "MAGKANO?", "KURBATA", "SAKO?", "DAMIT?", "KASO", "BAWAS", "BUKBOK!", "TAPAT.", "TATAK.", "TUTONG", "NEGOSYANTE", "KOMENTO!"],
   bgs: {"o1": "sky", "o2": "warm", "o3": "red", "n1": "navy", "j1": "warm", "d1": "red", "j2": "warm", "d2": "red", "j5": "warm", "d5": "red", "n2": "navy", "j3": "warm", "d3": "red", "n3": "navy", "l1": "navy", "j4": "sky", "d4": "red", "q9": "green"}, flashes: ["o2", "o3", "n1", "n2", "n3", "l1", "q9"], shots: S });
