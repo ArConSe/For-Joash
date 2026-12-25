@@ -1,0 +1,23 @@
+SLUG='ep34_tulay_papuntang_bundok'; TITLE='Tulay Papuntang Bundok'
+LINES = [
+('o1', 'kulot', 0.05, 0.15, 'Tapos na ang tulay, iho! Tumawid ka na!', 1.7),
+('o2', 'juan', 0.08, 0.15, 'Kapitan, bundok na po ang kasunod!', 1.5),
+('o3', 'kulot', 0.08, 0.35, 'Umakyat ka! Kasama iyan sa tanawin!', 1.7),
+('n1', 'narr', 0.1, 0.2, 'Isang tulay sa Bukidnon ang nag-viral. Sa bidyo, nagtatapos ito sa gilid ng burol.', 3.5),
+('j1', 'juan', 0.08, 0.15, 'Baka po nahihiya pang dumiretso!', 1.6),
+('x1', 'kulot', 0.08, 0.15, 'Hindi, iho! Nag-iisip lang kung saan liliko!', 2.0),
+('k1', 'kulot', 0.08, 0.35, 'Nagpapahinga lang, iho! Tatlong taon na!', 1.7),
+('n2', 'narr', 0.1, 0.2, 'Tatlong taon itong walang pondo sa budget, kaya nahinto ang gawa.', 2.8),
+('n3', 'narr', 0.1, 0.2, 'Paliwanag ng DPWH: ikakabit pa ito sa daan sa kabila ng burol.', 2.7),
+('x2', 'juan', 0.08, 0.15, 'Alin po ang uusog, Kapitan? Ang tulay o ang bundok?', 2.3),
+('x3', 'kulot', 0.08, 0.35, 'Kung sino ang mauna, iho!', 1.4),
+('j2', 'juan', 0.08, 0.15, 'Kalahating tulay po muna?', 1.4),
+('k2', 'kulot', 0.08, 0.3, 'Hulugan, iho! Gaya ng telepono mo!', 1.6),
+('j3', 'juan', 0.08, 0.5, 'Hulugan po? Baka mahulog ako!', 1.5),
+('n4', 'narr', 0.1, 0.2, 'May hiling na mga limampung milyong piso para maituloy ito ngayong taon.', 3.2),
+('x4', 'juan', 0.08, 0.35, 'Limampung milyon po! Puwede na bang bumili ng mas maliit na bundok?', 2.8),
+('l1', 'narr', 0.2, 0.2, 'Alam mo ba? Ayon sa batas, bago pumasok sa kontrata ang gobyerno, dapat may sapat na pondo.', 4.0),
+('k4', 'kulot', 0.08, 0.15, 'Nakikita mo ba ang dulo, iho?', 1.5),
+('j4', 'juan', 0.08, 0.35, 'Opo, Kapitan! Kambing po ang unang tumawid!', 1.9),
+('k5', 'kulot', 0.08, 0.5, 'Magaling! May gumagamit na!', 1.4),
+('q9', 'narr', 0.2, 2.2, 'Ikaw, tatawid ka ba o maghihintay? Isulat sa komento!', 2.5)]

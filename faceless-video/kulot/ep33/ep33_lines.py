@@ -1,0 +1,21 @@
+SLUG='ep33_regalo_ang_hagdan'; TITLE='Regalo ang Hagdan'
+LINES = [
+('o1', 'tipid', 0.05, 0.15, 'Hindi sira iyan, iho! Regalo iyan!', 1.7),
+('o2', 'juan', 0.08, 0.15, 'Hindi po gumagalaw ang regalo!', 1.5),
+('o3', 'tipid', 0.08, 0.35, 'Ikaw ang gagalaw! Libreng ehersisyo!', 1.6),
+('n1', 'narr', 0.1, 0.2, 'Pebrero ng 2026. Sa isang istasyon ng tren, may karatula sa nakahintong escalator.', 3.2),
+('n2', 'narr', 0.1, 0.3, 'Ang sabi: bawat hakbang ay regalo sa puso, baga, at kalamnan mo.', 2.8),
+('j1', 'juan', 0.08, 0.35, 'Ang puso ko po... humihingi ng resibo!', 1.6),
+('t1', 'tipid', 0.08, 0.35, 'Huminga ka, iho! Kasama iyan sa pamasahe!', 2.1),
+('j2', 'juan', 0.08, 0.15, 'Ilang palapag pa po?', 1.4),
+('t2', 'tipid', 0.08, 0.35, 'Ilang regalo ba ang gusto mo?', 1.4),
+('n3', 'narr', 0.1, 0.2, 'Humingi ng paumanhin ang pamunuan ng tren. Wala raw pahintulot ang karatula, at tinanggal na ito.', 4.3),
+('j3', 'juan', 0.08, 0.15, 'Kung tumirik po ang tren... regalo rin ba sa paa?', 2.0),
+('t3', 'tipid', 0.08, 0.4, 'Oo, iho! Buong katawan na iyon!', 1.6),
+('j4', 'juan', 0.08, 0.4, 'Paano po ang matatanda at may kapansanan?', 2.0),
+('l1', 'narr', 0.2, 0.2, "Alam mo ba? Ayon sa Batas Pambansa tatlong daan apatnapu't apat, dapat madaling magamit ng may kapansanan ang mga pampublikong gusali.", 5.9),
+('l3', 'narr', 0.1, 0.2, 'Halimbawa: mga rampa at hawakan.', 1.5),
+('t5', 'tipid', 0.08, 0.15, 'Kaya aayusin namin, iho! Bukas!', 1.6),
+('j5', 'juan', 0.08, 0.15, 'Bukas po ng umaga?', 1.4),
+('t6', 'tipid', 0.08, 0.6, 'Hindi, iho! Bukas... ang hagdan!', 1.4),
+('q9', 'narr', 0.2, 2.2, 'Ikaw, alin ang pipiliin mo? Hagdan o escalator? Isulat sa komento!', 3.2)]

@@ -1,0 +1,28 @@
+// Balitang Kulot #36 "Opisina Laban sa Opisina". Fictional cast only; nobody real is named or drawn.
+import * as K from './epkit.js'; import * as P from './props.js';
+const { run, law, endCard, YEL, GREEN, BLUE, charW, chip, stamp, text_c, shake, ease, lerp, F, WHITE, RED, DARK, OUT, clamp } = K, { src, hole, halfie, resibo, road, hat, calPage, head, wd, cu, paper, card, say, scene, lawShot, seat, hall, deskW, big, lines, chair, board, sheet, win, folk, sign, gifts, gift, parol, table, store, backhoe, cone, ghost, plate, sea, chips, pump, jeepney, coin, fit, spk, can, cctv, motor, trophy, tarp, phone, spin, passport, pc, booth, kotse, silya, puno, ospital, bote, info, act, ORANGE, PINK, C5, TAR } = P;
+const KEYS = ["o1", "o2", "o3", "n1", "j1", "a1", "n2", "j2", "a2", "j3", "a3", "n3", "x1", "j4", "a4", "l1", "j5", "a5", "q9"];
+const lawFn = law(['Simpleng transaksiyon sa', 'gobyerno: hindi dapat', 'lumampas sa 3 araw', 'ng trabaho.'], 'RA 11032, Sek. 9 (Ease of Doing Business)');
+const pile = (d, x, y, n) => { for (let i = 0; i < n; i++) d.rectangle([x - 90 + (i % 3) * 8, y - 22 * i - 22, x + 90 + (i % 3) * 8, y - 22 * i], i % 2 ? WHITE : [240, 235, 215], OUT, 3); };
+const S = {
+  x1: scene(d => { win(d, 830, 'OPISINA', 'SARADO'); }, 'juan', 'smug', [['SARADO RIN ANG TUTULONG?', 'r', .3]], 'point'),
+  o1: (d, t) => { deskW(d, 790, 'REKLAMO'); pile(d, 790, 1295, 8); head(d, 'GINUGULO KA NG OPISINA?', 'MAY OPISINA PARA RIYAN'); wd(d, 'antok', 310, .8, t, { expr: 'happy', look: [.8, 0], arms: [150, 60, 12, 12], seed: 3 }); return { fy: 1000 }; },
+  o2: scene(d => { win(d, 220, 'OPISINA', 'A'); win(d, 860, 'OPISINA', 'B'); }, 'juan', 'shock', [['OPISINA vs OPISINA?', 'r', .3]], 'both', { x: 540, s: .74 }),
+  o3: say('antok', 'smug', [['KUMUHA NG NUMERO!', 'y', .3]], 'up'),
+  n1: (d, t, u, D) => { text_c(d, [540, 480], 'SA BUDGET NG 2027', F(78), WHITE, 7); if (u > D * .3) big(d, 'P25 MILYON', 660, 170); if (u > D * .6) deskW(d, 540, 'ISANG MESA'); chip(d, 'PARA SA MALIIT NA NEGOSYO', 540, 860, u - D * .7, WHITE, GREEN, 54); src(d, 'BusinessMirror, Manila Standard (24 Dis 2026)', 1720); return { fy: 1000 }; },
+  j1: scene(d => { deskW(d, 790, 'P25M?'); for (let i = 0; i < 5; i++) d.line([[620 + i * 85, 1130 - (i % 2) * 40], [640 + i * 85, 1180 - (i % 2) * 40]], YEL, 10); }, 'juan', 'shock', [['ANG MAHAL NG MESA!', 'r', .4]], 'both'),
+  a1: scene(d => { chair(d, 800, 1562, 1.2); }, 'antok', 'smug', [['MAY UPUAN PA!', 'y', .2]], 'point'),
+  n2: (d, t, u, D) => { store(d, 790); chip(d, 'MALILIIT NA NEGOSYO', 540, 480, u - .2, WHITE, GREEN, 66); wd(d, 'juan', 300, .74, t, { expr: 'tired', talk: false, look: [.5, 0], arms: [20, 20, 12, 12], seed: 0 }); for (let i = 0; i < 3; i++) if (u > D * (.35 + i * .15)) { d.rectangle([90 + i * 150, 600 + i * 30, 230 + i * 150, 780 + i * 30], WHITE, OUT, 6); text_c(d, [160 + i * 150, 690 + i * 30], ['PERMIT', 'BAYAD', 'BALIK'][i], F(32), RED, 0); } return { fy: 1050 }; },
+  j2: say('juan', 'happy', [['PAANO MAGREKLAMO?', 'd', .1]], 'think'),
+  a2: (d, t, u, D) => { lines(d, u, D, 'MGA KAILANGAN', ['3 kopya', '2 larawan', '1 permit']); wd(d, 'antok', 540, .55, t, { expr: 'happy', arms: [8, 150, 12, 12], seed: 3 }); return { fy: 1000 }; },
+  j3: say('juan', 'shock', [['PERMIT PARA SA...', 'd', .1], ['REKLAMO SA PERMIT?!', 'r', .45]], 'both'),
+  a3: say('antok', 'smug', [['MABILIS MATUTO!', 'y', .1]], 'clasp'),
+  n3: (d, t, u, D) => { deskW(d, 540, 'HINDI PA BUKAS'); text_c(d, [540, 480], 'PARA PATAS', F(96), WHITE, 7); chip(d, 'PAGSUBOK PA LANG', 540, 640, u - .5, YEL, DARK, 72); stamp(d, 'SA 2027 PA', 540, 1000, u - D * .6, -8, RED, 100); return { fy: 1000 }; },
+  j4: say('juan', 'smug', [['ANG MESA ANG MANGGULO?', 'r', .4]], 'think'),
+  a4: (d, t, u, D) => { for (let i = 0; i < 3; i++) { d.rectangle([560, 1210 - i * 230, 1010, 1230 - i * 230], [200, 200, 210], OUT, 5); d.rectangle([680, 1120 - i * 230, 900, 1210 - i * 230], [150, 100, 60], OUT, 6); text_c(d, [790, 1166 - i * 230], 'MESA ' + (i + 1), F(46), WHITE, 0); } wd(d, 'antok', 290, .8, t, { expr: 'happy', look: [.8, -.5], arms: [30, 120, 12, 8], seed: 3 }); chip(d, 'MAY ISA PANG MESA!', 540, 530, u - .3, YEL, DARK, 66); return { fy: 1000 }; },
+  _law: lawShot(lawFn),
+  j5: (d, t, u, D) => { win(d, 850, 'PILA', '#187'); for (let i = 0; i < 3; i++) folk(d, 430 + i * 110, 1562, 1.1, i, t); wd(d, 'juan', 230, .78, t, { expr: 'tired', look: [.7, 0], arms: [60, 60, 12, 12], seed: 0 }); chip(d, u < D * .5 ? '3 ARAW PO?' : 'NASA PILA PA AKO!', 540, 540, u < D * .5 ? u - .1 : u - D * .5, WHITE, RED, 74); return { fy: 1000 }; },
+  a5: scene(d => calPage(d, 800, 800, 'BILANG', 'BUKAS', YEL), 'antok', 'smug', [['SIMULA BUKAS!', 'y', .35]], 'point'),
+  q9: endCard('ANG TOTOONG BALITA', ['Nasa budget ng 2027 ang P25 milyon para', 'sa isang "protection desk" ng DTI para sa', 'maliliit na negosyong ginigipit, pati ng', 'ilang tanggapan ng gobyerno. Pagsubok', 'pa lang ito at sa 2027 magsisimula.'], 'BusinessMirror, Manila Standard (24 Dis 2026)', 'Nahirapan ka na ba? Oo o hindi?') };
+run({ KEYS, topic: 'OPISINA LABAN SA OPISINA', hookTxt: ['', '', ''], KW: ['GINUGULO', 'OPISINA?', 'NUMERO!', 'DALAWAMPU\'T', 'MESA!', 'UPUAN', 'GINIGIPIT,', 'MAGREKLAMO?', 'KOPYA,', 'PERMIT?', 'MATUTO,', 'PAGSUBOK', 'MANGGULO?', 'PALAPAG!', 'TATLONG', 'PILA', 'BUKAS', 'KOMENTO!'],
+  bgs: { x1: 'warm', o1: 'sky', o2: 'warm', o3: 'sky', n1: 'navy', j1: 'warm', a1: 'sky', n2: 'navy', j2: 'warm', a2: 'green', j3: 'red', a3: 'sky', n3: 'navy', j4: 'warm', a4: 'sky', l1: 'navy', j5: 'warm', a5: 'sky', q9: 'green' }, flashes: ['o2', 'o3', 'n1', 'n2', 'a2', 'j3', 'n3', 'l1', 'j5', 'q9'], shots: S });

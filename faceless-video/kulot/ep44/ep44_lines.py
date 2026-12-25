@@ -1,0 +1,21 @@
+SLUG='ep44_emergency_sa_gasolinahan'; TITLE='Emergency sa Gasolinahan'
+LINES = [
+('o1', 'tipid', 0.05, 0.15, 'Emerhensiya! Kulang ang gasolina!', 1.6),
+('o2', 'juan', 0.08, 0.15, 'Sir, Enero pa po ako emerhensiya!', 1.7),
+('o3', 'tipid', 0.08, 0.35, 'Hindi ka kasama sa listahan, iho!', 1.6),
+('n1', 'narr', 0.1, 0.2, 'Marso ng nakaraang taon, nagdeklara ang Pangulo ng pambansang emerhensiya sa enerhiya, dahil sa digmaan sa Gitnang Silangan.', 5.5),
+('j1', 'juan', 0.08, 0.15, 'Punuin po ninyo ang tangke!', 1.4),
+('u1', 'usok', 0.08, 0.4, 'Sigurado ka? May trabaho ka ba?', 1.5),
+('n2', 'narr', 0.1, 0.2, "Mga apatnapu't limang araw ang nakaimbak na suplay noon.", 2.5),
+('x1', 'tipid', 0.08, 0.4, "Apatnapu't limang araw! Mas mahaba pa sa pag-ibig ko noon!", 2.7),
+('j2', 'juan', 0.08, 0.35, 'Ang bigas po namin, hanggang Biyernes lang!', 1.6),
+('n3', 'narr', 0.1, 0.2, 'Isang taon ang bisa ng deklarasyon, maliban kung bawiin o palawigin.', 3.1),
+('p1', 'tipid', 0.08, 0.15, 'Magtipid tayo! Patayin ang aircon!', 1.6),
+('j3', 'juan', 0.08, 0.15, 'Wala po kaming aircon!', 1.4),
+('p2', 'tipid', 0.08, 0.45, 'Magaling! Nauna ka na, iho!', 1.4),
+('j4', 'juan', 0.08, 0.15, 'Ang motor ko po, itutulak ko na lang!', 1.6),
+('u2', 'usok', 0.08, 0.4, 'Bawal! Walang lisensya ang nagtutulak!', 1.6),
+('l1', 'narr', 0.2, 0.2, 'Alam mo ba? Ayon sa batas, puwedeng kumilos agad ang Pangulo kapag nanganganib magkulang ang enerhiya ng bansa.', 4.9),
+('j5', 'juan', 0.08, 0.15, 'E kapag ako po ang nagkulang?', 1.4),
+('p3', 'tipid', 0.08, 0.5, 'Matulog ka, iho! Libre iyan!', 1.4),
+('q9', 'narr', 0.2, 2.2, 'Magkano ang pakarga mo? Isandaan o puno? Isulat sa komento!', 2.9)]

@@ -1,0 +1,20 @@
+SLUG='ep32_sulat_ni_kap'; TITLE='Sulat ni Kap'
+LINES = [
+('o1', 'kulot', 0.05, 0.15, 'Sagot ko ang ospital mo, iho! Heto ang sulat!', 2.0),
+('o2', 'juan', 0.08, 0.15, 'Nasaan po ang pera?', 1.4),
+('o3', 'kulot', 0.08, 0.35, 'Sulat lang, iho! Ang mukha ko, libre!', 1.5),
+('n1', 'narr', 0.1, 0.2, 'Sabi ng Kagawaran ng Kalusugan, hindi na kailangan ang sulat ng pulitiko para makahingi ng tulong medikal.', 4.7),
+('n2', 'narr', 0.1, 0.2, 'Kung magbibigay pa rin ng sulat, ang pulitiko na ang magbabayad.', 2.7),
+('k1', 'kulot', 0.08, 0.35, 'Sariling pera ko? Sandali... nasaan ang pambura!', 2.1),
+('j1', 'juan', 0.08, 0.15, 'Kapitan, mawawala po ang lagda ninyo!', 1.7),
+('k2', 'kulot', 0.08, 0.35, 'Lagda lang iyan, iho! Ang larawan, iwan mo!', 1.9),
+('n3', 'narr', 0.1, 0.2, 'Sa mga ospital ng kagawaran, may patakarang walang babayaran ang pasyente sa karaniwang silid.', 4.1),
+('j2', 'juan', 0.08, 0.15, 'Wala na pong pila para sa sulat?', 1.5),
+('k3', 'kulot', 0.08, 0.35, 'Wala na! May pila na lang para sa pila!', 1.7),
+('j3', 'juan', 0.08, 0.15, 'Ano na po ang gagawin ninyo sa isang libong sulat?', 2.3),
+('k4', 'kulot', 0.08, 0.4, 'Pamaypay, iho! May mukha ko pa rin!', 1.5),
+('l1', 'narr', 0.2, 0.2, 'Alam mo ba? Ayon sa batas, awtomatikong kasama ang bawat Pilipino sa pambansang segurong pangkalusugan.', 4.8),
+('l3', 'narr', 0.1, 0.3, 'Kaya ang tulong, karapatan mo. Hindi utang na loob.', 2.3),
+('j4', 'juan', 0.08, 0.15, 'Salamat po, Kapitan... kahit hindi kayo ang nagbayad!', 2.3),
+('k5', 'kulot', 0.08, 0.45, 'Hinaan mo, iho! May kamera!', 1.4),
+('q9', 'narr', 0.2, 2.2, 'Dapat bang may mukha ng pulitiko ang tulong? Oo o hindi? Isulat sa komento!', 3.3)]

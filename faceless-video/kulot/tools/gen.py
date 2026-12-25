@@ -57,7 +57,7 @@ CFG={ # punch segs, batas segs, teaser segs, punch question, cover L1 (<=22), L2
  83:([('j1','t1')],[('l1','l1')],[('o1','o3'),('j2','t2')],'Natawa ka ba o may kilala kang ganito?','MALING KORTE','SAANG BARANGAY IYAN?',1.0),
  84:([('j3','a3')],[('l1','l1')],[('o1','o3'),('j2','a2')],'Natawa ka ba o naalala mo ang guro mo?','BAON NG GURO?','LIBAN PO!',1.0)}
 pu,ba,te,pq,L1,L2,off=CFG[n0]
-name='Balitang-Kulot-'+ep.TITLE.replace(',','').replace(' ','-'); mp4=f'{H}/ep{n0}/page/out/{name}.mp4'
+rt=f'{H}/ep{n0}/retitle'; name='Balitang-Kulot-'+(open(rt).read().strip() if os.path.exists(rt) else ep.TITLE).replace(',','').replace(' ','-'); mp4=f'{H}/ep{n0}/page/out/{name}.mp4'
 K=[l[0] for l in ep.LINES]; tl=json.load(open(f'{H}/ep{n0}/page/timeline.json')); S,D=tl['START'],tl['DUR']; SL=2.2
 seg=lambda a,b:(round(S[K.index(a)]+(0 if a==K[0] else .14),2),round(S[K.index(b)]+D[K.index(b)],2))
 C={'punchline':(pu,pq,'Isulat sa komento!'),'batas101':(ba,'Alam mo na?','I-share sa pamilya.'),'teaser':(te,'Panoorin ang buong balita!','Balitang Kulot')}

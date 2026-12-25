@@ -1,0 +1,22 @@
+SLUG='ep35_lisensya_balik_muna'; TITLE='Lisensya Balik Muna'
+LINES = [
+('o1', 'usok', 0.05, 0.15, 'Akin na ang lisensya mo, iho!', 1.4),
+('o2', 'juan', 0.08, 0.15, 'Sir, bawal na po kumpiskahin!', 1.4),
+('o3', 'usok', 0.08, 0.35, 'Ha? Kakakabisado ko pa lang ng linya!', 1.6),
+('n1', 'narr', 0.1, 0.2, 'Isang taon na ngayon mula nang ipahinto ng kagawaran ang pagkumpiska ng lisensya, matapos umalma ang publiko.', 4.8),
+('x1', 'juan', 0.08, 0.3, 'Isang taon na po, dala-dala ko pa ang resibo ng kumpiska!', 2.5),
+('j1', 'juan', 0.08, 0.15, 'Ang bilis po pala kapag nag-viral!', 1.5),
+('u1', 'usok', 0.08, 0.35, 'Kaya ngumiti ka, iho! Baka may kumukuha ng bidyo!', 2.3),
+('n2', 'narr', 0.1, 0.2, 'Pero hindi ka pa ligtas. May labinlimang araw ng trabaho para ayusin ang paglabag.', 3.6),
+('j2', 'juan', 0.08, 0.15, 'Labinlimang araw po? Kasama ang pila?', 1.7),
+('u2', 'usok', 0.08, 0.4, 'Hindi, iho! Ang pila, may sariling kalendaryo!', 2.0),
+('n3', 'narr', 0.1, 0.2, 'Kapag hindi naayos, puwedeng masuspinde ang lisensya.', 2.4),
+('u3', 'usok', 0.08, 0.15, 'Larawan na lang ang kukunin ko!', 1.4),
+('j3', 'juan', 0.08, 0.15, 'Ng lisensya po?', 1.4),
+('u4', 'usok', 0.08, 0.4, 'Ng sarili ko, iho! Baka mag-viral!', 1.5),
+('l1', 'narr', 0.2, 0.2, 'Alam mo ba? Kinikilala rin ng kagawaran ang elektronikong lisensya. Puwede mo itong ipakita sa telepono.', 5.1),
+('j4', 'juan', 0.08, 0.15, 'Heto po ang telepono ko!', 1.4),
+('u5', 'usok', 0.08, 0.15, 'Salamat, iho! Akin na!', 1.4),
+('j5', 'juan', 0.08, 0.3, 'Sir... ipapakita lang po! Hindi ipapakumpiska!', 2.1),
+('u6', 'usok', 0.08, 0.5, 'Nasanay lang ang kamay ko, iho!', 1.4),
+('q9', 'narr', 0.2, 2.2, 'Ikaw, alin ang gamit mo? Plastik o nasa telepono? Isulat sa komento!', 3.2)]

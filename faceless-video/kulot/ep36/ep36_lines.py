@@ -1,0 +1,21 @@
+SLUG='ep36_opisina_laban_sa_opisina'; TITLE='Opisina Laban sa Opisina'
+LINES = [
+('o1', 'antok', 0.05, 0.15, 'Ginugulo ka ng opisina? May opisina kami para riyan!', 2.7),
+('o2', 'juan', 0.08, 0.15, 'Opisina po laban sa opisina?', 1.6),
+('o3', 'antok', 0.08, 0.35, 'Oo, iho! Kumuha ka ng numero!', 1.5),
+('n1', 'narr', 0.1, 0.2, "Sa budget na inaprubahan ng Kongreso, may dalawampu't limang milyong piso para sa isang mesang tutulong sa maliliit na negosyo.", 5.6),
+('j1', 'juan', 0.08, 0.15, 'Isang mesa po? Ang mahal ng mesa!', 1.4),
+('a1', 'antok', 0.08, 0.35, 'May upuan pa iyan, iho!', 1.4),
+('n2', 'narr', 0.1, 0.2, 'Layunin nitong tulungan ang mga negosyong ginigipit, lalo na ng ilang tanggapan ng gobyerno.', 3.7),
+('j2', 'juan', 0.08, 0.15, 'Paano po magreklamo?', 1.4),
+('a2', 'antok', 0.08, 0.15, 'Tatlong kopya, dalawang larawan, isang permit!', 1.9),
+('j3', 'juan', 0.08, 0.15, 'Permit po para magreklamo sa permit?', 1.6),
+('a3', 'antok', 0.08, 0.4, 'Mabilis kang matuto, iho!', 1.4),
+('n3', 'narr', 0.1, 0.2, 'Para patas: pagsubok pa lang ito, at hindi pa bukas ang mesa.', 2.7),
+('x1', 'juan', 0.08, 0.35, 'Sarado pa po ang opisinang para sa mga saradong opisina?', 2.8),
+('j4', 'juan', 0.08, 0.15, 'Kung ang mesa po ang manggulo?', 1.4),
+('a4', 'antok', 0.08, 0.4, 'May isa pang mesa, iho! Sa kabilang palapag!', 2.0),
+('l1', 'narr', 0.2, 0.2, 'Alam mo ba? Ayon sa batas, tatlong araw ng trabaho lang ang dapat abutin ng simpleng transaksiyon sa gobyerno.', 4.4),
+('j5', 'juan', 0.08, 0.15, 'Tatlong araw po? Nasa pila pa ako!', 1.6),
+('a5', 'antok', 0.08, 0.5, 'Kaya nga simula bukas ang bilang, iho!', 1.7),
+('q9', 'narr', 0.2, 2.2, 'Nahirapan ka na ba sa pagkuha ng permit? Oo o hindi? Isulat sa komento!', 3.3)]

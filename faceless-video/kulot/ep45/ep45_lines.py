@@ -1,0 +1,20 @@
+SLUG='ep45_sampung_pisong_ginhawa'; TITLE='Sampung Pisong Ginhawa'
+LINES = [
+('o1', 'tipid', 0.05, 0.15, 'May ayuda ka na sa krudo, Manong!', 1.5),
+('o2', 'usok', 0.08, 0.15, 'Salamat po! Hanggang saan ang aabutin?', 1.7),
+('o3', 'tipid', 0.08, 0.4, 'Hanggang kanto!', 1.4),
+('n1', 'narr', 0.1, 0.2, 'Abril ng nakaraang taon, nagsimula ang bawas na sampung piso kada litro ng diesel para sa mga dyip at UV Express.', 4.8),
+('n2', 'narr', 0.1, 0.2, 'Hanggang tatlumpung litro sa isang araw. Tatlong daang piso ang pinakamalaking tipid.', 3.6),
+('x1', 'juan', 0.08, 0.15, "Paano po kung tatlumpu't isang litro?", 1.6),
+('x2', 'usok', 0.08, 0.4, 'Iyong isa, iho, ipagdasal mo na lang!', 1.7),
+('j1', 'juan', 0.08, 0.15, 'Tatlong daan po! Malaki na iyan!', 1.5),
+('u1', 'usok', 0.08, 0.4, 'Oo, iho! Isang gulong na lang ang kulang!', 1.7),
+('j2', 'juan', 0.08, 0.15, 'Saan po makukuha?', 1.4),
+('u2', 'usok', 0.08, 0.45, 'Sa piling gasolinahan! Naubos ang diesel ko sa paghahanap!', 2.8),
+('n3', 'narr', 0.1, 0.2, "Noong una, apatnapu't anim na gasolinahan lang sa Kalakhang Maynila. Umabot ito sa mga isang libo sa buong bansa.", 5.3),
+('p1', 'tipid', 0.08, 0.15, 'Kita mo? Lumawak!', 1.4),
+('u3', 'usok', 0.08, 0.4, 'Ang butas ng bulsa ko, lumawak din!', 1.4),
+('l1', 'narr', 0.2, 0.2, 'Alam mo ba? May buwis ang bawat litro ng langis: anim na piso sa diesel, sampung piso sa gasolina. Hiwalay pa ang VAT.', 5.1),
+('j3', 'juan', 0.08, 0.15, 'Bigay po ng kanan, kuha ng kaliwa?', 1.4),
+('p2', 'tipid', 0.08, 0.5, 'Ehersisyo iyan ng kamay, iho!', 1.4),
+('q9', 'narr', 0.2, 2.2, 'Alin ang gusto mo? Bawas sa presyo o bawas sa buwis? Isulat sa komento!', 3.2)]

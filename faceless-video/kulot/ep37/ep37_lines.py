@@ -1,0 +1,20 @@
+SLUG='ep37_absent_tapos_takbo'; TITLE='Absent Tapos Takbo'
+LINES = [
+('o1', 'biro', 0.05, 0.15, 'Tabi! Huli na ako sa sesyon!', 1.4),
+('o2', 'juan', 0.08, 0.15, 'Ilang buwan na po kayong huli, Senador!', 1.7),
+('o3', 'biro', 0.08, 0.35, 'Kaya nga tumatakbo ako, iho!', 1.5),
+('n1', 'narr', 0.1, 0.2, 'Mayo ng nakaraang taon, isang senador ang bumalik sa Senado matapos ang ilang buwang pagliban.', 4.3),
+('n2', 'narr', 0.1, 0.2, 'May hinaharap siyang warrant. Nag-viral ang pagtakbo niya sa hagdan, at ginawa pang laro sa internet.', 4.3),
+('x1', 'juan', 0.08, 0.15, 'Sa laro po, nakakaipon ba siya ng barya?', 1.9),
+('x2', 'biro', 0.08, 0.4, 'Hindi, iho! Dahilan ang naiipon!', 1.6),
+('j1', 'juan', 0.08, 0.15, 'Ang lolo ko po, hingal na sa ikatlong baitang!', 2.0),
+('b1', 'biro', 0.08, 0.35, 'Ensayo lang iyan! Ilang buwan akong nagpahinga!', 2.1),
+('j2', 'juan', 0.08, 0.15, 'Kapag ang manggagawa po ang lumiban ng ilang buwan?', 2.1),
+('b2', 'biro', 0.08, 0.3, 'Ay, bawal iyan! Kaltas sa sahod!', 1.4),
+('j3', 'juan', 0.08, 0.4, 'E kayo po?', 1.4),
+('b3', 'biro', 0.08, 0.45, 'Sandali... tatakbo muna ako!', 1.4),
+('l1', 'narr', 0.2, 0.2, 'Alam mo ba? Ayon sa Saligang Batas, hindi maaaring arestuhin ang mambabatas habang may sesyon, kung ang parusa ay hindi lalampas sa anim na taon.', 6.5),
+('l3', 'narr', 0.1, 0.3, 'Kapag mas mabigat ang kaso, hindi na ito sakop.', 2.1),
+('j4', 'juan', 0.08, 0.15, 'Tatakbo po saan? Sa hagdan... o sa halalan?', 1.9),
+('b4', 'biro', 0.08, 0.5, 'Alin ang mas malapit, iho?', 1.4),
+('q9', 'narr', 0.2, 2.2, 'Dapat bang may kaltas ang mambabatas na lumiliban? Oo o hindi? Isulat sa komento!', 3.7)]

@@ -1,0 +1,21 @@
+SLUG='ep31_kumpleto_pati_multo'; TITLE='Kumpleto Pati Multo'
+LINES = [
+('o1', 'antok', 0.05, 0.15, 'Kumpleto ang klase! Pati ang multo!', 1.5),
+('o2', 'juan', 0.08, 0.15, 'Nasaan po ang katabi ko?', 1.4),
+('o3', 'antok', 0.08, 0.35, 'Diyan, iho! Huwag mong upuan!', 1.4),
+('n1', 'narr', 0.1, 0.2, 'Sa ulat ng mga tagasuri ng gobyerno, may mga estudyanteng hindi matunton sa programa ng voucher sa senior high school.', 4.8),
+('j1', 'juan', 0.08, 0.15, 'Kaya pala hindi siya nanghihiram ng bolpen!', 1.9),
+('a1', 'antok', 0.08, 0.35, 'Huwaran siya, iho! Hindi nahuhuli, hindi rin nakikita!', 2.7),
+('n2', 'narr', 0.1, 0.2, 'Ang voucher ay tulong ng gobyerno sa matrikula, karamihan sa mga pribadong paaralan.', 3.7),
+('j2', 'juan', 0.08, 0.15, 'Ano po ang baon niya?', 1.4),
+('a2', 'antok', 0.08, 0.4, 'Wala! Pero may matrikula!', 1.4),
+('n3', 'narr', 0.1, 0.2, "Limampu't apat na pribadong paaralan ang hiningan ng Kagawaran ng Edukasyon ng pagsasauli ng pera.", 4.3),
+('j3', 'juan', 0.08, 0.15, 'Kapag may pangkatang gawain po?', 1.4),
+('a3', 'antok', 0.08, 0.45, 'Wala siyang ambag, iho! Gaya ng iba!', 1.6),
+('n4', 'narr', 0.1, 0.2, 'Ngayon, sinusuri muna ang listahan bago magbayad.', 2.3),
+('a4', 'antok', 0.08, 0.15, 'Kaya itaas mo ang kamay, iho! Patunay na buhay ka!', 2.4),
+('j4', 'juan', 0.08, 0.35, 'Buhay pa po... bago ang pagsusulit!', 1.5),
+('l1', 'narr', 0.2, 0.2, 'Alam mo ba? Puwedeng suriin ng Commission on Audit pati ang pribadong tumatanggap ng tulong ng gobyerno.', 4.4),
+('a5', 'antok', 0.08, 0.15, 'Sino ang magtatapos na may karangalan?', 1.7),
+('j5', 'juan', 0.08, 0.5, 'Ang multo po! Walang liban!', 1.4),
+('q9', 'narr', 0.2, 2.2, 'May multo ba sa klase mo? Oo o hindi? Isulat sa komento!', 2.7)]

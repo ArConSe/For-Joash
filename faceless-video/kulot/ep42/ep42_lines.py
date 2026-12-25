@@ -1,0 +1,20 @@
+SLUG='ep42_senado_ang_teleserye'; TITLE='Senado Ang Teleserye'
+LINES = [
+('o1', 'tipid', 0.05, 0.15, 'Sa nakaraang kabanata ng... Senado!', 1.6),
+('o2', 'juan', 0.08, 0.15, 'Tatay, lipat po natin! Pulitika iyan!', 1.7),
+('o3', 'tatay', 0.08, 0.35, 'Huwag! May habulan na!', 1.4),
+('n1', 'narr', 0.1, 0.2, 'Unang kabanata. Mayo. Bumalik ang matagal nang nawawala, at tumakbo sa hagdan. Noong araw ding iyon, napalitan ang pinuno.', 5.6),
+('t1', 'tatay', 0.08, 0.15, 'May kontrabida na! Sino ang bida?', 1.5),
+('j1', 'juan', 0.08, 0.4, 'Wala po yata, Tatay!', 1.4),
+('n2', 'narr', 0.1, 0.2, 'Ikalawang kabanata. Hunyo. Dalawa ang pinuno, iisa ang upuan.', 3.2),
+('x1', 'juan', 0.08, 0.15, 'Tatay, matulog na po tayo! May pasok pa bukas!', 2.0),
+('t2', 'tatay', 0.08, 0.35, 'Kambal sila! Alam ko na iyan!', 1.4),
+('n3', 'narr', 0.1, 0.2, "Ikatlong kabanata. Agosto. Tatlumpu't dalawang komite ang kulang ang miyembro.", 3.5),
+('j2', 'juan', 0.08, 0.35, 'Naubusan po ng artista?', 1.4),
+('n4', 'narr', 0.1, 0.2, 'Ikaapat na kabanata. Setyembre. Ang labing-anim na boto, naging labing-apat.', 3.5),
+('t3', 'tatay', 0.08, 0.4, 'Pati ang numero, may lihim na pagkatao!', 1.9),
+('l1', 'narr', 0.2, 0.2, "Alam mo ba? Para maging senador, dapat tatlumpu't limang taong gulang, katutubong Pilipino, botante, at marunong bumasa at sumulat.", 5.9),
+('j3', 'juan', 0.08, 0.15, 'Walang pagsusulit sa matematika?', 1.6),
+('t4', 'tatay', 0.08, 0.45, 'Halata nga, iho!', 1.4),
+('p1', 'tipid', 0.08, 0.15, 'Abangan ang susunod na kabanata!', 1.6),
+('q9', 'narr', 0.2, 2.2, 'Sino ang paborito mong tauhan? Bida o kontrabida? Isulat sa komento!', 3.3)]

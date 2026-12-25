@@ -1,0 +1,22 @@
+SLUG='ep39_noche_buena_sa_enero'; TITLE='Noche Buena sa Enero'
+LINES = [
+('o1', 'tatay', 0.05, 0.15, 'Handa na ang Noche Buena, iho!', 1.5),
+('o2', 'juan', 0.08, 0.15, 'Tatay, Enero na po!', 1.4),
+('o3', 'tatay', 0.08, 0.35, 'Kaya nga! Wala nang kapila!', 1.4),
+('n1', 'narr', 0.1, 0.2, 'Sa isang lungsod, ngayong ikalabintatlo ng Enero ang huling araw ng pagkuha ng pamaskong handog.', 3.9),
+('n2', 'narr', 0.1, 0.2, "Mahigit siyamnapu't limang libong pamilya ang nasa listahan.", 2.7),
+('x1', 'juan', 0.08, 0.15, 'Ang inaanak po ninyo, Tatay, hinahanap kayo mula pa Disyembre!', 2.9),
+('x2', 'tatay', 0.08, 0.35, 'Sabihin mo, may palugit din ang aginaldo!', 1.9),
+('t1', 'tatay', 0.08, 0.15, 'Ang Pasko natin, may palugit!', 1.4),
+('j1', 'juan', 0.08, 0.4, 'Sana po pati ang upa natin!', 1.4),
+('j2', 'juan', 0.08, 0.15, 'Tatay, may mga puso na po sa tindahan!', 1.6),
+('t2', 'tatay', 0.08, 0.4, 'Tiklupin mo ang parol, iho! Gawin mong puso!', 1.9),
+('j3', 'juan', 0.08, 0.15, 'Mangangaroling pa po ba tayo?', 1.4),
+('t3', 'tatay', 0.08, 0.15, 'Oo! Bakit walang nagbubukas ng pinto?', 1.6),
+('j4', 'juan', 0.08, 0.4, 'May pasok na po sila!', 1.4),
+('n3', 'narr', 0.1, 0.2, 'Para patas: kapag mahaba ang palugit, maikli ang pila.', 2.5),
+('x3', 'juan', 0.08, 0.35, 'Sana po ang utang natin, mahaba rin ang palugit at maikli ang pila!', 3.1),
+('l1', 'narr', 0.2, 0.2, "Alam mo ba? Ang ikalabintatlong sahod, walang ganiyang palugit. Dapat itong ibigay hanggang ikadalawampu't apat ng Disyembre.", 5.5),
+('j5', 'juan', 0.08, 0.15, 'Ang hamon po, Tatay... may palugit pa ba?', 1.6),
+('t4', 'tatay', 0.08, 0.5, 'Amuyin mo muna, iho!', 1.4),
+('q9', 'narr', 0.2, 2.2, 'Kailan ninyo tinatanggal ang parol? Enero o Hunyo? Isulat sa komento!', 3.3)]

@@ -1,0 +1,23 @@
+SLUG='ep38_dalawang_pangulo_isang_upuan'; TITLE='Dalawang Pangulo Isang Upuan'
+LINES = [
+('o1', 'ambag', 0.05, 0.15, 'Ako ang pangulo ng Senado!', 1.4),
+('o2', 'biro', 0.08, 0.15, 'Hindi! Ako ang pangulo ng Senado!', 1.5),
+('o3', 'juan', 0.08, 0.35, 'Isa lang po ang upuan!', 1.4),
+('n1', 'narr', 0.1, 0.2, 'Hunyo ng nakaraang taon. Sa loob ng dalawang linggo, dalawang senador ang nagsabing sila ang pinuno ng Senado.', 4.7),
+('x1', 'juan', 0.08, 0.35, 'Dalawang pangulo, dalawang linggo! Pang-Araw ng mga Puso na po iyan!', 2.8),
+('j1', 'juan', 0.08, 0.15, 'Sino po ang unang umupo?', 1.4),
+('m1', 'ambag', 0.08, 0.15, 'Ako ang unang umupo!', 1.4),
+('b1', 'biro', 0.08, 0.35, 'Ako ang huling tumayo!', 1.4),
+('j2', 'juan', 0.08, 0.15, 'Magpapatugtog po ako! Kapag huminto, umupo na!', 2.3),
+('m2', 'ambag', 0.08, 0.4, 'Walang tugtog, iho! May abogado kami!', 1.7),
+('n2', 'narr', 0.1, 0.2, 'May nagmungkahi ng hatian sa puwesto. Tinanggihan ito ng kabilang panig.', 3.1),
+('x2', 'ambag', 0.08, 0.15, 'Paano hahatiin? Ako sa sandalan!', 1.7),
+('x3', 'biro', 0.08, 0.35, 'Ako sa kutson!', 1.4),
+('n3', 'narr', 0.1, 0.2, 'Natapos ang gulo nang umatras ang isa, at nahalal ang bagong pinuno.', 3.1),
+('j3', 'juan', 0.08, 0.15, 'Sino na po ang magliligpit ng mga upuan?', 1.7),
+('b2', 'biro', 0.08, 0.35, 'Hindi ko trabaho iyan!', 1.4),
+('l1', 'narr', 0.2, 0.2, 'Alam mo ba? Ayon sa Saligang Batas, ang pangulo ng Senado ay inihahalal ng mayorya ng lahat ng senador.', 4.4),
+('j4', 'juan', 0.08, 0.15, 'Sa bahay po namin, isa lang ang pangulo... si Nanay!', 2.1),
+('m3', 'ambag', 0.08, 0.15, 'Walang kumokontra?', 1.4),
+('j5', 'juan', 0.08, 0.5, 'Subukan po ninyo!', 1.4),
+('q9', 'narr', 0.2, 2.2, 'Sino ang pangulo sa bahay ninyo? Si Nanay o si Tatay? Isulat sa komento!', 3.3)]

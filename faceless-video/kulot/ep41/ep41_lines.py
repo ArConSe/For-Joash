@@ -1,0 +1,22 @@
+SLUG='ep41_taga_lagay_ng_pangalan'; TITLE='Taga-lagay ng Pangalan'
+LINES = [
+('o1', 'biro', 0.05, 0.15, "Tatlumpu't dalawang komite, iho! May pangalan na lahat!", 2.4),
+('o2', 'juan', 0.08, 0.15, 'Nasaan po ang mga miyembro?', 1.4),
+('o3', 'biro', 0.08, 0.35, 'Iyan ang kulang!', 1.4),
+('n1', 'narr', 0.1, 0.2, "Noong Agosto, sinabi ng pinuno ng Senado na tatlumpu't dalawang komite ang hindi pa kumpleto ang miyembro.", 4.7),
+('x1', 'juan', 0.08, 0.35, "Tatlumpu't dalawa po! Mas marami pa ang komite kaysa sa dumadalo!", 3.1),
+('j1', 'juan', 0.08, 0.15, 'Parang pangkatang gawain po namin!', 1.5),
+('b1', 'biro', 0.08, 0.15, 'Sino ang gumagawa sa inyo?', 1.4),
+('j2', 'juan', 0.08, 0.35, 'Ako po! Ang iba, taga-lagay lang ng pangalan!', 1.9),
+('b2', 'biro', 0.08, 0.4, 'Magaling sila! Pang-Senado!', 1.4),
+('n2', 'narr', 0.1, 0.2, 'Nagkasagutan pa ang dalawang senador kung sino ang dahilan ng pagkaantala.', 3.3),
+('x2', 'biro', 0.08, 0.35, 'Hindi ako ang dahilan! Nasa kabilang komite ang dahilan!', 2.7),
+('j3', 'juan', 0.08, 0.15, 'Sa amin po, nagsusumbong sa guro!', 1.5),
+('b3', 'biro', 0.08, 0.4, 'Sa amin, sa kamera!', 1.4),
+('j4', 'juan', 0.08, 0.15, 'Kailan po makukumpleto?', 1.4),
+('b4', 'biro', 0.08, 0.5, 'Bumuo tayo ng komite para diyan!', 1.6),
+('l1', 'narr', 0.2, 0.2, 'Alam mo ba? Ang bawat panukalang batas ay dumaraan sa tatlong pagbasa, sa magkakaibang araw. Sinusuri ito ng komite.', 5.5),
+('x3', 'juan', 0.08, 0.35, 'Tatlong pagbasa po? Hindi pa nga ako natatapos sa una!', 2.5),
+('j5', 'juan', 0.08, 0.15, 'Ako na lang po ba ang gagawa ng lahat?', 1.6),
+('b5', 'biro', 0.08, 0.5, 'Salamat, iho! Ilagay mo ang pangalan ko!', 1.9),
+('q9', 'narr', 0.2, 2.2, 'Sino ka sa pangkat? Taga-gawa o taga-lagay ng pangalan? Isulat sa komento!', 3.3)]

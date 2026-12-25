@@ -1,0 +1,22 @@
+SLUG='ep43_apat_na_araw_limang_pila'; TITLE='Apat na Araw, Limang Pila'
+LINES = [
+('o1', 'tipid', 0.05, 0.15, 'Apat na araw na lang ang pasok!', 1.4),
+('o2', 'juan', 0.08, 0.15, 'E ang pila po?', 1.4),
+('o3', 'tipid', 0.08, 0.35, 'Limang araw pa rin, iho!', 1.4),
+('n1', 'narr', 0.1, 0.2, 'Marso ng nakaraang taon. Para makatipid sa gasolina at kuryente, apat na araw na lang ang pasok sa maraming tanggapan ng gobyerno.', 5.7),
+('x1', 'juan', 0.08, 0.15, 'Ako po, pitong araw ang trabaho! Kailan po ako kasama sa pagtitipid?', 3.3),
+('x2', 'tipid', 0.08, 0.4, 'Sa susunod na linggo, iho! Sa ikawalong araw!', 2.1),
+('j1', 'juan', 0.08, 0.15, 'Bukas po ba kayo sa Biyernes?', 1.4),
+('p1', 'tipid', 0.08, 0.4, 'Bukas... ang telepono! Walang sasagot!', 1.6),
+('n2', 'narr', 0.1, 0.2, 'Ang ikalimang araw, trabaho mula sa bahay. O kaya, mas mahabang oras sa apat na araw.', 4.0),
+('j2', 'juan', 0.08, 0.15, 'Sino po iyong tumitilaok?', 1.4),
+('p2', 'tipid', 0.08, 0.45, 'Kasama ko sa trabaho, iho!', 1.4),
+('n3', 'narr', 0.1, 0.2, 'Pagsapit ng Hunyo, may mga tanggapang bumalik na sa limang araw.', 2.5),
+('x3', 'juan', 0.08, 0.3, 'Kaya po pala dumami ulit ang trapik!', 1.7),
+('j3', 'juan', 0.08, 0.15, 'Nakatipid po ba tayo?', 1.4),
+('p3', 'tipid', 0.08, 0.45, 'Oo! Ang kuryente ng opisina, nasa bahay ko na!', 2.1),
+('l1', 'narr', 0.2, 0.2, 'Alam mo ba? Kahit apat na araw ang pasok, apatnapung oras pa rin sa isang linggo ang dapat na trabaho ng kawani ng gobyerno.', 5.3),
+('j4', 'juan', 0.08, 0.15, 'Ako rin po, apatnapung oras!', 1.4),
+('p4', 'tipid', 0.08, 0.15, 'Sa trabaho?', 1.4),
+('j5', 'juan', 0.08, 0.5, 'Sa pila po!', 1.4),
+('q9', 'narr', 0.2, 2.2, 'Gusto mo ba ng apat na araw na pasok? Oo o hindi? Isulat sa komento!', 3.2)]
