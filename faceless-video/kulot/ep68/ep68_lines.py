@@ -1,0 +1,20 @@
+SLUG='ep68_multa_sa_tiyan'; TITLE='Multa sa Tiyan'
+LINES = [
+('o1', 'usok', 0.05, 0.15, 'Tigil! Bawal ang hubad na tiyan!', 1.4),
+('o2', 'itay', 0.08, 0.15, 'Hindi ito hubad, bossing! Mainit lang!', 1.6),
+('o3', 'usok', 0.08, 0.4, 'Sampung taon na bang mainit?', 1.4),
+('n1', 'narr', 0.1, 0.2, 'Setyembre. Isang bayan sa Cebu ang nagbawal sa paglalakad nang walang pang-itaas sa pampublikong lugar.', 4.4),
+('n2', 'narr', 0.1, 0.2, 'Sa unang huli, babala o serbisyo sa bayan. Sa ikalawa, isang libong piso. Sa ikatlo, dalawang libo o kulong.', 5.1),
+('x1', 'itay', 0.08, 0.35, 'Dalawang libo? Mas mahal pa sa damit ko!', 1.7),
+('j1', 'juan', 0.08, 0.15, 'Tatay, magdamit na po kayo!', 1.4),
+('t1', 'itay', 0.08, 0.45, 'May damit ako! Nasa balikat!', 1.4),
+('x2', 'usok', 0.08, 0.35, 'Sa balikat? Doon ba ang tiyan mo?', 1.5),
+('j2', 'juan', 0.08, 0.15, 'Ang bimpo po, damit ba?', 1.4),
+('u1', 'usok', 0.08, 0.45, 'Depende kung gaano kalaki ang tiyan!', 1.7),
+('t2', 'itay', 0.08, 0.15, 'Pinagpaguran ko ito! Dalawampung taon!', 1.9),
+('u2', 'usok', 0.08, 0.4, 'Ang ganda ng pundasyon!', 1.4),
+('l1', 'narr', 0.2, 0.2, 'Alam mo ba? Dalawang libo at limang daang piso ang pinakamataas na multang puwedeng ilagay ng isang bayan sa ordinansa nito.', 5.7),
+('t3', 'itay', 0.08, 0.15, 'Magkano kung kalahati lang ng tiyan?', 1.5),
+('j3', 'juan', 0.08, 0.15, 'May tawad po ba kapag may senior?', 1.5),
+('u3', 'usok', 0.08, 0.5, 'Dalawampung porsiyento! Ng tiyan!', 1.4),
+('q9', 'narr', 0.2, 2.2, 'Sino sa inyo ang laging walang pang-itaas? Tatay o tiyuhin? Isulat sa komento!', 3.6)]

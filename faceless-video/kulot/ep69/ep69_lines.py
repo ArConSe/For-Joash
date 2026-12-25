@@ -1,0 +1,21 @@
+SLUG='ep69_puwedeng_bumoto_bawal_tumagay'; TITLE='Puwedeng Bumoto, Bawal Tumagay'
+LINES = [
+('o1', 'juan', 0.05, 0.15, 'Labingwalo na po ako! Matanda na!', 1.6),
+('o2', 'usok', 0.08, 0.15, 'Puwede ka nang bumoto!', 1.4),
+('o3', 'usok', 0.08, 0.4, 'Pero ang serbesa, pag-isipan mo muna!', 1.7),
+('n1', 'narr', 0.1, 0.2, "Disyembre. Ipinasa ng konseho ng Baguio ang bagong patakaran: dalawampu't isang taong gulang na, bago uminom ng alak.", 5.2),
+('x1', 'juan', 0.08, 0.4, 'Tatlong taon pa po! Panis na ang pulutan!', 1.7),
+('j1', 'juan', 0.08, 0.15, 'Pumili po ng pangulo, puwede?', 1.4),
+('u1', 'usok', 0.08, 0.15, 'Puwede!', 1.4),
+('j2', 'juan', 0.08, 0.15, 'Uminom pagkatapos ng resulta?', 1.4),
+('u2', 'usok', 0.08, 0.45, 'Doon ka namin pipigilan!', 1.4),
+('n2', 'narr', 0.1, 0.2, 'Hanggang alas tres ng madaling-araw na lang din ang mga inuman.', 2.4),
+('d1', 'don', 0.08, 0.15, 'Alas tres? Kagigising ko lang noon!', 1.5),
+('j3', 'juan', 0.08, 0.4, 'Don Tagay, umaga na po iyon!', 1.4),
+('n3', 'narr', 0.1, 0.2, 'Ang dahilan: kalusugan ng kabataan. Ang dating patakaran, 1987 pa.', 2.7),
+('l1', 'narr', 0.2, 0.2, 'Alam mo ba? Ang tsuper ng pampublikong sasakyan, bawal magkaroon ng kahit katiting na alak sa katawan habang nagmamaneho.', 5.2),
+('j4', 'juan', 0.08, 0.15, 'Ano po ang iinumin ko habang naghihintay?', 2.0),
+('d2', 'don', 0.08, 0.45, 'Kape, iho! Pero may buwis na raw!', 1.5),
+('x2', 'juan', 0.08, 0.15, 'Pati po kape? Ano pa ang libre?', 1.5),
+('j5', 'juan', 0.08, 0.5, 'Tubig na lang po! Baka bukas, may edad na rin iyan!', 2.1),
+('q9', 'narr', 0.2, 2.2, "Ilang taon ang tamang edad sa pag-inom? Labingwalo o dalawampu't isa? Isulat sa komento!", 4.1)]

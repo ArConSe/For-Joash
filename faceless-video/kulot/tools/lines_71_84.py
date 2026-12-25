@@ -31,7 +31,7 @@ build({
 ('j1',J,'Para saan po?'),('p1',P,'Kapag sinabi ko, hindi na lihim!',.45),
 ('n2',N,'Mas mababa ito nang halos siyam na porsiyento kaysa sa budget noong nakaraang taon.'),
 ('j2',J,'Paano po ninyo nalamang bumaba?'),('p2',P,'Lihim din iyan!',.45),
-('j3',J,'Humingi po ako kay Nanay ng baong lihim!'),('p3',P,'Ano ang sabi niya?'),('j4',J,'Resibo raw po, hindi lihim!',.45),
+('j3',J,'Humingi po ako kay Nanay ng baong lihim!'),('p3',P,'Ano ang sabi niya?'),('j4',J,'Ang gusto raw po niya, resibo, hindi lihim!',.45),
 ('n3',N,'Para patas: may mga ahensiyang kailangan talaga ito, laban sa krimen at sa mga banta sa bansa.'),
 ('j7',J,'Kahit pahiwatig lang po?'),('p5',P,'Nagsisimula sa titik L! Lihim!',.45),
 ('l1',N,'Alam mo ba? May patakaran kahit sa pondong lihim. Kailangan pa ring iulat sa mga tagasuri ng gobyerno kung saan ito ginastos.'),

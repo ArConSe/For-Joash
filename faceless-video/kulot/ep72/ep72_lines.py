@@ -1,0 +1,20 @@
+SLUG='ep72_tagabilang_nawalan_ng_bilang'; TITLE='Tagabilang, Nawalan ng Bilang'
+LINES = [
+('o1', 'antok', 0.05, 0.15, 'Isa, dalawa, tatlo! Nasaan ang ikaapat?', 2.0),
+('o2', 'juan', 0.08, 0.15, 'Ano po ang binibilang ninyo?', 1.4),
+('o3', 'antok', 0.08, 0.4, 'Mga kompyuter! Kanina pa ako sa tatlo!', 1.7),
+('n1', 'narr', 0.1, 0.2, 'Oktubre. Ayon sa mga tagasuri ng gobyerno, halos labintatlong milyong pisong gamit ang hindi makita sa ahensiyang tagabilang ng buong bansa.', 6.0),
+('j1', 'juan', 0.08, 0.15, 'Ang tagabilang po, nawalan ng bilang?', 1.5),
+('a1', 'antok', 0.08, 0.45, 'Buo ang bilang, iho! Ang gamit ang kulang!', 1.7),
+('n2', 'narr', 0.1, 0.2, 'Kompyuter, pang-iskan, at gamit sa pagpaparehistro ng pambansang ID, sa tatlong tanggapang panrehiyon.', 4.0),
+('j2', 'juan', 0.08, 0.15, 'Kaya po pala wala pa ang ID ko!', 1.5),
+('a2', 'antok', 0.08, 0.45, 'Baka magkasama silang umalis!', 1.5),
+('j3', 'juan', 0.08, 0.15, 'Saan po ninyo huling nakita?', 1.4),
+('a3', 'antok', 0.08, 0.45, 'Sa listahan! Wala pala sa listahan!', 1.6),
+('n3', 'narr', 0.1, 0.2, 'Para patas: iniimbestigahan na ito ng ahensiya, at tinutunton kung nasaan ang mga gamit.', 4.1),
+('j4', 'juan', 0.08, 0.15, 'Ilan po ang tao sa bahay namin?', 1.5),
+('a4', 'antok', 0.08, 0.4, 'Lima! Pati ang butiki, nakatala!', 1.6),
+('l1', 'narr', 0.2, 0.2, 'Alam mo ba? Ang kawaning may hawak ng gamit ng gobyerno ang mananagot kapag nawala ito dahil sa kapabayaan.', 4.8),
+('j5', 'juan', 0.08, 0.15, 'Nasaan po ang lapis na hiniram ninyo?', 1.7),
+('a5', 'antok', 0.08, 0.5, 'Iniimbestigahan na iyan, iho!', 1.6),
+('q9', 'narr', 0.2, 2.2, 'Ano ang laging nawawala sa bahay ninyo? Takip ng lalagyan o kapares ng medyas? Isulat sa komento!', 4.3)]
