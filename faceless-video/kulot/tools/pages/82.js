@@ -1,4 +1,4 @@
-const lawFn = law(["1 buwang paunang bayad at", "2 buwang deposito lang ang", "puwedeng hingin sa paupahang", "sakop ng batas."], "RA 9653, Sek. 7 (Rent Control Act)");
+const lawFn = law(["Ang nagpapaupa ang dapat", "magpagawa ng mahahalagang", "sira, maliban kung iba ang", "napagkasunduan."], "Kodigo Sibil, Art. 1654");
 const S = {
   o1: (d, t) => { for (const [x, y, s] of [[700, 1562, 230], [920, 1562, 200], [790, 1335, 210]]) { d.rectangle([x - s / 2, y - s, x + s / 2, y], [205, 160, 105], OUT, 8); d.rectangle([x - 18, y - s, x + 18, y], [235, 205, 150]); } head(d, 'LILIPAT NA KAMI!', 'NOONG ISANG TAON PA!'); wd(d, 'biro', 275, .8, t, { expr: 'happy', look: [.8, 0], arms: [150 + 8 * Math.sin(t * 8), 80, 12, 8], seed: 3 }); return { fy: 1000 }; },
   o2: say('juan', 'happy', [['KAILAN PO?', 'd', .1]], 'open'),
@@ -16,5 +16,5 @@ const S = {
   b4: say('biro', ['smug', 'shock'], [['ANG MGA PANGAKO!', 'y'], ['BABASAGIN IYAN!', 'r', .55]], 'both'),
   _law: lawShot(lawFn),
   q9: endCard('ANG TOTOONG BALITA', ["Kalagitnaan ng 2027 ang target na lipat ng", "Senado. P8.9 bilyon ang unang presyo;", "umabot sa P31 hanggang P33 bilyon ang", "tantiya (2024), at sinisikap ibaba sa", "mga P20 bilyon (2026)."], "Inquirer (2024), Daily Tribune (Peb 2026)", "Isa o hindi mabilang? Isulat sa komento!") };
-run({ KEYS, topic: "LIPAT-BAHAY NG SENADO", hookTxt: ['', '', ''], KW: ["LILIPAT", "KAILAN", "MALAPIT", "GUSALI.", "BILYON", "TUMAAS?", "PATAAS", "GAMIT?", "UPUAN!", "UMUUPA", "NANGUNGUPAHAN", "KASERA!", "DEPOSITO", "MABIGAT?", "PANGAKO!", "KOMENTO!"],
+run({ KEYS, topic: "LIPAT-BAHAY NG SENADO", hookTxt: ['', '', ''], KW: ["LILIPAT", "KAILAN", "MALAPIT", "GUSALI.", "BILYON", "TUMAAS?", "PATAAS", "GAMIT?", "UPUAN!", "UMUUPA", "NANGUNGUPAHAN", "KASERA!", "NAGPAPAUPA", "MABIGAT?", "PANGAKO!", "KOMENTO!"],
   bgs: {"o1": "sky", "o2": "warm", "o3": "red", "n1": "navy", "n2": "navy", "j1": "warm", "b1": "red", "j2": "warm", "b2": "red", "n3": "navy", "j3": "warm", "b3": "red", "l1": "navy", "j4": "warm", "b4": "red", "q9": "green"}, flashes: ["o2", "o3", "n1", "n2", "n3", "l1", "q9"], shots: S });

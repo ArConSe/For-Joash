@@ -94,7 +94,7 @@ build({
 ('o1',D,'Bagong sako! Bagong presyo!'),('o2',J,'E ang bigas po?'),('o3',D,'Dati pa iyan, iho! May karanasan na!',.4),
 ('n1',N,'Disyembre. Sa isang palengke sa Maynila, may nahuling naglilipat ng bigas sa sakong may mas mahal na tatak. Ipinasara ang puwesto.'),
 ('j1',J,'Tumaas po ang presyo dahil sa sako?'),('d1',D,'Damit iyan, iho! Kapag naka-amerikana, mahal!',.45),
-('j2',J,'Kayo po, magkano?'),('d2',D,'Mas mahal! Inangkat ang kurbata ko!',.45),('j5',J,'Paano po kung walang sako?'),('d5',D,'Hubad iyan! May multa!',.45),
+('j2',J,'Kayo po, magkano?'),('d2',D,'Mas mahal! Inangkat ang kurbata ko!',.45),('j5',J,'Paano po kung walang sako?'),('d5',D,'Aba, hubad iyan! May multa!',.45),
 ('n2',N,'Nagbabala ang lungsod sa mga nagtitinda: may kaso ang manlilinlang sa mamimili.'),
 ('j3',J,'Luma po ang damit ko. May bawas ba?'),('d3',D,'Kalahati! May libre pang bukbok!',.45),
 ('n3',N,'Para patas: isang puwesto lang ito, at marami ang nagtitinda nang tapat.'),
@@ -120,7 +120,7 @@ build({
 ('j2',J,'Kumpleto na po ba ang gamit?'),('b2',B,'Kulang pa ng upuan! Ang daming gustong umupo!',.45),
 ('n3',N,'Para patas: umuupa pa ngayon ang Senado, kaya gusto nitong magkaroon ng sariling gusali.'),
 ('j3',J,'Nangungupahan din po pala kayo!'),('b3',B,'Oo! Nagtatago rin ako sa kasera!',.45),
-('l1',N,'Alam mo ba? Sa mga paupahang sakop ng batas, isang buwang paunang bayad at dalawang buwang deposito lang ang puwedeng hingin.'),
+('l1',N,'Alam mo ba? Ayon sa batas, ang nagpapaupa ang dapat magpagawa ng mahahalagang sira sa bahay, maliban kung iba ang napagkasunduan.'),
 ('j4',J,'Ako na po ang magbubuhat! Ano ang mabigat?'),('b4',B,'Ang mga pangako! Dahan-dahan, babasagin iyan!',.5),
 ('q9',N,'Ilang beses ka nang lumipat ng bahay? Isa o hindi na mabilang? Isulat sa komento!'))),
 83:('maling_korte','Maling Korte',Q(
