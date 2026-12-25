@@ -1,0 +1,20 @@
+SLUG='ep59_asul_na_pasaporte'; TITLE='Asul na Pasaporte'
+LINES = [
+('o1', 'tipid', 0.05, 0.15, 'Paalala sa mga biyahero! Heto ang pasaporte!', 2.3),
+('o2', 'juan', 0.08, 0.15, 'Kanino pong bansa iyan?', 1.4),
+('o3', 'tipid', 0.08, 0.35, 'Atin, iho! Asul lang ngayon!', 1.4),
+('n1', 'narr', 0.1, 0.2, 'Disyembre. Pinuna ng mga tao ang isang paskil sa paliparan: asul ang pasaporteng nakaguhit, at iba ang sagisag.', 4.9),
+('x1', 'juan', 0.08, 0.35, 'Kaya po pala ayaw akong papasukin! Mali ang kulay ko!', 2.5),
+('n2', 'narr', 0.1, 0.2, 'Kulay maroon ang karaniwang pasaporte ng Pilipino. May asul din, pero para sa mga diplomatiko.', 4.4),
+('j1', 'juan', 0.08, 0.15, 'Diplomatiko na po pala ako!', 1.5),
+('p1', 'tipid', 0.08, 0.4, 'Oo, iho! Sa paskil lang!', 1.4),
+('j2', 'juan', 0.08, 0.15, 'Sino po ang gumuhit?', 1.4),
+('p2', 'tipid', 0.08, 0.15, 'Iyong pinakamura!', 1.4),
+('j3', 'juan', 0.08, 0.45, 'Halata nga po!', 1.4),
+('n3', 'narr', 0.1, 0.2, 'May naghinalang makina ang gumawa ng paskil. Pero wala pang kumpirmasyon.', 3.1),
+('j4', 'juan', 0.08, 0.15, 'Baka po hindi pa siya nakalalabas ng bansa!', 2.0),
+('p3', 'tipid', 0.08, 0.45, 'Hindi pa rin siya nakapapasok, iho!', 1.7),
+('l1', 'narr', 0.2, 0.2, 'Alam mo ba? Pag-aari ng gobyerno ang pasaporte mo. At ang kagawaran ng ugnayang panlabas lang ang puwedeng kumumpiska nito.', 5.3),
+('j5', 'juan', 0.08, 0.15, 'Sa gobyerno po pala! E ang mukha ko sa larawan?', 2.1),
+('p4', 'tipid', 0.08, 0.5, 'Sa iyo na iyan, iho! Walang umaangkin!', 1.9),
+('q9', 'narr', 0.2, 2.2, 'Maayos ba ang larawan mo sa pasaporte o ID? Oo o huwag na lang? Isulat sa komento!', 4.0)]

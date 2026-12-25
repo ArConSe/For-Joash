@@ -1,7 +1,7 @@
 const lawFn = law(["Magbigay-daan sa ambulansiya", "at trak ng bumbero kapag", "may sirena."], "RA 4136, Sek. 49 (Land Transportation Code)");
 const S = {
   o1: (d, t) => { d.rectangle([520, 700, 1040, 1200], [30, 30, 40], OUT, 10); d.rectangle([550, 730, 1010, 1170], [235, 240, 250]); text_c(d, [780, 830], 'EDSA', F(110), RED, 6); for (let i = 0; i < 4; i++) kotse(d, 610 + i * 115, 1140, .3, C5[i], t); text_c(d, [780, 950], '1 TAON', F(70), DARK, 0); head(d, '23 KILOMETRO, 1 TAON!', 'EDSA, ANG PELIKULA!'); wd(d, 'tipid', 270, .8, t, { expr: 'happy', look: [.8, 0], arms: [150 + 8 * Math.sin(t * 8), 80, 12, 8], seed: 3 }); return { fy: 1000 }; },
-  o2: say('juan', 'tired', [['PELIKULA BA IYAN', 'd', .1], ['O BYAHE KO PAUWI?', 'r', .5]], 'open'),
+  o2: say('juan', 'tired', [['PELIKULA BA IYAN', 'd', .1], ['O ANG PAG-UWI KO?', 'r', .5]], 'open'),
   o3: say('tipid', 'smug', [['PAREHO, IHO!', 'y'], ['WALANG MAIKLI!', 'r', .45]], 'both'),
   n1: info((d, t, u, D) => { calPage(d, 250, 640, 'ENE', '2026', YEL); text_c(d, [690, 600], 'EKSENA 1', F(84), WHITE, 8); card(d, 420, 830, 440, 250, [235, 245, 255]); d.rectangle([424, 860, 856, 920], BLUE); text_c(d, [640, 891], 'LISENSYA', F(48), WHITE, 0); d.ellipse([460, 940, 560, 1040], [215, 165, 120], OUT, 5); for (let i = 0; i < 3; i++) d.rectangle([600, 950 + i * 38, 820 - i * 30, 966 + i * 38], [170, 170, 180]); if (u > D * .5) stamp(d, 'BAWAL KUMPISKAHIN', 540, 960, u - D * .5, -8, RED, 72); }, 'Philstar, GMA (Ene 2026)', 1130),
   u1: say('usok', 'tired', [['NANGANGATI ANG KAMAY!', 'r', .1]], 'both'),

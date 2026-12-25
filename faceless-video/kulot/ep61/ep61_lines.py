@@ -1,0 +1,20 @@
+SLUG='ep61_wala_nang_harang'; TITLE='Wala Nang Harang'
+LINES = [
+('o1', 'usok', 0.05, 0.15, 'Wala nang harang sa tol! Diretso lang!', 1.5),
+('o2', 'juan', 0.08, 0.15, 'Ang load ko po, wala na rin!', 1.4),
+('o3', 'usok', 0.08, 0.4, 'Ikaw na ngayon ang harang!', 1.4),
+('n1', 'narr', 0.1, 0.2, 'Disyembre labing-isa. Sinubukan sa ilang tol ang mga daanang walang harang. Tatagal ang pagsubok hanggang Hunyo.', 4.7),
+('j1', 'juan', 0.08, 0.15, 'Mga dalawang segundo na lang po, lampas na!', 1.7),
+('u1', 'usok', 0.08, 0.45, 'Oo! Dalawang segundo sa tol, dalawang oras sa labasan!', 2.5),
+('n2', 'narr', 0.1, 0.2, "Sa unang araw, pitumpu't lima ang nahuling may problema. Karamihan, kulang o ubos ang load.", 4.0),
+('j2', 'juan', 0.08, 0.15, 'Ano po ang nangyari sa kanila?', 1.5),
+('u2', 'usok', 0.08, 0.35, 'Babala muna, iho! Pasko, e!', 1.4),
+('j3', 'juan', 0.08, 0.15, 'Dati po, ang harang ang tumatama sa kotse!', 1.9),
+('u3', 'usok', 0.08, 0.4, 'Ngayon, ang resibo na!', 1.4),
+('n3', 'narr', 0.1, 0.2, 'May natitira pang daanan para sa nagbabayad ng salapi.', 2.5),
+('j4', 'juan', 0.08, 0.15, 'Doon na po ako!', 1.4),
+('u4', 'usok', 0.08, 0.4, 'Doon din silang lahat, iho!', 1.4),
+('l1', 'narr', 0.2, 0.2, 'Alam mo ba? Isang libong piso ang pinakamababang multa kapag dumaan doon nang walang gumaganang RFID o sapat na load.', 5.3),
+('j5', 'juan', 0.08, 0.15, 'Isang libo? Dapat po pala, iyon na ang ni-load ko!', 2.3),
+('u5', 'usok', 0.08, 0.5, 'Iyan ang matalino, iho! Bukas!', 1.5),
+('q9', 'narr', 0.2, 2.2, 'Magkano ang laman ng load mo ngayon? May laman o dasal? Isulat sa komento!', 3.2)]

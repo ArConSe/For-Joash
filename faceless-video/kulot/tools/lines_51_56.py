@@ -48,7 +48,7 @@ build({
 ('n1',N,'Isang taon na mula nang ipag-utos na alisin ang pangalan, mukha at tatak ng mga opisyal sa mga proyekto ng gobyerno.'),
 ('j1',J,'Pati po ang kulay, bawal?'),('k1',K,'Pati kulay! Kaya itim at puti na lang ako!',.35),
 ('n2',N,'Sakop nito ang tarpulin, sasakyan, karatula, pati inisyal, islogan at kulay na nakakabit sa isang politiko.'),
-('j2',J,'E ang K po sa poste?'),('k2',K,'Kuryente iyan, iho!'),('j3',J,'Sa basurahan po?'),('k3',K,'Kalinisan!'),('j4',J,'Sa kambing po?'),('k4',K,'K... kambing!',.5),
+('j2',J,'E ang K po sa poste?'),('k2',K,'Para sa kuryente, iho!'),('j3',J,'Sa basurahan po?'),('k3',K,'Kalinisan!'),('j4',J,'Sa kambing po?'),('k4',K,'K... kambing!',.5),
 ('n3',N,'Sinabihan din ang publiko na isumbong ang mga lumalabag.'),('j5',J,'Kapitan, isusumbong ko po sana kayo!'),('k5',K,'Isulat mo nang tama ang pangalan ko! Malaki ang titik!',.45),
 ('l1',N,'Alam mo ba? Nasa batas ng budget mismo ang bawal: huwag ikabit ang pangalan o larawan ng opisyal sa proyektong pera ng bayan ang gamit.'),
 ('j6',J,'Saan po napunta ang mga lumang tarpulin?'),('k6',K,'Bubong ng nanay mo, iho! Araw-araw akong nakabantay!',.5),

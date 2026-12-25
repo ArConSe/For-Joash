@@ -1,0 +1,22 @@
+SLUG='ep56_kap_habang_buhay'; TITLE='Kap Habang Buhay'
+LINES = [
+('o1', 'kulot', 0.05, 0.15, 'Parangal para sa pinakamahusay na kapitan: ako!', 2.4),
+('o2', 'juan', 0.08, 0.15, 'Sino po ang mga hurado?', 1.4),
+('o3', 'kulot', 0.08, 0.35, 'Ako rin! Mahirap ang laban!', 1.4),
+('n1', 'narr', 0.1, 0.2, 'Enero. Pinatanggal ang mukha ng mga opisyal sa mga proyekto.', 2.5),
+('k1', 'kulot', 0.08, 0.35, 'Parangal sa pinakamabilis magtanggal! Kalahati pa lang!', 2.5),
+('n2', 'narr', 0.1, 0.2, 'Pebrero. Lumabas sa ulat ng tagasuri ang mga ispiker na may pangalan.', 3.1),
+('j2', 'juan', 0.08, 0.15, 'Parangal po sa pinakamaingay!', 1.5),
+('k2', 'kulot', 0.08, 0.35, 'Kahit walang saksak!', 1.4),
+('n3', 'narr', 0.1, 0.2, 'Setyembre. Limang taon na ang termino sa barangay. Ang halalan, sa 2028 na.', 2.9),
+('j3', 'juan', 0.08, 0.15, 'Parangal po sa pinakamahabang pag-upo!', 1.9),
+('k3', 'kulot', 0.08, 0.4, 'Masakit na nga ang puwit ko, iho!', 1.5),
+('x1', 'juan', 0.08, 0.15, 'May unan na po ang upuan ninyo!', 1.5),
+('x2', 'kulot', 0.08, 0.4, 'Regalo iyan, iho! Mula sa akin, para sa akin!', 2.3),
+('n4', 'narr', 0.1, 0.2, 'Disyembre. May tatlong pirma para sa isang lata, at may barangay na tinanong sa utang.', 3.6),
+('j4', 'juan', 0.08, 0.15, 'Parangal po sa pinakamaraming papel!', 1.7),
+('k4', 'kulot', 0.08, 0.45, 'Ang tropeo, uutangin muna!', 1.4),
+('l1', 'narr', 0.2, 0.2, 'Alam mo ba? Ayon sa batas, ang mga opisyal at ang pamilya nila ay dapat mamuhay nang simple.', 4.0),
+('j5', 'juan', 0.08, 0.15, 'Simple lang po ba ang tropeo?', 1.4),
+('k5', 'kulot', 0.08, 0.5, 'Simple! Ako lang na ginto!', 1.4),
+('q9', 'narr', 0.2, 2.2, 'Anong parangal ang ibibigay mo sa kapitan ninyo? Masipag o mahiyain? Isulat sa komento!', 4.3)]

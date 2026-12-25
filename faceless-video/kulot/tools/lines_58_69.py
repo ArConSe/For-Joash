@@ -57,7 +57,7 @@ build({
 ('u2',L,'Maghihintay na lang ako rito sa bintana!'),('j3',J,'Saan po kayo pumarada?'),('u3',L,'Sa puso ng gobyerno, iho! Bawal magtagal!',.5),
 ('q9',N,'Sino ang may utang pa sa iyo mula noong Pasko? Kaibigan o kamag-anak? Isulat sa komento!'))),
 63:('edsa_ang_pelikula','EDSA, Ang Pelikula',Q(
-('o1',P,'Dalawampu\'t tatlong kilometro! Isang taon! EDSA!'),('o2',J,'Pelikula po ba iyan o byahe ko pauwi?'),('o3',P,'Pareho, iho! Walang palabas na maikli!',.35),
+('o1',P,'Dalawampu\'t tatlong kilometro! Isang taon! EDSA!'),('o2',J,'Pelikula po ba iyan o ang pag-uwi ko?'),('o3',P,'Pareho, iho! Walang palabas na maikli!',.35),
 ('n1',N,'Unang eksena. Enero. Pinatigil ang pagkumpiska ng lisensya.'),('u1',U,'Kamay ko, nangangati pa rin!',.35),
 ('n2',N,'Ikalawang eksena. Buong taon, kinukumpuni ang EDSA. Mayo ang unang target. Inabot ng Pasko.'),('j1',J,'May kasunod po? Sana huwag na!',.4),
 ('n3',N,'Ikatlong eksena. Agosto. Dalawang sistema ng kompyuter, at dalawang opisyal ang sinuspinde.'),('u2',U,'Ang kontrabida, naka-saksak pa!',.4),

@@ -1,0 +1,22 @@
+SLUG='ep55_tarpulin_ni_kap'; TITLE='Tarpulin ni Kap'
+LINES = [
+('o1', 'kulot', 0.05, 0.15, 'Tinanggal ko na ang mukha ko sa tarpulin!', 1.7),
+('o2', 'juan', 0.08, 0.15, 'Kapitan, ano po itong bagong tarpulin?', 1.7),
+('o3', 'kulot', 0.08, 0.35, 'Paunawa! Tinanggal na ni Kap ang mukha ni Kap!', 2.0),
+('n1', 'narr', 0.1, 0.2, 'Isang taon na mula nang ipag-utos na alisin ang pangalan, mukha at tatak ng mga opisyal sa mga proyekto ng gobyerno.', 4.9),
+('j1', 'juan', 0.08, 0.15, 'Pati po ang kulay, bawal?', 1.4),
+('k1', 'kulot', 0.08, 0.35, 'Pati kulay! Kaya itim at puti na lang ako!', 2.0),
+('n2', 'narr', 0.1, 0.2, 'Sakop nito ang tarpulin, sasakyan, karatula, pati inisyal, islogan at kulay na nakakabit sa isang politiko.', 5.1),
+('j2', 'juan', 0.08, 0.15, 'E ang K po sa poste?', 1.4),
+('k2', 'kulot', 0.08, 0.15, 'Para sa kuryente, iho!', 1.4),
+('j3', 'juan', 0.08, 0.15, 'Sa basurahan po?', 1.4),
+('k3', 'kulot', 0.08, 0.15, 'Kalinisan!', 1.4),
+('j4', 'juan', 0.08, 0.15, 'Sa kambing po?', 1.4),
+('k4', 'kulot', 0.08, 0.5, 'K... kambing!', 1.4),
+('n3', 'narr', 0.1, 0.2, 'Sinabihan din ang publiko na isumbong ang mga lumalabag.', 2.5),
+('j5', 'juan', 0.08, 0.15, 'Kapitan, isusumbong ko po sana kayo!', 1.7),
+('k5', 'kulot', 0.08, 0.45, 'Isulat mo nang tama ang pangalan ko! Malaki ang titik!', 2.4),
+('l1', 'narr', 0.2, 0.2, 'Alam mo ba? Nasa batas ng budget mismo ang bawal: huwag ikabit ang pangalan o larawan ng opisyal sa proyektong pera ng bayan ang gamit.', 5.6),
+('j6', 'juan', 0.08, 0.15, 'Saan po napunta ang mga lumang tarpulin?', 1.7),
+('k6', 'kulot', 0.08, 0.5, 'Bubong ng nanay mo, iho! Araw-araw akong nakabantay!', 2.3),
+('q9', 'narr', 0.2, 2.2, 'May mukha pa ba ng opisyal sa kalye ninyo? Oo o wala na? Isulat sa komento!', 3.5)]
