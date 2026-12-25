@@ -36,7 +36,7 @@ build({
 ('q9',N,'Sa trabaho ninyo, alin ang mas gumagana? Luma o bago? Isulat sa komento!'))),
 61:('wala_nang_harang','Wala Nang Harang',Q(
 ('o1',U,'Wala nang harang sa tol! Diretso lang!'),('o2',J,'Ang load ko po, wala na rin!'),('o3',U,'Ikaw na ngayon ang harang!',.4),
-('n1',N,'Disyembre labing-isa. Sinubukan sa ilang tol ang mga daanang walang harang. Tatagal ang pagsubok hanggang Hunyo.'),
+('n1',N,'Disyembre labing-isa. Sinubukan sa ilang tol ang mga daanang walang harang. Utos ng Malakanyang, gawing palagian kapag pumasa.'),
 ('j1',J,'Mga dalawang segundo na lang po, lampas na!'),('u1',U,'Oo! Dalawang segundo sa tol, dalawang oras sa labasan!',.45),
 ('n2',N,'Sa unang araw, pitumpu\'t lima ang nahuling may problema. Karamihan, kulang o ubos ang load.'),
 ('j2',J,'Ano po ang nangyari sa kanila?'),('u2',U,'Babala muna, iho! Pasko, e!',.35),
@@ -68,9 +68,9 @@ build({
 ('q9',N,'Ilang oras ang pinakamatagal mong biyahe sa EDSA? Isulat sa komento!'))),
 65:('lahat_ng_pabor_pamilya','Lahat ng Pabor, Pamilya',Q(
 ('o1',D,'Bawal na ang dinastiya! Sino ang pabor?'),('o2',T,'Ako! Ako rin! Pati si Bunso!'),('o3',J,'Isang pamilya lang po kayo!',.4),
-('n1',N,'Hunyo ng nakaraang taon. Pumasa sa Kamara ang panukala laban sa dinastiya sa pulitika. Dalawang daan at animnapu\'t pito ang pabor, dalawampu ang kontra.'),
+('n1',N,'Noong Hunyo ng nakaraang taon, pumasa sa Kamara ang panukala laban sa dinastiya sa pulitika. Dalawang daan at animnapu\'t pito ang pabor, dalawampu ang kontra.'),
 ('j1',J,'Ang dami pong pabor!'),('d1',D,'Oo! Buong angkan namin!',.4),
-('n2',N,'May mga kritiko na nagsabing kulang ito, at may butas pa.'),('j2',J,'Gaano po kalaki ang butas?'),('d2',D,'Kasya ang pinsan ko, iho!',.45),
+('n2',N,'May mga kritiko na nagsabing kulang ito, at may butas pa.'),('j2',J,'Gaano po kalaki ang butas?'),('d2',D,'Magkakasya ang pinsan ko, iho!',.45),
 ('n3',N,'Setyembre. Iniutos ng Korte Suprema sa Kongreso na ipasa na ang batas. Tatlumpu\'t siyam na taon na itong hinihintay.'),
 ('j3',J,'Tatlumpu\'t siyam na taon? Mas matanda pa po sa akin!'),('d3',D,'Tatlong henerasyon na kami riyan, iho!',.45),
 ('l1',N,'Alam mo ba? Nasa Saligang Batas ang bawal sa dinastiya, pero kailangan pa ng batas na magsasabi kung ano ang dinastiya.'),

@@ -1,0 +1,20 @@
+SLUG='ep66_present_ang_bata_absent_ang_silid'; TITLE='Present ang Bata, Absent ang Silid'
+LINES = [
+('o1', 'antok', 0.05, 0.15, 'Mga bata, sabihin ninyo: narito po!', 1.6),
+('o2', 'juan', 0.08, 0.15, 'Narito po! Nasaan po ang silid-aralan?', 1.9),
+('o3', 'antok', 0.08, 0.4, 'Liban siya, iho!', 1.4),
+('n1', 'narr', 0.1, 0.2, 'Hunyo ng nakaraang taon, nagbukas ang klase. Ayon sa DepEd, kulang pa ng mahigit isandaan at apatnapung libong silid-aralan sa buong bansa.', 6.1),
+('j1', 'juan', 0.08, 0.15, 'Saan po kami uupo?', 1.4),
+('a1', 'antok', 0.08, 0.45, 'Sa ilalim ng mangga! May bentilador na, may meryenda pa!', 2.3),
+('x1', 'juan', 0.08, 0.15, 'May pisara po ba roon?', 1.4),
+('x2', 'antok', 0.08, 0.45, 'Ang katawan ng puno, iho! Huwag mong burahin ang puso!', 2.3),
+('n2', 'narr', 0.1, 0.2, 'May ibang bilang na mas mataas: mahigit isandaan at animnapung libo.', 3.2),
+('j2', 'juan', 0.08, 0.15, 'Alin po ang tama?', 1.4),
+('a2', 'antok', 0.08, 0.4, 'Takdang-aralin mo iyan, iho!', 1.4),
+('n3', 'narr', 0.1, 0.2, 'Sa ilang lugar, dalawang salitan ang klase. May pang-umaga, may panghapon.', 3.1),
+('j3', 'juan', 0.08, 0.15, 'Ang upuan ko po, mainit pa!', 1.4),
+('a3', 'antok', 0.08, 0.45, 'Pamana iyan ng pang-umaga!', 1.4),
+('l1', 'narr', 0.2, 0.2, 'Alam mo ba? Ayon sa Saligang Batas, edukasyon ang dapat bigyan ng pinakamalaking bahagi ng budget.', 4.3),
+('j4', 'juan', 0.08, 0.15, 'Kapag umulan po, may klase sa mangga?', 1.6),
+('a4', 'antok', 0.08, 0.5, 'Oo! Aralin natin ang tubig!', 1.4),
+('q9', 'narr', 0.2, 2.2, 'Ilan kayo sa klase noon? Apatnapu o animnapu? Isulat sa komento!', 3.3)]
