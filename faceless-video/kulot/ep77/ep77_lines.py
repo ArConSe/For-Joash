@@ -1,0 +1,22 @@
+SLUG='ep77_nawawala'; TITLE='Nawawala'
+LINES = [
+('o1', 'usok', 0.05, 0.15, 'Pansin! May limang nawawala!', 1.4),
+('o2', 'juan', 0.08, 0.15, 'Nakita na po ba?', 1.4),
+('o3', 'usok', 0.08, 0.4, 'Pati ang naghahanap, nawawala!', 1.5),
+('n1', 'narr', 0.1, 0.2, 'Una: mahigit isandaang libong silid-aralan.', 2.1),
+('j1', 'juan', 0.08, 0.4, 'Baka po nasa ilalim ng mangga!', 1.4),
+('n2', 'narr', 0.1, 0.2, 'Ikalawa: mga kompyuter ng ahensiyang tagabilang ng bansa.', 2.4),
+('u1', 'usok', 0.08, 0.4, 'Ilan? Hindi nila mabilang!', 1.4),
+('n3', 'narr', 0.1, 0.2, 'Ikatlo: isang saksing kapangalan ng sitsirya.', 1.9),
+('j2', 'juan', 0.08, 0.4, 'Tiningnan na po ba sa tindahan?', 1.4),
+('n4', 'narr', 0.1, 0.2, 'Ikaapat: ang dating mambabatas na susunduin sana sa Europa.', 3.1),
+('u2', 'usok', 0.08, 0.4, 'May nakita kami roon! Magneto!', 1.5),
+('j6', 'juan', 0.08, 0.15, 'May pabuya po ba?', 1.4),
+('u4', 'usok', 0.08, 0.45, 'Mayroon! Nawawala rin!', 1.4),
+('n5', 'narr', 0.1, 0.2, 'Ikalima: ang detalye ng pondong lihim.', 1.6),
+('j3', 'juan', 0.08, 0.4, 'Hindi po iyan nawawala! Nagtatago!', 1.7),
+('l1', 'narr', 0.2, 0.2, "Alam mo ba? Hindi kailangang maghintay ng dalawampu't apat na oras. Puwedeng iulat agad sa pulis ang taong nawawala.", 5.3),
+('j4', 'juan', 0.08, 0.15, 'May iuulat din po ako! Manipis, kayumanggi, at walang laman!', 2.8),
+('u3', 'usok', 0.08, 0.15, 'Tao ba iyan?', 1.4),
+('j5', 'juan', 0.08, 0.5, 'Pitaka ko po!', 1.4),
+('q9', 'narr', 0.2, 2.2, 'Ano ang matagal mo nang hinahanap? Gamit o pag-ibig? Isulat sa komento!', 3.3)]

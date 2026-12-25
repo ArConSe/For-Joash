@@ -1,0 +1,20 @@
+SLUG='ep80_bagong_sako_lumang_bigas'; TITLE='Bagong Sako, Lumang Bigas'
+LINES = [
+('o1', 'don', 0.05, 0.15, 'Bagong sako! Bagong presyo!', 1.4),
+('o2', 'juan', 0.08, 0.15, 'E ang bigas po?', 1.4),
+('o3', 'don', 0.08, 0.4, 'Dati pa iyan, iho! May karanasan na!', 1.7),
+('n1', 'narr', 0.1, 0.2, 'Disyembre. Sa isang palengke sa Maynila, may nahuling naglilipat ng bigas sa sakong may mas mahal na tatak. Ipinasara ang puwesto.', 5.6),
+('j1', 'juan', 0.08, 0.15, 'Tumaas po ang presyo dahil sa sako?', 1.6),
+('d1', 'don', 0.08, 0.45, 'Damit iyan, iho! Kapag naka-amerikana, mahal!', 2.3),
+('j2', 'juan', 0.08, 0.15, 'Kayo po, magkano?', 1.4),
+('d2', 'don', 0.08, 0.45, 'Mas mahal! Inangkat ang kurbata ko!', 1.5),
+('j5', 'juan', 0.08, 0.15, 'Paano po kung walang sako?', 1.4),
+('d5', 'don', 0.08, 0.45, 'Aba, hubad iyan! May multa!', 1.4),
+('n2', 'narr', 0.1, 0.2, 'Nagbabala ang lungsod sa mga nagtitinda: may kaso ang manlilinlang sa mamimili.', 3.5),
+('j3', 'juan', 0.08, 0.15, 'Luma po ang damit ko. May bawas ba?', 1.5),
+('d3', 'don', 0.08, 0.45, 'Kalahati! May libre pang bukbok!', 1.4),
+('n3', 'narr', 0.1, 0.2, 'Para patas: isang puwesto lang ito, at marami ang nagtitinda nang tapat.', 3.2),
+('l1', 'narr', 0.2, 0.2, 'Alam mo ba? Ayon sa batas ng mamimili, bawal ang mapanlinlang na tatak. May karapatan kang malaman kung ano talaga ang binibili mo.', 5.9),
+('j4', 'juan', 0.08, 0.15, 'Ililipat ko po ang tutong sa mamahaling plato!', 2.1),
+('d4', 'don', 0.08, 0.5, 'Ayan! Negosyante ka na!', 1.4),
+('q9', 'narr', 0.2, 2.2, 'Paano mo pinipili ang bigas? Sa amoy o sa presyo? Isulat sa komento!', 3.3)]

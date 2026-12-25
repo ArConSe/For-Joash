@@ -62,7 +62,7 @@ build({
 ('o1',A,'Heto ang estasyon ng bomba laban sa baha!'),('o2',J,'Nasaan po ang bomba?'),('o3',A,'Estasyon lang muna, iho!',.4),
 ('n1',N,'Agosto. Isang alkalde sa Kamaynilaan ang nagsabing bumaha sa dalawang barangay, dahil umano sa estasyong hindi umaandar.'),
 ('n2',N,'Nagpadala ang gobyerno ng bombang de-gulong at ng teknisyan.'),
-('j1',J,'De-gulong po? Nasaan na?'),('a1',A,'Papunta na! Nasa EDSA!',.45),
+('j1',J,'May gulong po? Nasaan na?'),('a1',A,'Papunta na! Nasa EDSA!',.45),
 ('j2',J,'Sino po ba ang may hawak nito?'),('a2',A,'May nagtayo, may nagpapaandar, at may nagtuturo sa dalawa!',.45),('j5',J,'Sino po ang tatawagan ko?'),('a5',A,'Silang tatlo! Magtuturuan iyan!',.45),
 ('n3',N,'Sa Maynila naman, isang estasyon ang anim na taong hindi umandar, bago ito naayos noong nakaraang taon.'),
 ('j3',J,'Anim na taon? Tapos na po ng elementarya!'),('a3',A,'May karangalan pa! Pinakatahimik sa klase!',.45),

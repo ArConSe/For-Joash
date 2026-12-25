@@ -1,0 +1,20 @@
+SLUG='ep76_estasyon_muna_bomba_mamaya'; TITLE='Estasyon Muna, Bomba Mamaya'
+LINES = [
+('o1', 'antok', 0.05, 0.15, 'Heto ang estasyon ng bomba laban sa baha!', 1.7),
+('o2', 'juan', 0.08, 0.15, 'Nasaan po ang bomba?', 1.4),
+('o3', 'antok', 0.08, 0.4, 'Estasyon lang muna, iho!', 1.4),
+('n1', 'narr', 0.1, 0.2, 'Agosto. Isang alkalde sa Kamaynilaan ang nagsabing bumaha sa dalawang barangay, dahil umano sa estasyong hindi umaandar.', 5.7),
+('n2', 'narr', 0.1, 0.2, 'Nagpadala ang gobyerno ng bombang de-gulong at ng teknisyan.', 2.3),
+('j1', 'juan', 0.08, 0.15, 'May gulong po? Nasaan na?', 1.4),
+('a1', 'antok', 0.08, 0.45, 'Papunta na! Nasa EDSA!', 1.4),
+('j2', 'juan', 0.08, 0.15, 'Sino po ba ang may hawak nito?', 1.4),
+('a2', 'antok', 0.08, 0.45, 'May nagtayo, may nagpapaandar, at may nagtuturo sa dalawa!', 2.7),
+('j5', 'juan', 0.08, 0.15, 'Sino po ang tatawagan ko?', 1.4),
+('a5', 'antok', 0.08, 0.45, 'Silang tatlo! Magtuturuan iyan!', 1.5),
+('n3', 'narr', 0.1, 0.2, 'Sa Maynila naman, isang estasyon ang anim na taong hindi umandar, bago ito naayos noong nakaraang taon.', 4.9),
+('j3', 'juan', 0.08, 0.15, 'Anim na taon? Tapos na po ng elementarya!', 1.9),
+('a3', 'antok', 0.08, 0.45, 'May karangalan pa! Pinakatahimik sa klase!', 2.0),
+('l1', 'narr', 0.2, 0.2, 'Alam mo ba? Bawal magtapon ng basura sa kalye at estero. May multa o serbisyo sa bayan ang mahuhuli.', 4.5),
+('j4', 'juan', 0.08, 0.15, 'Tutulong na po ako! May dala akong tabo!', 1.9),
+('a4', 'antok', 0.08, 0.5, 'Magaling! Ikaw na ang estasyon!', 1.4),
+('q9', 'narr', 0.2, 2.2, 'Alin ang mas maaasahan sa inyo? Bomba o tabo? Isulat sa komento!', 3.2)]
