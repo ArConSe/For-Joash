@@ -51,7 +51,7 @@ build({
 75:('sundo_sa_malayo','Sundo sa Malayo',Q(
 ('o1',P,'Nakabalik na kami mula sa Europa!'),('o2',J,'Nasaan po ang sinundo ninyo?'),('o3',P,'May pasalubong naman!',.4),
 ('n1',N,'Abril. Lumipad ang isang grupo ng gobyerno papuntang Europa, para sa pagbabalik ng isang dating mambabatas na may kaso.'),
-('n2',N,'Pero hindi na malinaw kung nasaan siya. Umuwi ang grupo nang hindi siya kasama.'),
+('n2',N,'Umuwi ang grupo nang hindi siya kasama. Ayon sa Malakanyang, humihingi raw siya ng kanlungan sa Pransiya.'),
 ('j1',J,'Tumawag po ba muna kayo?'),('p1',P,'Sorpresa sana, iho!'),('j2',J,'Nagulat po ba siya?'),('p2',P,'Kami ang nagulat!',.5),
 ('n3',N,'Para patas: ayon sa Malakanyang, trabaho ito at hindi bakasyon. Mahaba rin ang proseso ng batas sa ibang bansa.'),
 ('j3',J,'Ano po ang pasalubong?'),('p3',P,'Magneto sa repriherador! Hindi iyan makatatakas!',.45),

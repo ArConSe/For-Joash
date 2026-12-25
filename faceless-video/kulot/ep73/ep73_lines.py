@@ -1,0 +1,22 @@
+SLUG='ep73_shh_lihim_ang_resibo'; TITLE='Shh, Lihim ang Resibo'
+LINES = [
+('o1', 'tipid', 0.05, 0.15, 'Magkano? Huwag kang maingay! Lihim iyan!', 1.7),
+('o2', 'juan', 0.08, 0.15, 'Bakit po kayo bumubulong?', 1.4),
+('o3', 'tipid', 0.08, 0.4, 'Natutulog ang bilyon, iho!', 1.4),
+('n1', 'narr', 0.1, 0.2, 'Agosto. Humingi ang Malakanyang ng mahigit sampung bilyong piso para sa pondong lihim at paniktik, sa budget para sa taong ito.', 5.5),
+('j1', 'juan', 0.08, 0.15, 'Para saan po?', 1.4),
+('p1', 'tipid', 0.08, 0.45, 'Kapag sinabi ko, hindi na lihim!', 1.5),
+('n2', 'narr', 0.1, 0.2, 'Mas mababa ito nang halos siyam na porsiyento kaysa sa budget noong nakaraang taon.', 3.9),
+('j2', 'juan', 0.08, 0.15, 'Paano po ninyo nalamang bumaba?', 1.6),
+('p2', 'tipid', 0.08, 0.45, 'Lihim din iyan!', 1.4),
+('j3', 'juan', 0.08, 0.15, 'Humingi po ako kay Nanay ng baong lihim!', 1.7),
+('p3', 'tipid', 0.08, 0.15, 'Ano ang sabi niya?', 1.4),
+('j4', 'juan', 0.08, 0.45, 'Ang gusto raw po niya, resibo, hindi lihim!', 1.4),
+('n3', 'narr', 0.1, 0.2, 'Para patas: may mga ahensiyang kailangan talaga ito, laban sa krimen at sa mga banta sa bansa.', 4.3),
+('j7', 'juan', 0.08, 0.15, 'Kahit pahiwatig lang po?', 1.4),
+('p5', 'tipid', 0.08, 0.45, 'Nagsisimula sa titik L! Lihim!', 1.4),
+('l1', 'narr', 0.2, 0.2, 'Alam mo ba? May patakaran kahit sa pondong lihim. Kailangan pa ring iulat sa mga tagasuri ng gobyerno kung saan ito ginastos.', 5.6),
+('j5', 'juan', 0.08, 0.15, 'May lihim din po ako!', 1.4),
+('p4', 'tipid', 0.08, 0.15, 'Ano iyan, iho?', 1.4),
+('j6', 'juan', 0.08, 0.5, 'Naubos na po ang baon ko!', 1.4),
+('q9', 'narr', 0.2, 2.2, 'Sino ang may lihim na ipon sa bahay ninyo? Nanay o Tatay? Isulat sa komento!', 3.5)]

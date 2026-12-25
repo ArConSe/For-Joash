@@ -4,7 +4,7 @@ const S = {
   o2: say('juan', 'shock', [['NASAAN ANG SINUNDO?', 'r', .1]], 'open'),
   o3: say('tipid', 'happy', [['MAY PASALUBONG NAMAN!', 'y', .1]], 'up'),
   n1: info((d, t, u, D) => { calPage(d, 250, 640, 'ABR', '2026', YEL); text_c(d, [700, 640], 'EUROPA', F(110), WHITE, 9); const x = 160 + 760 * clamp(u / D); d.line([[150, 960], [930, 860]], [150, 160, 200], 8); d.polygon([[x - 70, 950 - (x - 160) * .13], [x + 70, 915 - (x - 160) * .13], [x - 60, 985 - (x - 160) * .13]], WHITE, OUT, 6); d.polygon([[x - 20, 935 - (x - 160) * .13], [x - 50, 850 - (x - 160) * .13], [x + 10, 925 - (x - 160) * .13]], BLUE, OUT, 5); }, 'Philstar, MB (Abr 2026)', 1080),
-  n2: info((d, t, u, D) => { d.rectangle([330, 480, 750, 1040], [120, 80, 50], OUT, 10); d.rectangle([370, 520, 710, 1040], [30, 30, 45], OUT, 6); text_c(d, [540, 760], '?', F(260), YEL, 12); }, 'Philstar, MB (Abr 26 hanggang 28, 2026)', 1110),
+  n2: info((d, t, u, D) => { d.rectangle([330, 480, 750, 1040], [120, 80, 50], OUT, 10); d.rectangle([370, 520, 710, 1040], [30, 30, 45], OUT, 6); text_c(d, [540, 740], 'PRANSIYA', F(60), YEL, 8); text_c(d, [540, 830], '???', F(80), WHITE, 8); }, 'Philstar, MB (Abr 26 hanggang 28, 2026)', 1110),
   j1: say('juan', 'smug', [['TUMAWAG BA KAYO?', 'd', .1]], 'think'),
   p1: say('tipid', 'happy', [['SORPRESA SANA!', 'y', .1]], 'both'),
   j2: say('juan', 'happy', [['NAGULAT PO BA SIYA?', 'd', .1]], 'open'),
@@ -15,6 +15,6 @@ const S = {
   j4: say('juan', 'happy', [['SI NANAY, LAGI AKONG', 'd'], ['NAHAHANAP!', 'g', .55]], 'open'),
   p4: say('tipid', 'smug', [['ISAMA ANG NANAY MO!', 'r', .1]], 'point'),
   _law: lawShot(lawFn),
-  q9: endCard('ANG TOTOONG BALITA', ["Abril 2026: pumunta sa Europa ang isang", "grupo ng gobyerno para sa isang dating", "mambabatas na may kaso, at umuwi nang", "hindi siya kasama. Hindi pa ito hatol sa", "kaso niya."], "Philstar, Manila Bulletin, GMA (Abr 2026)", "Huli o nawawala? Isulat sa komento!") };
+  q9: endCard('ANG TOTOONG BALITA', ["Abril 2026: pumunta sa Europa ang isang", "grupo ng gobyerno para sa isang dating", "mambabatas na may kaso. Ayon sa", "Malakanyang, humihingi siya ng asilo sa", "Pransiya. Hindi pa ito hatol sa kaso niya."], "Philstar, Manila Bulletin, GMA (Abr 2026)", "Huli o nawawala? Isulat sa komento!") };
 run({ KEYS, topic: "SUNDO SA MALAYO", hookTxt: ['', '', ''], KW: ["EUROPA!", "SINUNDO", "PASALUBONG", "MAMBABATAS", "SIYA.", "TUMAWAG", "SORPRESA", "NAGULAT", "NAGULAT!", "BAKASYON.", "PASALUBONG?", "MAGNETO", "KASUNDUAN", "NANAY", "SUSUNOD!", "KOMENTO!"],
   bgs: {"o1": "sky", "o2": "warm", "o3": "green", "n1": "navy", "n2": "navy", "j1": "warm", "p1": "green", "j2": "warm", "p2": "green", "n3": "navy", "j3": "warm", "p3": "sky", "l1": "navy", "j4": "warm", "p4": "green", "q9": "green"}, flashes: ["o2", "o3", "n1", "n2", "n3", "l1", "q9"], shots: S });

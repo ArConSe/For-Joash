@@ -47,7 +47,7 @@ CFG={ # punch segs, batas segs, teaser segs, punch question, cover L1 (<=22), L2
  72:([('j3','a3')],[('l1','l1')],[('o1','o3'),('j1','a1')],'Natawa ka ba o nagbilang?','NASAAN ANG IKAAPAT?','TAGABILANG PA NAMAN',1.0),
  73:([('j3','j4')],[('l1','l1')],[('o1','o3'),('j1','p1')],'Natawa ka ba o bumulong?','SHH! LIHIM IYAN!','NATUTULOG ANG BILYON',1.0),
  74:([('j4','j5')],[('l1','l1')],[('o1','o3'),('j1','u1')],'Natawa ka ba o nagutom?','TAWAGIN ANG SAKSI','SITSIRYA PO IYAN',1.0),
- 75:([('j1','p2')],[('l1','l1')],[('o1','o3'),('j3','p3')],'Natawa ka ba o nagulat?','NASAAN ANG SINUNDO?','MAY PASALUBONG NAMAN',1.0),
+ 75:([('j1','p2')],[('l1','l1')],[('o1','o3'),('j3','p3')],'Natawa ka ba o nagulat?','NASAAN ANG SINUNDO?','MAY PASALUBONG!',1.0),
  76:([('j2','a5')],[('l1','l1')],[('o1','o3'),('j1','a1')],'Natawa ka ba o nagtabo?','NASAAN ANG BOMBA?','ESTASYON LANG MUNA',1.0),
  77:([('j6','u4')],[('l1','l1')],[('o1','o3'),('n2','u1')],'Natawa ka ba o may hinahanap?','LIMA ANG NAWAWALA','PATI ANG NAGHAHANAP',1.0),
  79:([('j3','u3')],[('l1','l1')],[('o1','o3'),('j1','u1')],'Natawa ka ba o nagutom?','UMORDER SI RIZAL','SINO ANG MAGBABAYAD?',1.0),
@@ -72,4 +72,5 @@ for n,(cl,q,note) in C.items():
     out(f'{H}/cuts/{n}',h,n); print(n,round(t+SL,1))
 h=open(H+'/cuts/cover_tpl.html').read()
 for a,r in {'%AT%':round(S[0]+off,2),'%L1%':L1,'%L2%':L2,'#%N% ':'' if n0==83 else f'#{n0} '}.items(): h=h.replace(a,str(r))
+h=h.replace('font-size:72px',f'font-size:{int(min(72,72*18/len(L2)))}px')  # long lines ran off the edge
 out(H+'/cuts/cover',h,'cover')
