@@ -21,5 +21,5 @@ const S = {
   u3: say('tsuper', 'smug', [['NG ANO PO?', 'd']], 'think'),
   t2: say('itay', 'smug', [['NG BUHAY!', 'r']], 'both'),
   q9: endCard('ANG TOTOONG BALITA', ['Setyembre 28, 2026: tumaas ng P1 ang', 'minimum sa tradisyonal na dyip (P14) at', 'P2 sa makabago (P17). May welga at', 'protesta mula araw ding iyon. Marso pa', 'inaprubahan ang dagdag.'], 'GMA, SunStar, Manila Bulletin (2026)', 'Maghintay o maglakad? Isulat sa komento!') };
-run({ KEYS, topic: 'TUMAAS ANG PAMASAHE', hookTxt: ['', '', ''], KW: ['KATORSE', 'DYIP?', 'NAKAWELGA!', 'PISO', 'SAMPU', 'PAUWI', 'NAGWELGA', 'ISASAKAY', 'KINSE', 'MERON!', 'BAYAD', 'LALAKAD', 'PAA!', 'NAANTALA,', 'TIYAN', 'DALAWAMPUNG', 'ESTUDYANTE', 'BUHAY!', 'KOMENTO!'],
+run({ KEYS, topic: 'TUMAAS ANG PAMASAHE', hookTxt: ['', '', ''], KW: ['KATORSE', 'DYIP?', 'NAKAWELGA', 'PISO', 'SAMPU', 'PAUWI', 'NAGWELGA', 'ISASAKAY', 'KINSE', 'MERON!', 'BAYAD', 'LALAKAD', 'PAA!', 'NAANTALA,', 'TIYAN', 'DALAWAMPUNG', 'ESTUDYANTE', 'BUHAY!', 'KOMENTO!'],
   bgs: { o1: 'sky', o2: 'warm', o3: 'green', n1: 'navy', x1: 'warm', x2: 'green', n2: 'sky', x3: 'warm', x4: 'green', j1: 'warm', u1: 'green', j2: 'sky', p1: 'sky', n3: 'navy', u2: 'green', j3: 'warm', l1: 'navy', t1: 'sky', u3: 'green', t2: 'red', q9: 'green' }, flashes: ['o2', 'o3', 'n1', 'n2', 'x3', 'j2', 'n3', 'l1', 't2', 'q9'], shots: S });

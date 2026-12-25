@@ -19,7 +19,7 @@ def audio():
     a = Audio(TOTAL); S, D = START, DUR; m = .5; s = lambda k: S[I[k]]; at = lambda k, f: s(k) + D[I[k]] * f
     a.music(0, s('n1'), .08 * m); horn(a, 0); a.music(s('n1'), s('n3'), .065 * m); a.music(s('n3'), s('j2'), .055 * m, 'sad'); a.music(s('j2'), s('l1'), .08 * m)
     a.music(s('l1'), s('u4'), .05 * m); a.ding(s('l1') + .1, .12); a.music(s('u4'), TOTAL, .08 * m); a.ding(s('q9') + .1, .14)
-    for k, f in (('o3', .35), ('u2', .5), ('j2', .5), ('u3', .45), ('j4', .4)): a.boing(at(k, f))
+    for k, f in (('o3', .35), ('u2', .5), ('j2', .5), ('u3', .45), ('j4', .4)): a.boing(s(k) + LINES[I[k]][2] + E.VLEN[I[k]] + .05)
     for k in ('n1', 'n4'): a.tone(70, s(k) + .2, 1.4, .06, 'saw', f_end=95)      # backhoe engine
     horn(a, s('u4') + .02, .05); a.noise(at('j4', .85), .35, .12)                 # candle blown out
     for k in range(1, len(S)): a.ding(S[k] + .05, .035)

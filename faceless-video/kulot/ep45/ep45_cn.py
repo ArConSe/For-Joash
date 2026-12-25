@@ -17,7 +17,7 @@ KS = [l[0] for l in LINES]
 def audio():
     a = Audio(TOTAL); S, D = START, DUR; m = .5; s = lambda k: S[I[k]]; at = lambda k, f: s(k) + D[I[k]] * f
     a.music(0, s(KS[3]), .08 * m); a.music(s(KS[3]), s(KS[4]), .06 * m); a.music(s(KS[4]), s('l1'), .07 * m); a.music(s('l1'), s(KS[-3]), .05 * m); a.music(s(KS[-3]), TOTAL, .08 * m)
-    for k, f in (('o3', .1), ('x2', .4), ('u1', .4), ('u2', .4), ('u3', .3), ('p2', .2)): a.boing(at(k, f))
+    for k, f in (('o3', .1), ('x2', .4), ('u1', .4), ('u2', .4), ('u3', .3), ('p2', .2)): a.boing(s(k) + LINES[I[k]][2] + E.VLEN[I[k]] + .05)
     a.ding(s('l1') + .1, .12); a.ding(s('q9') + .1, .14)
     for k in range(1, len(S)): a.ding(S[k] + .05, .035)
     E.voices(a)

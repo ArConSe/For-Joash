@@ -18,7 +18,7 @@ def audio():
     a = Audio(TOTAL); S, D = START, DUR; m = .5; s = lambda k: S[I[k]]; at = lambda k, f: s(k) + D[I[k]] * f
     a.music(0, s(KS[3]), .08 * m); a.music(s(KS[3]), s(KS[4]), .06 * m); a.music(s(KS[4]), s('l1'), .07 * m); a.music(s('l1'), s(KS[-3]), .05 * m); a.music(s(KS[-3]), TOTAL, .08 * m)
     for i in range(6): a.tone(1100 if i % 2 else 900, at('p1', .5) + i * .09, .08, .06)   # phone ring
-    for k, f in (('o3', .2), ('x2', .4), ('p2', .2), ('p3', .5), ('j5', .1)): a.boing(at(k, f))
+    for k, f in (('o3', .2), ('x2', .4), ('p2', .2), ('p3', .5), ('j5', .1)): a.boing(s(k) + LINES[I[k]][2] + E.VLEN[I[k]] + .05)
     a.ding(s('l1') + .1, .12); a.ding(s('q9') + .1, .14)
     for k in range(1, len(S)): a.ding(S[k] + .05, .035)
     E.voices(a)

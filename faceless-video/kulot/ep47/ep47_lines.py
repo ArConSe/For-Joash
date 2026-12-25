@@ -1,0 +1,23 @@
+SLUG='ep47_tumaas_ang_pamasahe'; TITLE='Tumaas ang Pamasahe'
+LINES = [
+('o1', 'usok', 0.05, 0.15, 'Kinse na! Este, katorse na ang pamasahe!', 1.9),
+('o2', 'juan', 0.08, 0.15, 'Sige po! Nasaan ang dyip?', 1.4),
+('o3', 'usok', 0.08, 0.4, 'Nakawelga sila, iho!', 1.4),
+('n1', 'narr', 0.1, 0.2, 'Setyembre ng nakaraang taon. Tumaas ng piso ang minimum na pasahe sa dyip, naging katorse. Dalawang piso sa makabago.', 5.2),
+('x1', 'juan', 0.08, 0.15, 'Piso lang po? E bakit parang sampu ang nawala sa akin?', 2.4),
+('x2', 'usok', 0.08, 0.35, 'Dalawang sakay ka, iho! Pauwi pa lang iyan!', 2.0),
+('n2', 'narr', 0.1, 0.2, 'Sa araw ding iyon, nagwelga ang ilang tsuper. Kulang daw ang dagdag.', 2.7),
+('x3', 'juan', 0.08, 0.15, 'Nagbayad na po ako! Saan ko isasakay ang katorse ko?', 2.5),
+('x4', 'usok', 0.08, 0.35, 'Itabi mo! Baka kinse na bukas!', 1.5),
+('j1', 'juan', 0.08, 0.15, 'Mahal ang wala, mas mahal ang meron!', 1.5),
+('u1', 'usok', 0.08, 0.4, 'Malalim iyan, iho! Bayad muna!', 1.5),
+('j2', 'juan', 0.08, 0.15, 'Lalakad na lang po ako!', 1.4),
+('p1', 'tipid', 0.08, 0.35, 'Magaling! Walang dagdag ang paa!', 1.4),
+('n3', 'narr', 0.1, 0.2, 'Para patas: Marso pa dapat ang dagdag. Anim na buwan itong naantala, habang mahal ang diesel.', 4.1),
+('u2', 'usok', 0.08, 0.15, 'Ang tiyan ko, hindi naantala!', 1.4),
+('j3', 'juan', 0.08, 0.45, 'Pareho po pala tayo, Manong!', 1.4),
+('l1', 'narr', 0.2, 0.2, 'Alam mo ba? May bawas na dalawampung porsiyento sa pamasahe ang estudyante, kahit Sabado, Linggo o bakasyon.', 4.9),
+('t1', 'tatay', 0.08, 0.15, 'Estudyante ako, iho!', 1.4),
+('u3', 'usok', 0.08, 0.15, 'Estudyante po ng ano?', 1.4),
+('t2', 'tatay', 0.08, 0.5, 'Estudyante ng buhay, iho!', 1.4),
+('q9', 'narr', 0.2, 2.2, 'Alin ang mas mahirap? Maghintay ng dyip o maglakad? Isulat sa komento!', 2.9)]

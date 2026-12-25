@@ -1,0 +1,21 @@
+SLUG='ep46_umento_nasa_korte'; TITLE='Umento, Nasa Korte'
+LINES = [
+('o1', 'juan', 0.05, 0.15, 'Ngayon po ang dagdag-sahod ko!', 1.4),
+('o2', 'tipid', 0.08, 0.15, 'Wala rito, iho! Nasa korte!', 1.4),
+('o3', 'juan', 0.08, 0.4, 'Ano po ang kaso ng sahod ko?', 1.4),
+('n1', 'narr', 0.1, 0.2, "Ikadalawampu ng Enero. Ngayon sana ang dagdag na dalawampu't limang piso sa minimum na sahod sa Kalakhang Maynila.", 5.2),
+('x1', 'juan', 0.08, 0.15, 'Naghanda na po ako! May bago na akong pitaka!', 2.1),
+('x2', 'tipid', 0.08, 0.35, 'Itago mo muna iyan, iho! Baka manlamig!', 2.0),
+('n2', 'narr', 0.1, 0.2, 'Pero noong Hulyo, pinigil ng isang korte ang utos na iyon.', 2.5),
+('x3', 'juan', 0.08, 0.35, "Nakakulong po ang dalawampu't lima? May piyansa po ba?", 2.4),
+('j1', 'juan', 0.08, 0.15, "Dalawampu't lima lang, hinuli pa?", 1.5),
+('p1', 'tipid', 0.08, 0.4, 'Baka raw tumakas, iho!', 1.4),
+('n3', 'narr', 0.1, 0.2, "Hindi naman nawala lahat. Noong Setyembre, may bagong utos: animnapung piso ang dagdag, kaya pitong daan at limampu't limang piso na ang arawan.", 6.3),
+('j2', 'juan', 0.08, 0.15, 'Animnapu! Bibili ako ng baboy!', 1.5),
+('t1', 'tatay', 0.08, 0.4, 'Itlog, iho! Tatlong piraso!', 1.4),
+('j3', 'juan', 0.08, 0.15, "Puwede ko po bang dalawin ang dalawampu't lima?", 2.1),
+('p2', 'tipid', 0.08, 0.5, 'Bawal! Hindi ka kamag-anak!', 1.4),
+('l1', 'narr', 0.2, 0.2, 'Alam mo ba? Ang amo na ayaw sumunod sa tamang dagdag-sahod, puwedeng pagbayarin ng doble ng kulang.', 4.1),
+('j4', 'juan', 0.08, 0.15, 'Doble po? Kulangan na ninyo ako!', 1.5),
+('p3', 'tipid', 0.08, 0.5, 'Matagal na, iho!', 1.4),
+('q9', 'narr', 0.2, 2.2, 'Sapat ba ang sahod mo? Oo o hindi? Isulat sa komento!', 2.5)]
