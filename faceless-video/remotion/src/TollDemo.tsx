@@ -23,7 +23,7 @@ export const TollDemo: React.FC = () => (
       <Sfx at={ROLL + 34} name="stamp" />
       {CUTS.map((c) => <Sfx key={c} at={c - 4} name="swipe" volume={0.4} />)}
       {/* The punch of each scene, placed in the pause right after the line. */}
-      <Sfx at={156} name="popper" />
+      <Sfx at={156} name="popper" volume={0.35} />
       <Sfx at={266} name="door" />
       <Sfx at={357} name="coin" volume={0.5} />
       <Sfx at={588} name="cash" volume={1} />
