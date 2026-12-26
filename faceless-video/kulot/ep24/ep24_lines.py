@@ -1,0 +1,20 @@
+SLUG='ep24_bagong_taon_lumang_budget'; TITLE='Bagong Taon Lumang Budget'
+LINES = [
+('o1','tipid',0.05,0.15,'Manigong Bagong Taon! Heto ang handa... ininit na lumang budget!',2.5),
+('o2','juan',0.08,0.15,'Ha? Bagong taon na po, lumang budget pa rin?',2),
+('t0','tipid',0.08,0.5,'Mas masarap ang ininit, iho! Mas malasa!',2),
+('n1','narr',0.2,0.25,"Naipasa na ng Kongreso ang budget para sa susunod na taon: mahigit pitong trilyong piso.",4),
+('n2','narr',0.1,0.3,'Pero sinusuri pa ito ng Malakanyang. Posibleng mapirmahan bago matapos ang taon, o sa ikatlo o ikaapat ng Enero.',4),
+('j1','juan',0.1,0.15,'Kuya, nasaan na po ang bagong luto?',2),
+('t1','tipid',0.1,0.6,'Binabasa ko pa ang resipi, iho! Nasa pampagana pa lang ako!',2.5),
+('r1','narr',0.15,0.3,'Ininit o bagong luto? Pero teka... may epekto ba ito sa atin?',3),
+('n3','narr',0.1,0.25,'Sabi ng Malakanyang, walang epekto ang ilang araw na lumang budget.',3),
+('n4','narr',0.1,0.3,'Pero sabi ng isang ekonomista, puwedeng tamaan ng antala ang agarang gastos sa kalusugan at imprastruktura.',3.5),
+('n5','narr',0.1,0.3,'At hindi ito bago. Ang budget ngayong taon, pinirmahan noong ikalima na ng Enero.',3),
+('j2','juan',0.1,0.2,'Kaya pala pamilyar ang lasa! Ito rin po ang handa noong isang taon!',2.5),
+('t2','tipid',0.1,0.9,'Siyempre, iho! Tradisyon na iyan... parang bilog na prutas!',2.5),
+('l1','narr',0.3,0.2,'Alam mo ba? Ayon sa Saligang Batas, kapag walang naipasang budget bago matapos ang taon, ang lumang budget muna ang iiral.',4),
+('l2','narr',0.1,0.2,'May tatlumpung araw ang Pangulo para tutulan ang panukala.',3),
+('l3','narr',0.1,0.4,'Kapag lumampas, magiging batas ito kahit walang pirma.',2),
+('j3','juan',0.15,0.3,'Sige po, maghihintay ako. Basta sa bagong luto... may ulam po kami, ha?',2.5),
+('q9','narr',0.3,2.4,'Ininit o bagong luto? Isulat sa komento!',5)]
