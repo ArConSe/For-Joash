@@ -1,0 +1,2 @@
+# hear.sh N ... : wait for each to be finished, then listen; summary in ~/epN/heard.txt
+for n in $@; do until [ -f ~/ep$n/v2done ]; do sleep 20; done; T=$(cat ~/ep$n/newname); cd ~/cuts; ~/lemo-opuscar/.venv/bin/python listen.py "$n=$T" > ~/ep$n/hear.log 2>&1; python3 flags.py ~/ep$n/hear.log > ~/ep$n/heard.txt; echo "== $n $T $(grep -c 'voice -' ~/ep$n/hear.log) lines"; cat ~/ep$n/heard.txt; done

@@ -393,7 +393,8 @@ export async function boot(base, frame) {
   window.render = t => {
     globalThis.__t = t; stage(sd); const v = frame(sd, t) || {};
     oc.fillStyle = col(BG); oc.fillRect(0, 0, W, H);
-    const cm = fx.cam(t); camera(oc, sc, (v.zoom ?? 1) * cm.z, v.fx ?? W / 2, v.fy ?? H / 2, (v.sh || [0, 0])[0] + cm.x, (v.sh || [0, 0])[1] + cm.y);
+    const cm = fx.cam(t), z0 = Math.max(1, v.zoom ?? 1), z1 = z0 * cm.z; // the point at y 380 on screen stays still, so nothing slides under the header
+    camera(oc, sc, z1, v.fx ?? W / 2, clamp((v.fy ?? H / 2) - H / 2 / z0, 0, H - H / z0) + 380 / z0 - 380 / z1 + H / 2 / z1, (v.sh || [0, 0])[0] + cm.x, (v.sh || [0, 0])[1] + cm.y);
     fx.draw(od, t);
     if (v.overlay) v.overlay(od);
   };

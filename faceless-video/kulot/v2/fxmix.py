@@ -26,7 +26,7 @@ for part in S[n].split('|'):
     if vb in 'br' and vb: e['v'] = {'b': 'burst', 'r': 'rain'}[vb]; e['hit'] = .8 if vb == 'b' else 0
     if vb == 'b':
         e.update(x=800, y=1150)
-        if (hd and hd['txt'] == 'c') or any(q['x'] > 740 for q in heads): e.update(x=110, y=1560, n=10); fx.append(dict(e, x=970, t=e['t'] + .001, hit=0))
+        if (hd and hd['txt'] == 'c') or any(q['x'] > 600 for q in heads): e.update(x=110, y=1560, n=10); fx.append(dict(e, x=970, t=e['t'] + .001, hit=0))
     if vb == 'f': e.update(v='fly', y=1560)
     if vb == 'm':
         e.update(v='mark', x=min(945, hd['x']) if hd else 860, y=max(560, hd['y']) if hd else 760, hit=.25)
