@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Installs Remotion, the video-shotcraft skill and Remotion's own skills. Safe to run again.
+# Installs Remotion, Earshot (sound effects), the video-shotcraft skill and Remotion's own skills. Safe to run again.
 set -euo pipefail
 here=$(cd "$(dirname "$0")" && pwd)
 tools="$HOME/video-tools"
@@ -21,6 +21,7 @@ ln -sfn "$tools/video-shotcraft" "$skills/video-shotcraft"
 ln -sfn "$tools/remotion-skills/skills/remotion-best-practices" "$skills/remotion-best-practices"
 
 cd "$here"
+command -v earshot >/dev/null || pip install -q "earshot[mcp] @ git+https://github.com/Leonxlnx/earshot"
 npm ci --no-audit --no-fund --silent
 npx remotion versions >/dev/null
 echo "Ready: Remotion in $here, video-shotcraft in $tools/video-shotcraft"
