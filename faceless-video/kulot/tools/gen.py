@@ -1,7 +1,10 @@
 # gen.py NN : punchline, batas101, teaser, cover from epNN. Settings in CFG.
 import json, os, shutil, sys, importlib
 H='/root'; n0=int(sys.argv[1]); sys.path.insert(0,H+'/eps'); ep=importlib.import_module(f'ep{n0}_lines')
-CFG={ # punch segs, batas segs, teaser segs, punch question, cover L1 (<=22), L2, cover frame offset
+CFG={
+ 21:([('j2','k2')],[('l1','l3')],[('o1','o2'),('j1','k1')],'Natawa ka ba o nainis?','KAILANGAN BA','NG PASAPORTE?',1.0),
+ 22:([('j2','t2')],[('l1','l3')],[('o1','o2'),('j4','t3')],'Natawa ka ba o nabasa?','NASAAN ANG PILA?','NASA BUBONG NA!',1.0),
+ 24:([('j2','t2')],[('l1','l3')],[('o1','t0'),('j1','t1')],'Natawa ka ba o nagutom?','MAS MASARAP DAW','ANG ININIT!',1.0), # punch segs, batas segs, teaser segs, punch question, cover L1 (<=22), L2, cover frame offset
  26:([('n2','u2')],[('l1','l3')],[('o1','o3'),('u3','u3')],'Natawa ka ba o nainis?','ISANG TAON NA SA EDSA','AABOT BA SA IKALAWA?',1.0),
  27:([('a1','a2')],[('l1','l3')],[('o1','j1')],'Kulang din ba ang daliri mo?','SAPAT BA ANG DAGDAG?','BASTA WALANG PALYA',1.0),
  28:([('j2','a3')],[('l1','l3')],[('o1','o3'),('j4','a4')],'Natawa ka ba o nainis?','CEBU - CORDOVA','TULAY O BANGKA?',1.0),
