@@ -27,7 +27,10 @@ wide flat top is a bottleneck.
 
 - Python: `python3 -m cProfile -s tottime app.py`, or
   `py-spy record -o flame.svg -- python3 app.py` for a picture.
-- Node: `node --cpu-prof app.js`, then read the `.cpuprofile`.
+- Node: `node --prof app.js`, then
+  `node --prof-process isolate-*.log | head -30`. Delete the log after.
+- Python memory: run with `python3 -X tracemalloc` and print
+  `tracemalloc.take_snapshot().statistics("lineno")[:10]` at the peak.
 - CI: `gh api repos/{owner}/{repo}/actions/runs/{run_id}/jobs`, compare step
   start and end times.
 - Install profilers outside the project; do not add them as dependencies.
