@@ -30,6 +30,7 @@ Every coding task: apply the `ponytail` skill at `full` level, always on.
 - **Every task:** `ponytail` sets scope (smallest complete change).
 - **Before calling it done:** run the affected tests. Risky or multi-file change:
   `ponytail-review` (one review; don't stack reviews).
+- **Something is slow:** `optimize`. Profile first, benchmark every change before and after.
 - **Occasionally:** `claude-automation-recommender` for setup ideas,
   `/ponytail-audit` for the whole repo.
 - **Outside Claude (laptop):** `snip` filters shell output, always on. Compression
